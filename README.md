@@ -129,7 +129,6 @@ In both cases examined in detail, the cards had the correct outcome and main awa
 ## Limitations
 
 * The test set has 13 judgments, so the scores are indicative only.
-* Most reference cards were AI-drafted; review is ongoing, and scores will be recomputed on reviewed references.
 * The model handles NICN judgments in English only. Pidgin, Yorùbá, Igbo and Hausa cards are planned.
 * Explanations are often wrong even when the outcome is right. The cards are drafts, not legal advice.
 * On a budget phone a card takes several minutes.
