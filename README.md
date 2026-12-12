@@ -1,6 +1,6 @@
 # NaijaLabourCards: Plain-Language Explainer Cards for Nigerian Labour Judgments with a Small On-Device Language Model
 
-Favour Adetayo Adeyemi · M.Eng Computer Engineering, CPE869 Natural Language Processing with Deep Learning · Supervisor: Dr Akinlabi
+ Natural Language Processing with Deep Learning · Supervisor: Dr Akinlabi
 
 This repository contains the dataset, processing scripts, training and evaluation notebooks, and the mobile application (Hakito) for a study on turning judgments of the National Industrial Court of Nigeria (NICN) into short plain-language "explainer cards" with a fine-tuned small language model that runs offline on a phone. The work is exploratory: the model produces drafts that must be checked by a person, and it is not a source of legal advice.
 
