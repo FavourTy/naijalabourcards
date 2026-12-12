@@ -1,0 +1,28 @@
+{
+ "id": "nicn_6312",
+ "suit_number": "NICN/CA/54/2015",
+ "language": "en",
+ "parties": {
+  "claimant": "Captain Christian Iprete Olali (an offshore mooring master)",
+  "defendant": "Talon Global Services Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare that he is entitled to 30 days' salary in place of notice for being terminated without notice",
+  "Pay #8,761,500.00 as 30 days' salary in place of notice",
+  "Pay #1,200,000.00 costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held his termination without notice wrongful and ordered the company to pay #8,761,500.00 (30 days at N292,050 a day), less tax, within 30 days, or with 10% interest. It refused his claim for legal costs.",
+ "amount_awarded": "#8,761,500.00 as 30 days' salary in place of notice, less statutory deductions; 10% interest if not paid within 30 days",
+ "reasons": [
+  "His contract required 30 days' notice or 30 days' salary in place of notice, and he got neither.",
+  "The court found his account more credible than the company's, which had written a letter in response to his repeated demands.",
+  "Passing your own lawyer's fees to the other side is against public policy unless properly proved, so the costs claim was speculative."
+ ],
+ "what_it_means": "If your contract promises notice, ending it without notice entitles you to pay for the notice period at your full rate. That can be a large sum for highly paid offshore workers.",
+ "source_quotes": {
+  "decision": "It is hereby declared that claimant is entitled to payment of 30 days salary in lieu of notice from defendant for wrongful termination of claimant's contract of employment without notice.",
+  "amount_awarded": "It is hereby ordered that the defendants shall pay to the claimant the sum of #8,761,500.00"
+ }
+}

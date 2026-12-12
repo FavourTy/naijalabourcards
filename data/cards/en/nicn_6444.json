@@ -1,0 +1,28 @@
+{
+ "id": "nicn_6444",
+ "suit_number": "NICN/LA/410/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Adewunmi Akinola (a worker locked out after a medical test, represented by the Office of the Public Defender)",
+  "defendant": "Ocean Marine Solutions Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare wrongful the company's failure to give her an employment letter within 5 months",
+  "Declare that hiding the nature of her medical test, not discussing the results, and sharing them with colleagues was wrongful, discriminatory and stigmatising",
+  "Pay N30,000,000 compensation, N35,000 salary in place of notice and N1,000,000 general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court granted all her declarations and ordered the company to pay N2,100,000 (five years' salary) as compensation for wrongful termination, discrimination and stigmatisation, plus N100,000 costs, within 14 days or with 15% interest a year. Her separate notice-pay and general damages claims failed.",
+ "amount_awarded": "N 2, 100, 000 compensation (five years' salary); N 100, 000 costs; 15% interest a year if not paid within 14 days",
+ "reasons": [
+  "The company did not issue her an employment letter within five months, which was wrongful.",
+  "It did not tell her what the medical test was for or discuss the result with her, but disclosed it to colleagues and locked her out, which is discrimination and stigmatisation.",
+  "She was compensated with five years' salary, so separate notice pay and general damages would have paid her twice."
+ ],
+ "what_it_means": "Your employer must tell you what a medical test is for, discuss the results with you privately and never share them with colleagues. Sacking you over a health status can earn you heavy compensation.",
+ "source_quotes": {
+  "decision": "It is declared that the Defendant’s disclosing of the test results to Claimant’s colleagues and locking her out of the Defendant’s premises is discriminatory and amounts to stigmatization.",
+  "amount_awarded": "in the sum of N 2, 100, 000 [two million, one hundred thousand naira]"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "nicn_6754",
+ "suit_number": "NICN/ABJ/272/2018",
+ "language": "en",
+ "parties": {
+  "claimant": "Bemshima Gilead Abako (a project staff member terminated for sexual harassment of a co-worker)",
+  "defendant": "Plan International Nigeria"
+ },
+ "what_they_asked_for": [
+  "Declare his termination of 22nd December 2017, without fair hearing or following the Personnel Manual, void",
+  "Declare that his job continued until the project ended on 28th February 2018",
+  "Pay his 13th month salary, January and February 2018 salaries and continuing salary",
+  "Pay damages and N1 million costs"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court held his termination valid and dismissed his case, ordering him to pay the organisation N200,000 costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "Clause 11.10 of the Personnel Manual lists sexual harassment of a co-worker as misconduct leading to termination, and management terminated him under it.",
+  "He was paid a month's salary in place of notice and his other final benefits, less what he owed, as the manual requires.",
+  "He was not employed on 31st December 2017, so he had no right to a 13th month salary or later salaries, and he quickly found work with other NGOs."
+ ],
+ "what_it_means": "Sexual harassment of a co-worker is a valid ground for termination if your staff manual says so. If you are paid your notice pay and benefits, the termination will usually stand.",
+ "source_quotes": {
+  "decision": "This case is hereby dismissed in its entirety.",
+  "amount_awarded": null
+ }
+}

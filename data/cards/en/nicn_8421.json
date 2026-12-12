@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8421",
+ "suit_number": "NICN/MKD/33/2022",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Okwori S. I. Emmanuel (a Benue State retiree)",
+  "defendant": "Government of Benue State, Bureau of Pensions Benue State and the Attorney General of Benue State"
+ },
+ "what_they_asked_for": [
+  "Declare that he is entitled to his pension and gratuity and that withholding them is unconstitutional",
+  "Pay N6,465, 649.36 gratuity and pension arrears for October 2015 to October 2021",
+  "Pay later pension arrears, interest and damages"
+ ],
+ "outcome": "case_struck_out",
+ "worker_side": "claimant",
+ "decision": "The court struck out his claims because his evidence did not prove the pension and gratuity he said were unpaid.",
+ "amount_awarded": null,
+ "reasons": [
+  "He gave no bank statement from 2013, when his pension started, so the court could not tell whether any of his gratuity had already been paid.",
+  "He claimed no pension from October 2015 to October 2021, yet his own bank statement showed pension paid for August 2019, so his account was inconsistent.",
+  "Pension and gratuity arrears are special damages that must be strictly proved, and they were not."
+ ],
+ "what_it_means": "To recover unpaid pension or gratuity, bring complete bank statements for the whole period. An inconsistent account of what you were paid can sink a genuine claim.",
+ "source_quotes": {
+  "decision": "This suit is hereby struck out.",
+  "amount_awarded": null
+ }
+}

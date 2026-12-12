@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8793",
+ "suit_number": "NICN/LA/07/2013",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Emmanuel Oijagbe (a staff member and union activist summarily dismissed)",
+  "defendant": "Nigerian Bottling Company Plc"
+ },
+ "what_they_asked_for": [
+  "Declare the disciplinary panel's proceedings unfair and in breach of the Code of Conduct",
+  "Declare that the Senior Staff Handbook was not part of his contract",
+  "Declare his summary dismissal of 31st December 2009 malicious victimisation for union activities, and void"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court held his dismissal justified and dismissed his case. It also dismissed the company's counter-claim for losses of N9.7m and N5.8m. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "He received payments from the company's contractors, which justified his dismissal.",
+  "Being a union official did not excuse this. He was expected to act above board, and he 'has only himself to blame'.",
+  "The company's counter-claim failed because it did not prove he was negligent or show how it arrived at the sums."
+ ],
+ "what_it_means": "Union membership does not protect you from dismissal for genuine misconduct, such as taking money from your employer's contractors. Employers must also prove any losses they claim from you.",
+ "source_quotes": {
+  "decision": "On the whole, and for the reasons given, both the claimant’s case and the defendant’s counterclaim fail.",
+  "amount_awarded": null
+ }
+}

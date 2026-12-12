@@ -1,0 +1,27 @@
+{
+ "id": "nicn_4396",
+ "suit_number": "NICN/CA/48/2016",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Promise Onete (a casual worker who lost two fingers in a machine at work)",
+  "defendant": "Bao Yao Huan Jian Iron and Steel Group CFTZ"
+ },
+ "what_they_asked_for": [
+  "Pay N50,000,000 compensation for the amputation of his left index and middle fingers",
+  "Pay N500,000 costs"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court ordered the company to pay him N3,000,000 compensation for his injury at work and N100,000 costs.",
+ "amount_awarded": "N3,000,000.00 compensation for his workplace injury; N100,000.00 costs",
+ "reasons": [
+  "In July 2010, while he was cleaning a machine in the scrap cutting unit, another staff member switched it on and it cut off two of his fingers.",
+  "He gave no evidence of his salary or dependants to justify N50 million.",
+  "Using its discretion, the court considered that he is young, can still work though not at full capacity, and was a casual worker, and set compensation at N3 million."
+ ],
+ "what_it_means": "If you are injured at work through an employer's negligence, you can get compensation, even as a casual worker. Show your salary and dependants so the court can judge a fair amount.",
+ "source_quotes": {
+  "decision": "From the foregoing, the Court will rather award the sum of N3,000,000.00 (Three Million Naira) as compensation.",
+  "amount_awarded": "THE COURT HEREBY ORDERS the Defendant to pay Claimant the sum of N3,000,000.00 (Three Million Naira) as compensation for injury sustained at workplace"
+ }
+}

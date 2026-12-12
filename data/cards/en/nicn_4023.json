@@ -1,0 +1,28 @@
+{
+ "id": "nicn_4023",
+ "suit_number": "NICN/KN/07/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Alfred Alegbe (a general manager at a project site)",
+  "defendant": "Natsana Nigeria Limited and Alhaji Auwalu Aliyu Etokhana"
+ },
+ "what_they_asked_for": [
+  "Declare that he was employed as General Manager at the Okpella site from January 2014 to March 2016 on N100,000 a month",
+  "Pay N1,109,000 unpaid salaries",
+  "Pay N312,000 unpaid feeding allowance and his rent allowance"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his case because he never adopted his amended witness statement as evidence, so his claim had nothing to stand on. Each side bears its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "After his claim was amended, he was never recalled to adopt his amended witness statement on oath in court.",
+  "A witness statement on oath is not evidence until the witness adopts it at the trial.",
+  "Without that evidence, the defendants had nothing to cross-examine on, so his case had no legs to stand on."
+ ],
+ "what_it_means": "Court procedure matters. If your statement is amended, make sure you formally adopt the new one in court, or your whole case can fail, however strong it is.",
+ "source_quotes": {
+  "decision": "The Case of the Claimant fails and is consequently, dismissed.",
+  "amount_awarded": null
+ }
+}

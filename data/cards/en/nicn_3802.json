@@ -1,0 +1,28 @@
+{
+ "id": "nicn_3802",
+ "suit_number": "NICN/IB/44/2016",
+ "language": "en",
+ "parties": {
+  "claimant": "Ganiyu Abiodun Salami (a microfinance bank staff member let go with immediate effect)",
+  "defendant": "Aiyepe Microfinance Bank Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare his suspension and summary dismissal unfair and unlawful",
+  "Put him back in his job at the level he would have reached",
+  "Pay N10,000,000 compensation and N1,000,000 special damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court found he was not dismissed but terminated with immediate effect, without the notice his contract required. It ordered the bank to pay him three months' salary in place of notice within 30 days. All his other claims failed.",
+ "amount_awarded": "Three months' salary in place of notice, to be paid within 30 days",
+ "reasons": [
+  "His contract required three months' notice once he was confirmed, but his employment was ended with immediate effect on 27th January 2016, so he is owed three months' pay.",
+  "His job was not protected by statute, so the court could not force the bank to take him back.",
+  "His N10m claim was for 'summary dismissal', which did not happen, and his N1m special damages claim had no details, so both failed."
+ ],
+ "what_it_means": "If your contract says three months' notice, being let go 'with immediate effect' entitles you to three months' pay. Ask the court for the right remedy, because claims based on the wrong facts can fail.",
+ "source_quotes": {
+  "decision": "On the whole, I hold that the claimant is entitled to his three months’ salary in lieu of notice for the termination of his employment with immediate effect.",
+  "amount_awarded": null
+ }
+}

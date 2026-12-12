@@ -1,0 +1,27 @@
+{
+ "id": "nicn_7411",
+ "suit_number": "NICN/YEN/05/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Chima Eddie I. Okoroji (a former staff member owed severance benefits)",
+  "defendant": "Hexagon Petroservices Limited"
+ },
+ "what_they_asked_for": [
+  "Pay US $182, 307. 52 and N10, 045, 049. 93 in severance benefits and outstanding pay",
+  "Pay 20% interest a year from 19th February 2003 until judgment and 10% after"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court ordered the company to pay the full US $182, 307. 52, but reduced the naira part to N3, 172, 974. 93 after taking off what he owed the company, with 10% interest a year after judgment. It refused 20% pre-judgment interest and costs.",
+ "amount_awarded": "US $182, 307. 52 foreign portion; N3, 172, 974. 93 local portion after set-off; 10% interest a year after judgment",
+ "reasons": [
+  "He proved his entitlement to both the dollar and naira portions of his severance benefits.",
+  "The company proved a set-off of N6, 332, 075: unretired IOUs of N4, 388, 550. 00, an official car worth N1, 300, 000. 00 and household items worth N643, 525. 00.",
+  "A second memo of unretired IOUs was not supported by any document, so it was not deducted."
+ ],
+ "what_it_means": "Your employer can deduct money you owe it, like unretired cash advances or company property you kept, from your final benefits, but only if it proves them with documents.",
+ "source_quotes": {
+  "decision": "It is hereby the finding of this Court that the Defendant is entitled to the set off in the sum of N6, 332, 075.",
+  "amount_awarded": "The Defendant shall pay Claimant his severance benefits and/or outstanding emoluments of US $182, 307. 52"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "nicn_9298",
+ "suit_number": "NICN/LA/589/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Balogun Yusuf Abiodun (an area manager pushed to resign)",
+  "defendant": "World Wide Commercial Ventures Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare the company's 'acceptance' of a resignation he never gave void, and his resignation emails forced and void",
+  "Pay his salaries, pension and allowances from October 2019, and issue a retirement letter",
+  "Pay a N1,000,000 relocation allowance, N296,000 expenses and gratuity"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court found he was forced to resign and ordered the company to pay one month's salary in place of notice and two months' salary as damages within 30 days, or with 10% interest. His gratuity and other claims failed.",
+ "amount_awarded": "One month's salary in place of notice; two months' salary as damages for forced resignation; 10% interest if not paid within 30 days",
+ "reasons": [
+  "The company accepted a 'resignation' dated before he actually wrote one, showing the resignation was forced.",
+  "Once the company was liable for breach of contract, general damages followed.",
+  "He produced no document showing that a gratuity proposal was ever adopted into his conditions of service, so the gratuity claim failed."
+ ],
+ "what_it_means": "A resignation forced by your employer can be treated as an unlawful ending of your job. Keep evidence like dates and emails showing you did not resign freely.",
+ "source_quotes": {
+  "decision": "The defendant is to pay 2 months salary as damages for forced resignation.",
+  "amount_awarded": null
+ }
+}

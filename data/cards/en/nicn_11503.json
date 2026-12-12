@@ -1,0 +1,28 @@
+{
+ "id": "nicn_11503",
+ "suit_number": "NICN/CA/59/2024",
+ "language": "en",
+ "parties": {
+  "claimant": "Eval John Ekpe Bassey (a recognised traditional ruler whose monthly stipend was stopped)",
+  "defendant": "The Attorney General of Cross River State, HRH Oval Solomon Edward (Paramount Ruler, Abi Local Government Area) and the Secretary, Abi Traditional Rulers Council"
+ },
+ "what_they_asked_for": [
+  "Declare that stopping his monthly entitlement was unlawful",
+  "Pay ?1,000,000.00 unpaid stipends of ?40,000.00 a month for 25 months",
+  "Pay damages and costs"
+ ],
+ "outcome": "other",
+ "worker_side": "claimant",
+ "decision": "The court did not decide his claim. It found that a traditional ruler's allowance is not an employment matter, so it had no jurisdiction, and it transferred the case to the Cross River State High Court.",
+ "amount_awarded": null,
+ "reasons": [
+  "His certificate of recognition as a traditional ruler is not an offer of employment and does not create an employer-employee relationship.",
+  "There was no regular salary, and the allowance is fixed at the governor's discretion under the Traditional Rulers Law, so it is not wages.",
+  "Section 24(2) of the National Industrial Court Act requires the court to transfer, not strike out, a case it cannot hear."
+ ],
+ "what_it_means": "Not every payment from government is a salary. A traditional ruler's allowance is governed by the Traditional Rulers Law, so disputes over it go to the State High Court, not the National Industrial Court.",
+ "source_quotes": {
+  "decision": "I hereby pursuant to the provision of section 24(2) of the National Industrial Court Act, 2006, order transfer of this suit to High Court of justice of Cross River State",
+  "amount_awarded": null
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "nicn_4827",
+ "suit_number": "NICN/ABJ/280/2018",
+ "language": "en",
+ "parties": {
+  "claimant": "Lucia Balonwu (a staff member who resigned because of a hostile work environment)",
+  "defendant": "Voluntary Service Overseas (VSO) International"
+ },
+ "what_they_asked_for": [
+  "Declare that VSO's actions made her work conditions so bad she could not reasonably stay",
+  "Declare that her resignation was in fact a 'constructive dismissal'",
+  "Pay her salaries for the next 13 years and N500 million aggravated damages",
+  "Pay N2 million costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared that her resignation, forced by a hostile and humiliating work environment, was a constructive dismissal, and ordered VSO to pay her N1,000,000 damages within 30 days, or with 10% interest a year. Her other claims failed.",
+ "amount_awarded": "N1 Million general damages for constructive dismissal; 10% simple interest a year if not paid within 30 days",
+ "reasons": [
+  "VSO's actions and inactions materially harmed her working conditions, so she could not reasonably be expected to continue.",
+  "When an employer forces a worker to resign, as when it asks the worker to resign, the law treats it as constructive dismissal and damages can be awarded.",
+  "She could not claim 13 years of future salary, and separate aggravated damages for the same acts would have compensated her twice."
+ ],
+ "what_it_means": "If your employer makes your job unbearable or pushes you to resign, the law can treat your resignation as a dismissal. This is called constructive dismissal, and you can claim damages.",
+ "source_quotes": {
+  "decision": "It is declared that in the light of the prevailing hostile and humiliating work environment that gave rise to the claimant’s purported resignation, the said resignation was tantamount to a “ Constructive Dismissal” by the defendant.",
+  "amount_awarded": "It is ordered that the defendant shall within 30 days of this judgment pay to the claimant the sum of N1 Million only"
+ }
+}

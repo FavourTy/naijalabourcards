@@ -1,0 +1,30 @@
+{
+ "id": "nicn_2900",
+ "suit_number": "NICN/YEN/73/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Beauty Umbu (a local government staff member who was retired)",
+  "defendant": "Local Government Service Commission, the Attorney-General and Commissioner for Justice, and Southern Ijaw Local Government Council"
+ },
+ "what_they_asked_for": [
+  "Declare that she is still an employee of Southern Ijaw Local Government Council",
+  "Declare that she has not reached the retirement age of 60",
+  "Give her back her job",
+  "Pay her salary from September 2017, at N33,500 a month",
+  "Pay her N160,350 special damages and N2,000,500 general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared that she is still the council's employee and has not reached retirement age, and ordered that she be given back her job and paid her salary from September 2017 at N33,500 a month, within 30 days. It refused her claims for damages and dismissed the council's own claim against her.",
+ "amount_awarded": "N33,500.00 a month salary from September 2017 to the date of judgment",
+ "reasons": [
+  "She had not reached the compulsory retirement age of sixty, so she was still an employee.",
+  "The rules on qualifications that the council relied on came into effect in 2006, after her promotions from 1998 to 2006. Rules made later cannot be applied backwards to her.",
+  "Damages were refused because, when a job contract is broken, the court puts the worker back where she should have been. It does not give extra money on top."
+ ],
+ "what_it_means": "If your employer retires you before your retirement age, the court can bring you back and order your unpaid salary. Rules made after you were promoted usually cannot be used against you later.",
+ "source_quotes": {
+  "decision": "I direct the Defendants to reinstate the Claimant to her right position as a staff of the 3rd Defendant.",
+  "amount_awarded": "I direct the 3rd Defendant to pay the Claimant her monthly salaries from the month of September, 2017 at Thirty Three Thousand, Five Hundred Naira (N33,500.00) per month to date."
+ }
+}

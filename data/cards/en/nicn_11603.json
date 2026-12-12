@@ -1,0 +1,29 @@
+{
+ "id": "nicn_11603",
+ "suit_number": "NICN/JOS/28/2025",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr I. Maji Akor (a retired University of Jos lecturer)",
+  "defendant": "University of Jos, its Vice-Chancellor, Registrar, Dean of Postgraduate Studies, Head of Political Science and Mr Oko Martin Amoji"
+ },
+ "what_they_asked_for": [
+  "Accept his declaration of age and change his retirement date, withdraw the retirement letter and restore him to the staff list",
+  "Pay ?44,595,730.00 in salaries and emoluments",
+  "Pay his postgraduate supervision allowance and ?1,116,000.00 witness allowance",
+  "Pay ?60,000,000.00 damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court refused to reopen his retirement, which earlier courts had already decided, and dismissed most claims. It ordered the University to pay him ?20,000.00 postgraduate supervision allowance for 2013/2014 within 30 days, or with 10% interest a year.",
+ "amount_awarded": "?20,000.00 postgraduate supervision allowance for 2013/2014 (as written in the judgment); 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "His retirement date and rank had already been decided by this court and the Court of Appeal, so they could not be decided again.",
+  "He proved he supervised a postgraduate student before retiring, so he earned that allowance.",
+  "His witness allowance claim concerned Federal High Court proceedings, which this court cannot review, and his other money claims were not proved."
+ ],
+ "what_it_means": "Once courts have finally decided your retirement date, you cannot keep reopening it. But you can still claim allowances you earned for work done before you retired.",
+ "source_quotes": {
+  "decision": "Relief 7 succeeds in part.",
+  "amount_awarded": "The 1st Defendant, the University of Jos, shall pay to the Claimant the sum of ? 20,000.00 (twenty thousand Naira only)"
+ }
+}

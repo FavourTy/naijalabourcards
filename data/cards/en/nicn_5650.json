@@ -1,0 +1,28 @@
+{
+ "id": "nicn_5650",
+ "suit_number": "NICN/LA/94/2015",
+ "language": "en",
+ "parties": {
+  "claimant": "Uchechi Agomuo (a former staff member whose employment was terminated)",
+  "defendant": "General Electric International Operations (Nig) Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare his termination wrongful and order GE to revoke it",
+  "Pay N60,003,328.57 in entitlements",
+  "Pay 10% interest on the judgment sum"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court found he was employed by GE but dismissed his claims for lack of proof. It also dismissed GE's counter-claim over company files. Each side bears its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "GE treated him as its employee even though he signed his offer late, so it could not deny the employment contract.",
+  "But he did not plead the material facts or prove his entitlement to the N60 million, and the court cannot fix gaps in a party's pleadings.",
+  "GE's counter-claim failed because its computer documents were expunged for not meeting section 84 of the Evidence Act."
+ ],
+ "what_it_means": "Even if you were clearly employed, you must plead and prove each sum you claim. Computer printouts and emails also need a section 84 certificate to be accepted as evidence.",
+ "source_quotes": {
+  "decision": "In light of the findings of this court above, I must refuse all the reliefs sought by the claimant here and dismiss same for lack of proof of entitlement to any of the reliefs.",
+  "amount_awarded": null
+ }
+}

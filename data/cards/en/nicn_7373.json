@@ -1,0 +1,28 @@
+{
+ "id": "nicn_7373",
+ "suit_number": "NICN/YEN/26/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Oghwie Anthony Omote (an oil services worker declared redundant)",
+  "defendant": "Baker Hughes Company Limited and Baker Hughes Incorporated"
+ },
+ "what_they_asked_for": [
+  "Declare his redundancy letter void because it came from the wrong company",
+  "Or pay him redundancy benefits under a voluntary redundancy programme",
+  "Pay N200,000,000 general damages"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his case for lack of proof. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "The redundancy programme document he relied on applied only in Gabon and Congo, not Nigeria, and had nothing to do with his contract.",
+  "He was paid N14,061,005.408 as terminal benefits and signed that it was a full and final payment with no further claims.",
+  "His claim that he signed under duress was not believed, since he said nothing for over a year. Accepting final benefits makes the ending of the job mutual."
+ ],
+ "what_it_means": "If you collect your final benefits and sign that you have no further claims, it is very hard to sue later. Raise any objection immediately, before or when you sign.",
+ "source_quotes": {
+  "decision": "The suit fails for want of proof, and same is hereby dismissed.",
+  "amount_awarded": null
+ }
+}

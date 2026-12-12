@@ -1,0 +1,28 @@
+{
+ "id": "nicn_4495",
+ "suit_number": "NICN/MAID/04/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr Abdullahi Iliyasu (a polytechnic lecturer who resigned after his PhD)",
+  "defendant": "Ramat Polytechnic, Maiduguri"
+ },
+ "what_they_asked_for": [
+  "Declare his resignation valid and order the polytechnic to accept it",
+  "Declare that it cannot make him serve for two years because it did not sponsor his PhD in Malaysia",
+  "Process his gratuity and pay N382,398.90 promotion salary arrears and other unpaid salary"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court ruled for the polytechnic on its counter-claim. It held that he breached his bond to serve two years and ordered him to refund N1,500,000 for his earlier study at Usmanu Danfodiyo University, Sokoto, and the salaries paid to him from October 2014 to June 2016. Each side bears its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "In cross-examination he admitted signing a bond to serve the polytechnic for two years after his study leave and agreeing to refund training costs if he did not.",
+  "The bond and the scheme of service spelt out the consequences, and a sum fixed in a bond is a genuine estimate of loss that can be recovered.",
+  "Under equity, a person who seeks fairness must come with clean hands, and he broke the bond he signed."
+ ],
+ "what_it_means": "If your employer sponsored your studies and you signed a bond to serve, resigning early can mean refunding the training costs and salaries. Read your bond before you resign.",
+ "source_quotes": {
+  "decision": "I hold that in the premises of these evidences before me the counter claim succeeds.",
+  "amount_awarded": null
+ }
+}

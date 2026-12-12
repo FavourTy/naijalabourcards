@@ -1,0 +1,26 @@
+{
+ "id": "nicn_3973",
+ "suit_number": "NICN/MKD/55/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Imoter Samuel Kyausu (first son and next of kin of a deceased local government worker)",
+  "defendant": "Benue State Local Government Pensions Board, the Bureau for Local Government and Chieftaincy Affairs, the Attorney General and the Governor of Benue State"
+ },
+ "what_they_asked_for": [
+  "Enter summary judgment for his late father's computed benefits, without a full trial"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court granted summary judgment and ordered the defendants to pay N17,894,779.20 of his late father's benefits within 30 days, or with 10% interest a year.",
+ "amount_awarded": "N17,894,779.20 of his late father's benefits; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "His father worked for the Benue State Government and died in 2016. With letters of administration, the son submitted the claim and the benefits were computed.",
+  "The state's defence was only a general denial, which counts as admitting the specific facts. It raised no real defence.",
+  "A backlog of unpaid claims is not a defence: a dead worker's family's right to his benefits does not disappear because government is behind on payments."
+ ],
+ "what_it_means": "When a worker dies, the family can claim the benefits with letters of administration. If the government only says it has a backlog, the court can order payment without a full trial.",
+ "source_quotes": {
+  "decision": "It is therefore fairly apparent that the defendants have not shown that the case raises a triable issue hence I hold that the Claimant’s motion for summary judgment succeeds.",
+  "amount_awarded": "Judgment is hereby entered against the Defendants jointly and severally in favour of the claimant to the tune of (N17,894,779.20)"
+ }
+}

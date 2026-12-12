@@ -1,0 +1,30 @@
+{
+ "id": "nicn_10271",
+ "suit_number": "NICN/BEN/10/2023",
+ "language": "en",
+ "parties": {
+  "claimant": "Miss Dorcas Ailueghianomon Aigbodion (a worker kept on suspension without pay since April 2015)",
+  "defendant": "UIDC Securities Limited"
+ },
+ "what_they_asked_for": [
+  "Declare her continuing suspension since 30th April 2015 wrongful",
+  "Pay all her salaries from May 2015 at N40,562.97 a month until judgment",
+  "Pay her pension contributions to Leadway Pensure",
+  "Pay her unpaid salaries for March and April 2015",
+  "Pay N5,000,000 general damages and N1,000,000 costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held her suspension without pay wrongful and ordered the company to pay N4,989,245.31 salary arrears, N81,125.94 for March and April 2015, and N200,000 costs within 60 days, or with 10% interest a year, and to remit her pension. It refused general damages.",
+ "amount_awarded": "N 4,989,245.31k salary arrears from May 2015 to judgment; N 81,125.94K salary for March and April 2015; N 200,000.00K costs; pension contributions from April 2015 to be paid to Leadway Pensure; 10% interest a year if not paid within 60 days",
+ "reasons": [
+  "The parties never meant that she could be suspended without pay for so long. Keeping her suspended from 2015 until 2023 and beyond was oppressive, wrongful and a breach of her employment terms.",
+  "The company admitted in its own letters that it had not paid her March and April 2015 salaries.",
+  "Since she was paid her salaries for the whole suspension, she was already compensated, so general damages were refused."
+ ],
+ "what_it_means": "An employer cannot leave you suspended without pay for years. If it does, a court can order it to pay all the salary you missed during the suspension.",
+ "source_quotes": {
+  "decision": "In conclusion, the case of the claimant succeeds in substantial part, and it is hereby declared and ordered as follows",
+  "amount_awarded": "The defendant is ordered to pay Claimant a sum of N 4,989,245.31k as arrears of salary for the period of her wrongful suspension"
+ }
+}

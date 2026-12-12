@@ -1,0 +1,28 @@
+{
+ "id": "nicn_5901",
+ "suit_number": "NICN/LA/602/2016",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Monday Itodo (a staff member and union official dismissed over dividend warrant processing)",
+  "defendant": "GTL Registrar Limited"
+ },
+ "what_they_asked_for": [
+  "Declare his dismissal of 20th February 2014 void because it punished his union (ASSBIFI) activities",
+  "Reinstate him",
+  "Or convert the dismissal to termination and pay his salaries, allowances and benefits"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court found he was not dismissed for union activities, but set the dismissal aside because his handbook punished negligence with termination, not dismissal. It ordered a termination letter, his full salary from June 2013 to February 2014, salary in place of notice and any terminal benefits within 30 days.",
+ "amount_awarded": "Full salary and allowances from June 2013 to February 2014; salary in place of notice; terminal benefits, if any; to be paid within 30 days",
+ "reasons": [
+  "The investigation found him negligent in processing dividend warrants. Being a union executive does not excuse poor performance of official duties.",
+  "The company's handbook sets termination, not summary dismissal, as the penalty for negligence.",
+  "Suspension cannot exceed 12 months, so the case should have ended by June 2013. He remained an employee until February 2014 and is owed pay for that period."
+ ],
+ "what_it_means": "Your employer must use the penalty its own handbook sets for the offence. Union membership protects you from victimisation, but it does not shield you from discipline for real negligence.",
+ "source_quotes": {
+  "decision": "The letter of dismissal dated 20 th February 2014, issued by the defendant to the claimant is set aside.",
+  "amount_awarded": null
+ }
+}

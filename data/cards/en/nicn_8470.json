@@ -1,0 +1,26 @@
+{
+ "id": "nicn_8470",
+ "suit_number": "NICN/BAU/01/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Ubayo Juji (a polytechnic staff member who got a new job at a university)",
+  "defendant": "The Federal Polytechnic Bauchi"
+ },
+ "what_they_asked_for": [
+  "Declare that, under the staff manual, the polytechnic cannot refuse to release him to take up an appointment at Federal University, Gashua"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court declared that the polytechnic had no right to stop him leaving, and ordered it to complete the process of releasing him to take up his new appointment at Federal University, Gashua. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "He gave three months' notice of withdrawal of service, as the staff manual requires, and an employer cannot reject a valid notice to leave.",
+  "The polytechnic held his release while it investigated alleged misconduct, but it could only discipline him during the notice period.",
+  "It failed to finish its investigation within the three months, so it could not keep him."
+ ],
+ "what_it_means": "Once you give the notice your contract requires, you can leave for a new job. Your employer can only discipline you during the notice period and cannot hold you indefinitely.",
+ "source_quotes": {
+  "decision": "It is accordingly hereby declared that the Defendant has no right whatsoever to deny the Claimant his right to withdraw from its service",
+  "amount_awarded": null
+ }
+}

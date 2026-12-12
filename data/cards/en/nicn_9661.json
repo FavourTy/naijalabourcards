@@ -1,0 +1,27 @@
+{
+ "id": "nicn_9661",
+ "suit_number": "NICN/JOS/17/2021",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Elizabeth Omowunmi Dada (an administrative and personnel manager on renewable contracts from 2005 to 2020)",
+  "defendant": "Nigerian Electricity Supply Corporation (Nigeria) Limited"
+ },
+ "what_they_asked_for": [
+  "Declare that she is entitled to the long service gratuity in her employment letters",
+  "Pay N18,443,970.00 as long service gratuity"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held that she has a right to long service gratuity, but not to her N18.4m figure. It ordered the company to calculate and pay it within 30 days at the scale of her last contract renewal, less what she received in her Retirement Savings Account, or pay 5% interest a month. No costs were awarded.",
+ "amount_awarded": "Long service gratuity at the scale of her last contract renewal, less amounts already received in her Retirement Savings Account; 5% interest a month if not paid within 30 days",
+ "reasons": [
+  "Her original and renewed employment letters promised a long service gratuity after five years, and joining the contributory pension scheme did not cancel that right.",
+  "The gratuity document said it is calculated up to the corporation's normal retirement age, and she turned 55 in 2010.",
+  "She calculated hers to 2020, when her contract ended, and her figures were unclear, so she did not prove N18.4m."
+ ],
+ "what_it_means": "A gratuity promised in your employment letter can survive a switch to the contributory pension scheme. But it is calculated under the rules in the gratuity document, such as up to retirement age.",
+ "source_quotes": {
+  "decision": "In conclusion, it is important to highlight that while the claimant has proven her right to long service gratuity, her claim is only partially supported.",
+  "amount_awarded": null
+ }
+}

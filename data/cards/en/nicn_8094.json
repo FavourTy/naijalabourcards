@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8094",
+ "suit_number": "NICN/LA/ /2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Akihomi Keneth Moloame (a site engineer unpaid since December 2017)",
+  "defendant": "Concept Point Nigeria Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare his employment still valid until properly terminated",
+  "Pay N1,800,000 salaries for January to December 2018 and N150,000 a month after",
+  "Pay 25% interest and N500,000 costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held his employment ended on 23rd November 2018, when the termination email reached his lawyer, and ordered the company to pay his salaries from January to November 2018 at N150,000 a month, with 10% interest and N200,000 costs.",
+ "amount_awarded": "Salaries from January to November 2018 at N150,000 a month; N200,000 costs; 10% interest a year starting one month after judgment",
+ "reasons": [
+  "A termination takes effect when the worker actually receives it. The company could not prove he saw its email before it was forwarded to his lawyer on 23rd November 2018.",
+  "The company gave no evidence that he was paid only when there was work, and his monthly payments looked like a regular salary.",
+  "So he is owed his monthly salary up to the date the termination reached him, but not after."
+ ],
+ "what_it_means": "Your job is not ended until you actually receive the termination. Until then, your employer still owes your salary, even if it claims it sent an email earlier.",
+ "source_quotes": {
+  "decision": "I therefore hold that the Defendant will pay the Claimant his salaries from January 2018-November 2018",
+  "amount_awarded": "I therefore hold that the Defendant will pay the Claimant his salaries from January 2018-November 2018 at the rate of N150,000"
+ }
+}

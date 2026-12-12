@@ -1,0 +1,28 @@
+{
+ "id": "nicn_3447",
+ "suit_number": "NICN/YEN/25/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Ekwelem Chinenye (a worker who resigned after being posted away when she returned from maternity leave)",
+  "defendant": "Acron Medical Consultants Limited"
+ },
+ "what_they_asked_for": [
+  "Pay her N565,000: three months' salary (September to November 2016), her 2016 December bonus and her gratuity",
+  "Pay 10% interest on that sum from when she filed the case",
+  "Give her the receipts for the tax taken from her salary"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court ordered the company to pay her the full N565,000 she claimed plus N100,000 costs within 30 days, or with 10% interest a year, and to give her the tax receipts. It refused interest for the period before judgment.",
+ "amount_awarded": "N 565,000.00 for three months' salary, December bonus and gratuity; N 100,000 costs; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "The company said she was absent without leave, but it had approved her maternity leaves before and kept paying her for those months, so it knew she was on maternity leave. Taking the money back later was wrong and illegal under the Labour Act.",
+  "The company admitted taking tax (PAYE) from her pay and sending it to the Rivers State Government, so it must give her proof of those payments.",
+  "Interest for the time before judgment is only given when it is based on a contract or law and properly claimed and proved, and that was not shown here."
+ ],
+ "what_it_means": "An employer that knew you were on maternity leave and paid you cannot later claim you were absent and take the money back. Your employer must also show proof that tax taken from your pay was sent to the government.",
+ "source_quotes": {
+  "decision": "On the whole, I hold that the Claimant is entitled to her claim and I order as follows",
+  "amount_awarded": "That the Defendant shall pay to the Claimant the sum of N 565,000.00 (Five Hundred and Sixty Five Thousand naira) only"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "nicn_9495",
+ "suit_number": "NICN/BEN/27/2022",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Roseline Efomo Edeoboigbe (a staff member of an accounting firm)",
+  "defendant": "An Jous Uku Eweka & Company (Chartered Accountants) and Michael Itua Enaboifo"
+ },
+ "what_they_asked_for": [
+  "Declare her termination malicious and wrongful",
+  "Pay N 315,200.00 salary shortfalls from March 2013 to November 2021",
+  "Pay N 502,400.00 pension arrears",
+  "Pay general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared her termination wrongful and awarded N1,000,000 general damages and costs, payable within 30 days or with 10% interest a year. Her salary shortfall and pension claims were refused.",
+ "amount_awarded": "N 1m general damages for wrongful termination; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "Her termination was wrongful and unjustifiable, but because the firm paid a month's salary in place of notice as her contract required, her employment still ended.",
+  "General damages are available whenever a contract is broken, and she suffered trauma and financial hardship.",
+  "Her salary shortfall and pension claims were special damages that had to be proved precisely, and they were not."
+ ],
+ "what_it_means": "Even if your employer pays notice, a wrongful termination can still earn you damages. Claims for unpaid salary or pension need exact figures and documents.",
+ "source_quotes": {
+  "decision": "The termination of the Claimant’s employment is wrongful.",
+  "amount_awarded": "A sum of N 1m is awarded as general damages in favour of the Claimant for wrongful termination"
+ }
+}

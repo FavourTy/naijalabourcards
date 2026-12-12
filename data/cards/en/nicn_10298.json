@@ -1,0 +1,29 @@
+{
+ "id": "nicn_10298",
+ "suit_number": "NICN/ABK/04/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr Okoro Francis Ekuma (a doctor whose salary was stopped and whose appointment was then terminated)",
+  "defendant": "Alex Ekwueme Federal Teaching Hospital, Abakaliki, its Chief Medical Director and its Board of Management"
+ },
+ "what_they_asked_for": [
+  "Declare the termination of his appointment by the letter of 16th December 2019 wrongful, null and void",
+  "Put him back in his job",
+  "Pay all his salaries and benefits from when his salary was stopped until judgment at N375,089.23 a month",
+  "Pay N5,000,000 damages"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court set aside the termination, ordered the hospital to take him back and pay all his salaries from when they were stopped at N375,089.23 a month, and awarded N1,000,000 damages and N1,000,000 costs, with 25% simple interest a year.",
+ "amount_awarded": "All salaries and benefits from when his salary was stopped until judgment at N375,089.23 per month; N1,000,000 general damages; N1M costs; 25% simple interest a year on the judgment sums",
+ "reasons": [
+  "The hospital said he absconded from duty but gave no specific dates when he was absent, so the claim was only speculation.",
+  "His salary was stopped long before the termination, with no suspension, no reason given and no chance to answer any misconduct, so the procedure was not followed.",
+  "His job had statutory flavour (it is governed by law), so reinstatement is the normal result of an unlawful termination, and stopping earned pay without reason also earned him compensation."
+ ],
+ "what_it_means": "If your job is governed by law, as in federal hospitals, your employer must follow its rules before stopping your pay or sacking you. If it does not, a court can give you your job back with all your unpaid salary.",
+ "source_quotes": {
+  "decision": "I therefore declare unlawful the stoppage of his salaries and reiterate the setting aside of the termination of his appointment.",
+  "amount_awarded": "The sum of N1,000,000 (One Million Naira) general damages for the psychological injuries and physical deprivations suffered by the claimant"
+ }
+}

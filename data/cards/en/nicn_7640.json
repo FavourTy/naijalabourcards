@@ -1,0 +1,28 @@
+{
+ "id": "nicn_7640",
+ "suit_number": "NICN/LA/280/2016",
+ "language": "en",
+ "parties": {
+  "claimant": "Olalekan Saheed Salami (a business manager dismissed over altered commission on turnover)",
+  "defendant": "Diamond Bank Plc"
+ },
+ "what_they_asked_for": [
+  "Declare his dismissal a breach of his contract, the disciplinary grid and his right to fair hearing",
+  "Declare that reporting his dismissal to the CBN and NDIC was unlawful",
+  "Declare he does not owe the bank the unproven debt, and that his employment still subsists"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held his dismissal wrongful and ordered the bank to pay N2,013,543.66 (two months' salary) and refund N1,015,095.22 wrongly deducted, and to tell the CBN and NDIC the outcome. On the bank's counter-claim, he was ordered to repay N10,274,919.15 in loans. Both sums carry 10% interest.",
+ "amount_awarded": "N 2,013,543.66 damages (two months' salary); N 1,015,095.22 refund of earned income deducted; 10% interest on the judgment sums",
+ "reasons": [
+  "The dismissal breached his contract and the bank's own disciplinary grid, so it was wrongful.",
+  "Taking already earned income from his account breached ILO Convention 95 and the Labour Act.",
+  "He still had to repay the loans he took from the bank, because a wrongful dismissal does not cancel a staff loan."
+ ],
+ "what_it_means": "Your employer must follow its own disciplinary rules and cannot take back pay you have already earned. But staff loans remain debts you must repay even after a wrongful dismissal.",
+ "source_quotes": {
+  "decision": "IT IS DECLARED the purported dismissal of the Claimant’s employment by the Defendant is in breach of the Claimant’s contract of employment, the disciplinary grid and therefore wrongful.",
+  "amount_awarded": "The Defendant is therefore ordered to pay the Claimant the sum of N 2,013,543.66"
+ }
+}

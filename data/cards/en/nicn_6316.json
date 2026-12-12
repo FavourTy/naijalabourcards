@@ -1,0 +1,29 @@
+{
+ "id": "nicn_6316",
+ "suit_number": "NICN/CA/60/2015",
+ "language": "en",
+ "parties": {
+  "claimant": "Sarah A. Ayuk (a Grade Level 7 staff member whose appointment was terminated; the judgment's heading lists the parties wrongly)",
+  "defendant": "Her employer (not clearly named in the judgment text)"
+ },
+ "what_they_asked_for": [
+  "Declare her termination unlawful and void for not following due process",
+  "Reinstate her at Grade Level 7 Step 4",
+  "Pay her salary arrears at #101, 616, 33 a month",
+  "Pay #500,000.00 legal costs and #10,000,000.00 general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared her termination irregular, unlawful and void for not following due process, and ordered her reinstated without loss of seniority, with N100,000 costs. It refused general damages and her legal fees claim.",
+ "amount_awarded": "N100, 000.00 costs; reinstatement without loss of seniority",
+ "reasons": [
+  "Her appointment was terminated without following the required procedure, so the termination was void.",
+  "Since she was reinstated, also awarding damages would compensate her twice, because reinstatement and damages do not go together.",
+  "Her legal fees claim was speculative, because the agreement with her lawyer did not itemise the work and charges as the law requires."
+ ],
+ "what_it_means": "Where your job is protected by rules your employer must follow, a termination without due process can be cancelled and you can be reinstated. You get either reinstatement or damages, not both.",
+ "source_quotes": {
+  "decision": "It is hereby declared that the termination of the claimants appointment by the defendant is grossly irregular, unlawful, null and void same not having followed due process.",
+  "amount_awarded": null
+ }
+}

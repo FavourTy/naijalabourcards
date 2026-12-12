@@ -1,0 +1,29 @@
+{
+ "id": "nicn_4299",
+ "suit_number": "NICN/UY/33/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr Inih A. Ebong (a University of Uyo lecturer suspended and sacked after suing his employer)",
+  "defendant": "University of Uyo, its Registrar and its Governing Council"
+ },
+ "what_they_asked_for": [
+  "Declare the stopping of his salary, his indefinite suspension and his termination unlawful and void",
+  "Declare that suspending him for taking his employer to court breached his right of access to court",
+  "Reinstate him and pay all his salaries and entitlements since 2001",
+  "Pay his sabbatical salaries and damages"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court declared his salary stoppage, suspension and termination unlawful and malicious. It ordered the University to reinstate him from 28th March 2002, pay all his salaries and entitlements since August 2001 plus three years of sabbatical pay, and pay N10,000,000 damages within 30 days.",
+ "amount_awarded": "All salaries, allowances and entitlements since 1st August 2001; full annual salaries and allowances for the 2001/2002, 2007/2008 and 2014/2015 sabbatical years; N10,000,000.00 aggravated and exemplary damages",
+ "reasons": [
+  "The University stopped his salary, suspended him indefinitely and terminated him without following due process.",
+  "Suspending a worker for taking the employer to court breaches the constitutional right of access to court.",
+  "The termination was driven by malice and improper motives, and he suffered since 2002, so aggravated and exemplary damages were justified."
+ ],
+ "what_it_means": "Your employer cannot punish you for going to court. If a public university sacks you without due process or out of malice, a court can reinstate you with all your back pay.",
+ "source_quotes": {
+  "decision": "A declaration that the indefinite suspension of the Claimant from duties for taking his employer to court was a flagrant breach of the Claimant’s right of access to court",
+  "amount_awarded": "An order for the Defendants to pay the Claimant the sum of N10,000,000.00 as aggravated and exemplary damages."
+ }
+}

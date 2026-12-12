@@ -1,0 +1,28 @@
+{
+ "id": "nicn_7052",
+ "suit_number": "NICN/MKD/35/2021",
+ "language": "en",
+ "parties": {
+  "claimant": "Orduen Dura (a member of the Nigeria Union of Journalists, Benue Council)",
+  "defendant": "Nigeria Union of Journalists (NUJ National Headquarters), its National President and National Secretary, and Benue State officials and electoral committee members"
+ },
+ "what_they_asked_for": [
+  "Declare it unconstitutional to clear candidates who did not attend 50% of meetings",
+  "Declare it unconstitutional to disqualify a candidate without a fair hearing",
+  "Declare the N5,000 biometrics fee for voting unconstitutional"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "none",
+ "decision": "The court nullified the NUJ Benue Council election of 3rd July 2021, disqualified the two candidates wrongly cleared, restored a wrongly disqualified candidate, set aside the N5,000 voting fee and ordered a fresh election by a caretaker committee. Each side bears its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "Two chairmanship candidates did not meet the 50% meeting-attendance rule in Article 6(7)(f) of the NUJ Constitution, so clearing them was void.",
+  "Disqualifying a candidate without a fair hearing breached the union's constitution.",
+  "The NUJ Constitution does not make paying a N5,000 biometrics fee a condition for voting, so it was set aside."
+ ],
+ "what_it_means": "A union must follow its own constitution in elections. Members can go to the National Industrial Court to challenge unfair disqualifications or illegal voting fees.",
+ "source_quotes": {
+  "decision": "The Nigerian Union of Journalist Election conducted on the 3/7/2021 is hereby declared null and void and accordingly set aside.",
+  "amount_awarded": null
+ }
+}

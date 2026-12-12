@@ -1,0 +1,28 @@
+{
+ "id": "nicn_3121",
+ "suit_number": "NICN/NICN/356/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Davis Lorember (a security man at an estate, employed without an appointment letter)",
+  "defendant": "Jaccee Property Nigeria Limited and Chief Emmanuel Ezeoku"
+ },
+ "what_they_asked_for": [
+  "Pay him N816,000 salary arrears from August 2013 to October 2017",
+  "Pay him N2,000,000 exemplary damages",
+  "Pay N200,000 costs and 21% interest"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court ordered the defendants to pay his N816,000 salary arrears and N16,000 (one month's salary) for ending his job without notice, within 30 days or with 10% interest a year. It did not award the exemplary damages he asked for.",
+ "amount_awarded": "N816,000.00 salary arrears; N16,000.00 one month's salary in place of notice; N100,00 costs (as written in the judgment); 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "The company let him stay at his post from August 2013 until he was thrown out on 12th October 2017, so it could not deny that he was its staff.",
+  "As permanent staff, section 11 of the Labour Act gave him one month's notice or a month's pay instead. He got neither, so ending his job was wrongful.",
+  "So he is owed his 51 months of unpaid salary plus one month's pay in place of notice."
+ ],
+ "what_it_means": "Even without an appointment letter, if your employer keeps letting you work, it cannot later deny you are its staff. It must pay what it owes you, and give notice or a month's pay before ending your job.",
+ "source_quotes": {
+  "decision": "The case of the claimant succeeds substantially in that he is entitled to be paid his arrears of salary and payment of one month salary in lieu of notice.",
+  "amount_awarded": "The defendants are hereby ordered to pay the claimant his arrears of salary in the sum of N816,000.00 (Eight Hundred and Sixteen Thousand Naira) only."
+ }
+}

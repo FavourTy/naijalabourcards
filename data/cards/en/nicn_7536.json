@@ -1,0 +1,29 @@
+{
+ "id": "nicn_7536",
+ "suit_number": "NICN/LA/382/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Oluwaseyi Ariyo (a worker terminated on 'reorganisation' grounds)",
+  "defendant": "Givanas Industry Nigeria Limited"
+ },
+ "what_they_asked_for": [
+  "Declare her termination of 25th July 2019 a disguised redundancy without benefits, and unlawful",
+  "Pay N5,520,000 (two years' salary) as damages and N1,000,000 for unpaid redundancy benefits",
+  "Declare the deductions from her salary unlawful and refund them",
+  "Pay solicitor's fees and costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared her termination unlawful and the deductions from her salary illegal. It ordered the company to pay the balance of her one month's notice pay, refund N765,389.33 deducted over ten months and pay N350,000 costs, with 10% interest a year. Her redundancy and damages claims failed.",
+ "amount_awarded": "N 191,110.93 one month's salary in place of notice, less N 92,000 already paid; N 765,389.33 refund of deductions from her salary; N 350,000 costs; 10% interest a year",
+ "reasons": [
+  "She was paid only N92,000 as notice pay, less than one month's salary of N191,110.93, so the termination did not follow the contract.",
+  "Deducting from a worker's earned salary without lawful basis is unlawful and against public policy, so the N765,389.33 must be refunded.",
+  "She did not prove the termination was really a redundancy, so the redundancy-based claims failed."
+ ],
+ "what_it_means": "Your employer cannot make unlawful deductions from your salary, and if it does, you can get them back. Notice pay must equal your full monthly salary.",
+ "source_quotes": {
+  "decision": "It is declared that the termination of the Claimant’s employment by the Defendant via a letter dated 25th July 2019 is unlawful .",
+  "amount_awarded": "It is ordered that the Defendant pay the Claimant the sum of N 765,389.33"
+ }
+}

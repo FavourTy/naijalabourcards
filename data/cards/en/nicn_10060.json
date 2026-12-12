@@ -1,0 +1,28 @@
+{
+ "id": "nicn_10060",
+ "suit_number": "NICN/JOS/25/2018",
+ "language": "en",
+ "parties": {
+  "claimant": "Uyakonwu Gladys (a worker at an electricity substation who fell ill and was later sacked)",
+  "defendant": "Jos Electricity Distribution Plc (JED)"
+ },
+ "what_they_asked_for": [
+  "Declare that her illness and the lead in her blood came from the battery bank at the Vom substation where she worked, because the company did not keep the workplace safe",
+  "Pay N3,889,485.46 in unpaid salaries, including one month's salary in place of notice",
+  "Pay N163,605 for her medical expenses"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court found her sacking wrongful because she was not given a proper month's pay in place of notice. It ordered the company to pay her N162,381.51 and N500,000 costs, with 10% interest a year if late. Her claims that the workplace made her ill failed.",
+ "amount_awarded": "N136,819.61 balance of one month's salary in place of notice and N25,561.90 balance of her September salary, total N162,381.51; ?500,000.00 costs (as written in the judgment); 10% interest a year if not paid on time",
+ "reasons": [
+  "Her witnesses showed there was lead in her blood, but none was the kind of expert who could link it to her workplace, and the medical evidence about the cause of her illness conflicted.",
+  "Her appointment letter said a confirmed worker must get one month's notice or one month's gross salary (N138,793.46). The company paid her only N1,973.85, so the termination was wrongful.",
+  "A worker who is wrongly sacked is owed everything due up to the day the job ended, so the unpaid part of her September salary was added."
+ ],
+ "what_it_means": "If your letter promises one month's notice or pay, your employer must give it in full. To claim that your workplace made you ill, you need an expert who can link your illness to the workplace, not only test results.",
+ "source_quotes": {
+  "decision": "In summary, the claimant’s case succeeds only in part.",
+  "amount_awarded": "The total amount now payable is N162,381.51."
+ }
+}

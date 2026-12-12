@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8273",
+ "suit_number": "NICN/IB/26/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "The Incorporated Trustees of Osun State Vulcanizers and Tyre Sellers Association",
+  "defendant": "Osun State Moslems Workers Association"
+ },
+ "what_they_asked_for": [
+  "Declare that the association has a right to exist",
+  "Declare it the only body allowed to coordinate tyre vulcanizing work in Osun State",
+  "Stop the other association from enrolling vulcanizers or letting its members do vulcanizing work"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "none",
+ "decision": "The court declared that the association and its members have a right to exist, but refused to declare it the only body for vulcanizers or to stop the other association. The rest of the case was dismissed for lack of proof. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "Freedom of association protects the association's right to exist and pursue its purpose.",
+  "That same freedom lets vulcanizers choose to join, or leave, any association. Its own witness admitted members joined voluntarily.",
+  "Without the 'only body' declaration, there was no basis for a perpetual injunction against the rival association."
+ ],
+ "what_it_means": "Workers and traders are free to join or leave associations. No association can force you to stay or stop you from joining another one.",
+ "source_quotes": {
+  "decision": "Accordingly, I grant the first declaratory relief sought.",
+  "amount_awarded": null
+ }
+}

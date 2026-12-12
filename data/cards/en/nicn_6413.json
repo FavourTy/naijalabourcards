@@ -1,0 +1,28 @@
+{
+ "id": "nicn_6413",
+ "suit_number": "NICN/KD/08/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Hussayn Idris Umar (a Chief Lecturer accused of sexually harassing a student)",
+  "defendant": "Federal Polytechnic Kaduna"
+ },
+ "what_they_asked_for": [
+  "Declare his termination void because a magistrate court acquitted him and the disciplinary process was unfair",
+  "Declare that his statutory appointment could not be ended as 'services no longer required'",
+  "Reinstate him and pay his salaries"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court held that his termination for gross misconduct was lawful, and on the polytechnic's counter-claim declared it valid under its laws and regulations. The polytechnic's claim for solicitor's fees failed. Each side bears its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "He was queried about the sexual harassment allegation and given a chance to be heard, so natural justice was satisfied.",
+  "The polytechnic followed the disciplinary procedure in his conditions of service and the Public Service Rules.",
+  "An acquittal in a criminal court does not stop an employer from disciplining a worker for the same conduct after a fair hearing."
+ ],
+ "what_it_means": "Being acquitted in a criminal court does not automatically save your job. An employer can still discipline you for misconduct, such as sexual harassment of a student, after a fair hearing.",
+ "source_quotes": {
+  "decision": "In other words, the termination of the appointment of the Claimant vide Exhibit C6 is not unlawful.",
+  "amount_awarded": null
+ }
+}

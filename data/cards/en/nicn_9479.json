@@ -1,0 +1,28 @@
+{
+ "id": "nicn_9479",
+ "suit_number": "NICN/LA/163/2021",
+ "language": "en",
+ "parties": {
+  "claimant": "Joseph Nazzal (a senior employee summarily dismissed in January 2021)",
+  "defendant": "Coca-Cola Hellenic Bottling Co. S.A., Nigerian Bottling Company Limited and CCB Management Services GmbH"
+ },
+ "what_they_asked_for": [
+  "Declare his summary dismissal and its confirmation on appeal wrongful and in breach of fair hearing",
+  "Set aside the dismissal",
+  "Pay his entitlements under his contract"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared his summary dismissal wrongful and ordered the companies to pay his emoluments to the date of dismissal, one month's salary in place of notice, all entitlements due on ending his job, and one year's salary as compensation, within 30 days or with 10% interest a year.",
+ "amount_awarded": "Emoluments to 18th January 2021; one month's salary in place of notice; all entitlements due on termination; one year's salary as compensation; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "The companies did not prove the misconduct they used to justify summary dismissal.",
+  "They did not issue a query before deciding he was guilty, which denied him a fair hearing.",
+  "The circumstances suggested the dismissal was meant to deny him entitlements after his first three years, which merited compensation under section 19(d) of the National Industrial Court Act."
+ ],
+ "what_it_means": "An employer must prove misconduct and give you a query to answer before summarily dismissing you. If not, the court can award compensation on top of your entitlements.",
+ "source_quotes": {
+  "decision": "It is declared that the purported summary dismissal of the claimant contained in the defendants’ letters dated 18 th of January and 26 th January 2021 is wrongful.",
+  "amount_awarded": null
+ }
+}

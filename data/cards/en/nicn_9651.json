@@ -1,0 +1,28 @@
+{
+ "id": "nicn_9651",
+ "suit_number": "NICN/MAID/02/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Ma'am Kyari (a Nursing Officer whose appointment was terminated)",
+  "defendant": "University of Maiduguri Teaching Hospital, its Chief Medical Director, its Management Board and Professor Dilli Dogo"
+ },
+ "what_they_asked_for": [
+  "Declare her termination of 2nd November 2018 illegal, unconstitutional and void",
+  "Declare that she is still in the hospital's service since 1999",
+  "Reinstate her and pay her salaries"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court held her termination for serious misconduct well founded and dismissed her case. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "After concerns about her conduct, the hospital repeatedly asked her for a medical report from a consultant psychiatrist to confirm her fitness to work, and she refused in writing, despite a reminder and five interdictions.",
+  "Refusing a lawful instruction is serious misconduct that can justify dismissal, even if it is not listed in the Public Service Rules.",
+  "She also did not plead the conditions of service or the law setting up the hospital, which her claim depended on."
+ ],
+ "what_it_means": "If your employer lawfully asks you to undergo a medical fitness check, refusing can cost you your job, even in a protected public service position.",
+ "source_quotes": {
+  "decision": "The case of the Claimant is therefore hereby dismissed for lacking in merit.",
+  "amount_awarded": null
+ }
+}

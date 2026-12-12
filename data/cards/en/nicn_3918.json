@@ -1,0 +1,29 @@
+{
+ "id": "nicn_3918",
+ "suit_number": "NICN/KD/02/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Abdullahi Patrick Arome (a store officer dismissed after repeated break-ins at the store)",
+  "defendant": "Literamed Publications Nigeria Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare his suspension and dismissal wrongful under the company's handbook",
+  "Pay his salaries and terminal entitlements",
+  "Refund and remit his contributory pension",
+  "Pay N750,000 special damages"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court held his dismissal was not wrongful and dismissed all his claims. Each side bears its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "The company's handbook allows summary dismissal, with loss of entitlements, for serious misconduct such as gross dereliction of duty, and allows suspension without pay.",
+  "The employer must prove pension remittance, and it did: it showed the cheque and pension schedule paying his contributions to Stanbic IBTC Pensions.",
+  "Damages are only for wrongful termination or dismissal, and his dismissal was not wrongful."
+ ],
+ "what_it_means": "If your handbook lists an offence as gross misconduct, your employer can dismiss you for it without notice. For pension, it is your employer's job to prove it remitted your contributions.",
+ "source_quotes": {
+  "decision": "The final result therefore, is that the case of the Claimant must and hereby fails in its entirety.",
+  "amount_awarded": null
+ }
+}

@@ -1,0 +1,1 @@
+# Card ids you have read and checked against the judgment, one per line.

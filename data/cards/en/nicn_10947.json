@@ -1,0 +1,28 @@
+{
+ "id": "nicn_10947",
+ "suit_number": "NICN/GMB/12/2023",
+ "language": "en",
+ "parties": {
+  "claimant": "Sule Baban Nana (a former Permanent Commissioner of the Gombe State Civil Service Commission)",
+  "defendant": "Gombe State Government and the Attorney-General of Gombe State"
+ },
+ "what_they_asked_for": [
+  "Pay ?4,011,675.00 severance gratuity for his service from March 2014 to May 2019",
+  "Pay ?668,612.50 leave allowances for the same period",
+  "Pay ?5 million general damages and ?5 million costs"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his case because he did not prove his entitlement to the sums claimed. It made no order on costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "Gratuity and leave allowance with exact figures are special damages, which must be pleaded with details and strictly proved.",
+  "He did not plead or show how he arrived at the sums. Even an admission by the state would not excuse strict proof.",
+  "Since his main claims failed, his claims for general damages and costs failed with them."
+ ],
+ "what_it_means": "When you claim a specific sum like gratuity, show exactly how it is calculated and the rule or document that gives it to you. Even if the government offers no evidence, you can still lose without that proof.",
+ "source_quotes": {
+  "decision": "Consequently, the Claimant’s case is dismissed.",
+  "amount_awarded": null
+ }
+}

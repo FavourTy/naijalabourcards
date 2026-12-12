@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8318",
+ "suit_number": "NICN/LKJ/16/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Sunday Awoyemi (a mining company staff member terminated after a series of queries)",
+  "defendant": "KCM Mining Ltd and Alabi Samuel"
+ },
+ "what_they_asked_for": [
+  "Declare that the repeated queries were issued in bad faith to push him out",
+  "Declare his termination a bad-faith act of victimisation and against paragraph 9 of his letter of employment",
+  "Pay salaries and entitlements as if his employment continued"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his case. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "He was issued queries that disclosed the allegations, and he answered them, which satisfies fair hearing.",
+  "The employer showed documents supporting its belief that he committed the misconduct.",
+  "A wrongly dismissed worker cannot claim salaries for work never done as if the job continued, only damages, and his job was not protected by statute."
+ ],
+ "what_it_means": "Being given queries and a chance to answer usually counts as a fair hearing. Even if a sacking is wrong, you get damages, not your salary until retirement.",
+ "source_quotes": {
+  "decision": "It is in the light of the foregoing that Claimant’s suit is accordingly dismissed.",
+  "amount_awarded": null
+ }
+}

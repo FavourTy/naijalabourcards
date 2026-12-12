@@ -1,0 +1,29 @@
+{
+ "id": "nicn_4400",
+ "suit_number": "NICN/CA/53/2016",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Eno Samuel Udowo (a bank staff member suspended indefinitely over an alleged fraud)",
+  "defendant": "Union Bank of Nigeria Plc"
+ },
+ "what_they_asked_for": [
+  "Declare her indefinite suspension, without the half salary the collective agreement requires, unlawful and a breach of contract",
+  "Declare unlawful the N300,000 she says was forcefully collected from her, and order a refund",
+  "Convert her suspension to retirement and pay her terminal benefits",
+  "Pay damages and costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared her indefinite suspension, without half salary, unlawful and a breach of contract, treated it as a termination, and ordered the bank to pay her terminal benefits from 1986 to 2019. Her refund, retirement and damages claims failed.",
+ "amount_awarded": "Terminal benefits from 1986, when she was employed, to 2019, the year of judgment, to be calculated by the bank with her or her lawyer present",
+ "reasons": [
+  "The collective agreement required half salary during suspension, so suspending her indefinitely without it breached her contract.",
+  "Such a long suspension amounts to termination by implication, so it could not be turned into retirement, but she is owed terminal benefits up to the judgment.",
+  "There was no evidence that the N300,000 she paid back was taken by force. She also did not show how she calculated her benefits, so the parties must work them out together."
+ ],
+ "what_it_means": "An employer cannot keep you on indefinite suspension, especially without the half pay your collective agreement promises. A very long suspension can count as termination, and you are owed your benefits.",
+ "source_quotes": {
+  "decision": "THE COURT HEREBY DECLARES that the indefinite suspension of the Claimant’s employment by the Defendant is unlawful",
+  "amount_awarded": null
+ }
+}

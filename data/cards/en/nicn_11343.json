@@ -1,0 +1,29 @@
+{
+ "id": "nicn_11343",
+ "suit_number": "NICN/CA/45/2023",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Sylvester Mkpe Osima (a worker summarily dismissed after a domestic inquiry)",
+  "defendant": "Biase Plantations Limited"
+ },
+ "what_they_asked_for": [
+  "Declare his summary dismissal illegal and void, and that he was denied a fair hearing by the inquiry panel",
+  "Pay N5,000,000 for his 9 years and 5 months of service",
+  "Pay N3,000,000 for defamation over a false fraud allegation",
+  "Pay N5,000,000 general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held his dismissal wrongful because the inquiry panel was biased, and awarded one month's salary in place of notice, N1,000,000 damages and N500,000 costs, within 30 days or with 10% interest a year. His service compensation and defamation claims failed.",
+ "amount_awarded": "One month's salary in place of notice; N1,000,000.00 damages for wrongful dismissal; N500,000.00 costs; 10% simple interest a year if not paid within 30 days",
+ "reasons": [
+  "He was queried, answered the query and appeared before the panel, so he was given a chance to be heard.",
+  "But a panel member who already knew about the case beforehand sat on the panel. That made its report biased and the dismissal wrongful.",
+  "He brought no evidence for his claims for 9 years' service compensation or for defamation."
+ ],
+ "what_it_means": "A disciplinary panel must be fair and free of bias. If someone already involved in the case sits on it, the dismissal can be found wrongful, even if you were allowed to speak.",
+ "source_quotes": {
+  "decision": "In the end I declared claimant’s dismissal wrongful, for having been tainted with bias.",
+  "amount_awarded": "I hereby grant N1,000,000.00 (One Million Naira) as damages for wrongful dismissal."
+ }
+}

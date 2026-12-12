@@ -1,0 +1,28 @@
+{
+ "id": "nicn_7737",
+ "suit_number": "NICN/LA/95/2021",
+ "language": "en",
+ "parties": {
+  "claimant": "Miss Christiana Sunday (a house help for a company's expatriate staff)",
+  "defendant": "Manal Nigeria Limited, Mr Fadi Almatni and Mrs Fadi Almatni"
+ },
+ "what_they_asked_for": [
+  "Declare that the company's failure to give her a written contract within three months was unlawful",
+  "Pay N10,000,000 exemplary damages for that failure",
+  "Other claims about her care when she fell ill and about losing chances for training or education"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared the company's failure to give her a written contract within three months wrongful and awarded N300,000 exemplary damages, payable within 30 days or with 10% interest a year. Her other claims failed.",
+ "amount_awarded": "N 300,000.00 exemplary damages; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "The law requires an employer to give a worker written terms of employment within three months of starting, and the company did not.",
+  "She produced no evidence that the couple denied her chances of vocational training or education.",
+  "A court cannot search for evidence on a party's behalf, so her unproven claims failed."
+ ],
+ "what_it_means": "Even domestic workers must get written terms of employment within three months. Keep records like messages, receipts and medical bills to support any other claims you make.",
+ "source_quotes": {
+  "decision": "That the failure of the 1 st Defendant to issue the Claimant a contract of employment within three (3) months of her employment on 15.12.2014 is wrongful.",
+  "amount_awarded": "The Claimant is entitled to the sum of N 300,000.00 as exemplary damages against the Defendants."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "nicn_5329",
+ "suit_number": "NICN/KN/21/2013",
+ "language": "en",
+ "parties": {
+  "claimant": "Muhammed Abdulkarim Awulu (a bank staff member dismissed after a fraud at his branch)",
+  "defendant": "Skye Bank (formerly Mainstreet Bank Limited)"
+ },
+ "what_they_asked_for": [
+  "Declare his dismissal of 20th December 2012 unlawful and void",
+  "Pay his salary of ₦ 176,568.52 a month and allowances from the dismissal until judgment",
+  "Reinstate him or pay all his benefits as a disengaged employee"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his case because he did not prove how the bank breached his contract. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "A worker who says he was wrongly dismissed must show the court his contract terms and prove exactly how they were broken.",
+  "He showed the contract, but not how it was breached. Clause 18.2 of the conditions of service actually allowed dismissal without a disciplinary committee.",
+  "In a purely private employment, a dismissal is only wrongful if it breaches the contract."
+ ],
+ "what_it_means": "To win a wrongful dismissal case, show the court which clause of your contract or handbook your employer broke. Read the disciplinary rules, because some allow dismissal without a hearing.",
+ "source_quotes": {
+  "decision": "In the premises of the above findings and pronouncements of the law by the higher Courts, the case of the Claimant fails and is hereby dismissed in entirety.",
+  "amount_awarded": null
+ }
+}

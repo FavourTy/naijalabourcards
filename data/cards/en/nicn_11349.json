@@ -1,0 +1,26 @@
+{
+ "id": "nicn_11349",
+ "suit_number": "NICN/IL/07/2026",
+ "language": "en",
+ "parties": {
+  "claimant": "Adullahi Hakeem (for himself and the NULGE Kwara State caretaker committee)",
+  "defendant": "Head of Service, Kwara State, the Commissioner for Local Government, the Commissioner for Finance and the Governor of Kwara State"
+ },
+ "what_they_asked_for": [
+  "Order the state to pay the caretaker committee the NULGE Kwara check-off (union) dues withheld since January 2020, based on an earlier judgment"
+ ],
+ "outcome": "case_struck_out",
+ "worker_side": "claimant",
+ "decision": "The court struck out the case because the named claimant did not instruct it, it disclosed no reasonable cause of action and it was not started by due process, and it also found the claim had no merit.",
+ "amount_awarded": null,
+ "reasons": [
+  "The earlier judgment, which the Court of Appeal affirmed, only refused the old executives' claims. Refusing a claim gives no right to anyone else.",
+  "The named claimant had not actually instructed lawyers to bring the case.",
+  "The case was not started by the proper procedure and did not show a reasonable cause of action, so the court had no jurisdiction."
+ ],
+ "what_it_means": "Losing a case for one side does not automatically give money or rights to the other. A union case must be properly authorised by the person named as claimant, or it can be thrown out.",
+ "source_quotes": {
+  "decision": "For all the above, this suit is struck out for want of a named claimant",
+  "amount_awarded": null
+ }
+}

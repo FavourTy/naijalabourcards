@@ -1,0 +1,29 @@
+{
+ "id": "nicn_3515",
+ "suit_number": "NICN/IB/107/2014",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Abiola Aderemi (a staff member of the Oyo State Board of Internal Revenue who was dismissed)",
+  "defendant": "Oyo State Board of Internal Revenue, Attorney General of Oyo State and Oyo State Civil Service Commission"
+ },
+ "what_they_asked_for": [
+  "Declare his dismissal unlawful",
+  "Declare that the criminal allegations against him had to be decided by a court before he could be punished",
+  "Put him back in his job and pay all his salaries from 1st June 2014",
+  "Pay him N5,000,000 general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held that his dismissal was wrongful and set it aside, treating it as a termination from 3rd June 2014, and ordered that he be paid his terminal benefits under his terms of employment. It refused to put him back in his job and refused damages.",
+ "amount_awarded": null,
+ "reasons": [
+  "He was dismissed for an offence he was not proven to have committed, and the offence investigated was not listed in his terms of employment. The board also did not show it followed its own Public Service Rules disciplinary steps.",
+  "His dismissal letter was dated 3rd June 2014 but said it took effect from 1st May 2014, and a dismissal cannot be backdated.",
+  "His job did not have 'statutory flavour', so it was a private employment, and a court will not force an unwilling employer to take back a worker. He also did not prove his damages claim."
+ ],
+ "what_it_means": "An employer must follow its own disciplinary rules and cannot backdate a dismissal. But unless your job is protected by law, a court will usually order your benefits paid rather than give you your job back.",
+ "source_quotes": {
+  "decision": "I hold that the dismissal of the claimant by the defendants is wrongful.",
+  "amount_awarded": null
+ }
+}

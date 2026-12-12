@@ -1,0 +1,28 @@
+{
+ "id": "nicn_7922",
+ "suit_number": "NICN/LKJ/13/2021",
+ "language": "en",
+ "parties": {
+  "claimant": "George Adamu (an Assistant Chief Security Officer from 2005 to 2017)",
+  "defendant": "Bulletine Construction Company Ltd"
+ },
+ "what_they_asked_for": [
+  "Pay N433,090 outstanding salaries, allowances and leave allowance for various months between 2010 and 2017",
+  "Pay N407,000 retirement benefit under the staff handbook",
+  "Pay general damages"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his case because he did not prove his claims. Each side bears its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "He did not prove the salary balances, allowances and retirement benefit he claimed with enough evidence.",
+  "Since his money claims failed, his claim for general damages, which depended on them, also failed.",
+  "The court also criticised the company's lawyer for arguing a counter-claim that belonged to a different case and citing unreported cases without copies."
+ ],
+ "what_it_means": "Claims for unpaid salary and retirement benefits need proof such as payslips, bank statements and the handbook clause. A long service record alone is not enough.",
+ "source_quotes": {
+  "decision": "In sum, I find that Claimant has failed to prove his claim and as such his case is liable to be dismissed.",
+  "amount_awarded": null
+ }
+}

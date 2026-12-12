@@ -1,0 +1,28 @@
+{
+ "id": "nicn_4544",
+ "suit_number": "NICN/UY/41/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr. Onichakwe Charles Chimezie (a staff member of Federal Polytechnic Ukana)",
+  "defendant": "Federal Polytechnic Ukana, its Rector (Dr. Sunday Uduak Ukekpe), its Registrar (Dr. Okon J. Ekanem) and the Chairman of its Governing Council (Prof. S. I. Udabah)"
+ },
+ "what_they_asked_for": [
+  "Declare that the letter of 3rd June 2019 removing him from his job is invalid and of no effect",
+  "Order the Polytechnic to pay him all his entitlements as an employee",
+  "Pay him N10 Million for the hardship the letter caused him"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court cancelled the letter of 3rd June 2019 and ordered the Polytechnic to take him back and pay him all his entitlements as an employee, within 30 days. It refused his claim for N10 Million.",
+ "amount_awarded": null,
+ "reasons": [
+  "The Polytechnic's staff conditions of service say a worker's job cannot be ended unless he is told the reasons in writing and given a fair chance to speak before the Disciplinary Committee. This was not done, so the letter could not end his job.",
+  "The letter was dated 3rd June 2019 and took effect the same day. It said nothing about three months' notice, three months' salary in place of notice, or any of his entitlements.",
+  "Because the letter was cancelled, he was always still an employee and must be taken back. A worker cannot get both his job back and damages; when taken back, he is paid all his unpaid salary instead. So the N10 Million was refused."
+ ],
+ "what_it_means": "If your employer's conditions of service say you must be told the charges in writing and heard before your job is ended, the employer must follow those steps. If it does not, the court can give you back your job and your unpaid pay, but you cannot also get extra damages on top.",
+ "source_quotes": {
+  "decision": "The Defendants are ordered and directed to reinstate the Claimant and to pay the Claimant all his entitlements due to him as an employee of the 1 st Defendant.",
+  "amount_awarded": null
+ }
+}

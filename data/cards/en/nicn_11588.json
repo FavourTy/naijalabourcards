@@ -1,0 +1,28 @@
+{
+ "id": "nicn_11588",
+ "suit_number": "NICN/AWK/02/2023",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr Ikedi Anuebunwa (a doctor whose resignation the hospital accepted)",
+  "defendant": "Holy Rosary Specialist Hospital and Maternity and its Chief Executive Officer, Rev. Fr. Francis Ojukwu"
+ },
+ "what_they_asked_for": [
+  "Declare that the hospital's letters responding to and accepting his resignation unlawfully ended his job and breached his rights to fair hearing and dignity",
+  "Pay ?200,000.00 salary arrears",
+  "Pay ?3,000,000.00 damages for breach of his rights"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his claims. It also dismissed the hospital's counter-claim for legal fees and interest for lack of proof. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "He did not show that he had withdrawn his resignation, or that the hospital wrongly terminated his employment.",
+  "Disagreeing with how management handled a resignation does not by itself breach the constitutional rights to dignity or fair hearing.",
+  "He did not prove the basis for his salary arrears claim. The hospital also failed to prove its counter-claim, since one side losing does not mean the other wins."
+ ],
+ "what_it_means": "Once you resign and your employer accepts it, it is hard to later claim you were sacked. If you change your mind, withdraw the resignation clearly in writing before it is accepted.",
+ "source_quotes": {
+  "decision": "Accordingly, the claimant’s claims are hereby dismissed.",
+  "amount_awarded": null
+ }
+}

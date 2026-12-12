@@ -1,0 +1,29 @@
+{
+ "id": "nicn_10568",
+ "suit_number": "NICN/IL/03/2023",
+ "language": "en",
+ "parties": {
+  "claimant": "Landmark University (the employer that sponsored the professor's Ph.D)",
+  "defendant": "Prof Adedoyin Isola Lawal (a former staff member whose Ph.D the university sponsored, now working at Bowen University); he also filed a counter-claim (his own claims against the university)"
+ },
+ "what_they_asked_for": [
+  "The university asked the court to make the professor pay back N6,277,877.48, the balance it spent on his Ph.D under a Sponsorship Agreement guaranteed by Prof J.O.S Adeniyi",
+  "The university asked for N5,000,000.00 damages for breaking the Sponsorship Agreement",
+  "The university asked for its cost of the case",
+  "In his counter-claim, the professor asked, among other things, that the university release his Ph.D certificate, withdraw its lawyer's letter about him to Bowen University, and pay N1,228,770.66 unpaid pension money into his pension account"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "defendant",
+ "decision": "The court rejected all the university's claims and declared that its claim for N6,277,877.48 is spent (no longer alive). The professor's counter-claim partly succeeded: the university must release his Ph.D certificate within 7 days, withdraw its letter to Bowen University, pay N1,228,770.66 into his pension account, and pay him N200,000.00 costs.",
+ "amount_awarded": "N1,228,770.66 pension shortfall to be paid into the professor's pension account (10% interest per annum if not paid within 14 days); N 200,000.00 costs to the professor",
+ "reasons": [
+  "The professor gave detailed facts, backed by his pay slips, showing the university did not pay all his pension money. The university only said his claims were false and did not deny the details, so the law treats that as admitting them.",
+  "The professor wanted damages because the university published that he was among the top 10 most productive economists in Nigeria. The court said this did not harm him; it boosted his name, so there was no basis for damages.",
+  null
+ ],
+ "what_it_means": "If your employer sues you over a training or sponsorship bond, you can also make your own claims against it, such as unpaid pension money or a certificate it is holding back. If an employer does not clearly deny detailed facts backed by your pay slips, the court may treat those facts as accepted.",
+ "source_quotes": {
+  "decision": "The claimant’s reliefs in the Amended Complaint fail.",
+  "amount_awarded": "The claimant is to pay all judgment sums within 14 days of this judgment or the sum of N1,228,770.66 shall attract 10%interest per annum"
+ }
+}

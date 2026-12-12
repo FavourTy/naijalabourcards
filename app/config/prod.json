@@ -1,0 +1,7 @@
+{
+  "FLAVOR": "prod",
+  "ENABLE_LOGGING": "false",
+  "MODEL_URL": "",
+  "EXPLAINER_PREVIEW": "false",
+  "EXPLAINER_ON_DEVICE": "false"
+}

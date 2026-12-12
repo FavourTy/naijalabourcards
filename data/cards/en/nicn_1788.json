@@ -1,0 +1,29 @@
+{
+ "id": "nicn_1788",
+ "suit_number": "NICN/YL/06/2014",
+ "language": "en",
+ "parties": {
+  "claimant": "Yusuf Yahaya (a Road Marshall II whose appointment was ended in August 2014)",
+  "defendant": "Federal Road Safety Commission"
+ },
+ "what_they_asked_for": [
+  "Declare that ending his job was illegal and void",
+  "Bring him back to work",
+  "Pay his outstanding salaries and allowances",
+  "Pay him N1,000,000 general damages and his costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court refused to cancel the termination or give him his job back. It ordered the Commission to work out and pay his terminal benefits as at August 2014 and one month's salary in place of notice, within three months, or pay 10% interest a year.",
+ "amount_awarded": "Terminal benefits as at August 2014 and one month's salary in place of notice (no figures stated); 10% interest a year if not paid within three months",
+ "reasons": [
+  "He did not prove his terms of employment or that his job was protected by law, so the court could not cancel the termination or bring him back.",
+  "His job was ended without any notice, which broke the contract of a confirmed staff member with 14 years of service, so he gets one month's pay in place of notice.",
+  "He is still owed the terminal benefits his termination letter mentioned. His claim for costs failed because he gave no evidence for it."
+ ],
+ "what_it_means": "If your job is not protected by a law, the court usually won't give it back. But an employer that ends your job without notice must still pay you for the notice period and your terminal benefits.",
+ "source_quotes": {
+  "decision": "Relief (iv) succeeds to the extent that the Claimant’s terminal benefits should be computed and paid to him by the Defendant.",
+  "amount_awarded": "The Defendant is hereby ordered to pay to the Claimant the sum equivalent to his one month salary as at August 2014."
+ }
+}

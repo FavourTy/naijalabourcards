@@ -1,0 +1,28 @@
+{
+ "id": "nicn_11268",
+ "suit_number": "NICN/IB/70/2024",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr Adetunji Temitope Adeniyi (a former lecturer)",
+  "defendant": "Bowen University, Iwo"
+ },
+ "what_they_asked_for": [
+  "Declare that the university's letter of 22nd July 2020 to Admiralty University of Nigeria defamed him",
+  "Order the university to apologise and publish the apology in two national newspapers",
+  "Pay N1,000,000,000 general damages for defamation"
+ ],
+ "outcome": "case_struck_out",
+ "worker_side": "claimant",
+ "decision": "The court struck out the case without deciding whether he was defamed, because his main claim was defamation, which this court has no power to hear. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "His main claim was the tort of defamation, based on the letter the university wrote about him to another university.",
+  "The Supreme Court has held that a claim mainly about defamation is outside the National Industrial Court's powers under section 254C of the Constitution.",
+  "Once a court finds it has no jurisdiction, the only proper order is to strike out the case, so the claimant can go to the right court."
+ ],
+ "what_it_means": "If a former employer writes something false about you, a claim mainly for defamation must go to a regular court, not the National Industrial Court. Choosing the wrong court can cost you years.",
+ "source_quotes": {
+  "decision": "On the whole and without further ado, I hereby strike out this suit with suit no.: NICN/IB/70/2024 for want of jurisdiction.",
+  "amount_awarded": null
+ }
+}

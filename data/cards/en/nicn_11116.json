@@ -1,0 +1,27 @@
+{
+ "id": "nicn_11116",
+ "suit_number": "NICN/CA/52/2026",
+ "language": "en",
+ "parties": {
+  "claimant": "Agrinya Julius Agrinya (a retired Cross River State worker on pension)",
+  "defendant": "The Nigeria Police Force, the Inspector General of Police, the Commissioner of Police, Cross River State, the Cross River State Government and others"
+ },
+ "what_they_asked_for": [
+  "Declare that the state officials have no right to use the police to invite, chase or harass him",
+  "Protect his rights to personal liberty and dignity"
+ ],
+ "outcome": "other",
+ "worker_side": "claimant",
+ "decision": "The court did not decide his complaint. It found the case was about fundamental rights, not employment, so it had no jurisdiction, and it transferred the case to the Federal High Court in Calabar.",
+ "amount_awarded": null,
+ "reasons": [
+  "His case was about police harassment and his rights to liberty and dignity, not about a contract of employment or conditions of service.",
+  "Mentioning his retirement and pension did not turn it into a labour dispute. What counts is what the claim is about and what is asked for.",
+  "Section 24(2) of the National Industrial Court Act lets the court transfer, rather than strike out, a case it cannot hear, and here the Federal High Court is the right court."
+ ],
+ "what_it_means": "The National Industrial Court only hears cases about work and employment. If your complaint is mainly about police harassment or other rights, it belongs in another court, even if you once worked for the people involved.",
+ "source_quotes": {
+  "decision": "Therefore, I hereby order transfer of this suit to Federal High Court Calabar Division for hearing and determination.",
+  "amount_awarded": null
+ }
+}

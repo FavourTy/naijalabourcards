@@ -1,0 +1,29 @@
+{
+ "id": "nicn_9988",
+ "suit_number": "NICN/IL/04/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Fatoba Olugbenga John (a bank cash centre head who was suspended and later dismissed)",
+  "defendant": "First Bank Nigeria Limited"
+ },
+ "what_they_asked_for": [
+  "Declare that the summary dismissal letter of 7th March 2011 was never communicated to him, so it did not end his job",
+  "Pay N25,464,655.84 salary arrears for eight years",
+  "Declare that he could resign and order the bank to accept his resignation",
+  "Pay damages for malicious prosecution and for refusing his resignation"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court set aside the dismissal letter, ordered the bank to pay N25,464,655.84 in salary arrears for 2010 to 2018, to accept his resignation in writing without negative comment, and to pay N1,000,000 general damages. His malicious prosecution claim failed.",
+ "amount_awarded": "N25,464,655.84 salary arrears for 2010 to 2018; N1,000,000.00 general damages",
+ "reasons": [
+  "The dismissal letter was never communicated to him, so it did not end his employment, and he remained a suspended staff member entitled to his salary.",
+  "He had a right under his contract to resign, and the bank had to accept it.",
+  "Reporting a suspected crime to the police is a civic duty, and the police investigation implicated him, so there was no malicious prosecution."
+ ],
+ "what_it_means": "A dismissal only takes effect when it is communicated to you. Until then, you remain an employee and can be owed years of salary, though reporting suspected crime to the police is not malicious prosecution.",
+ "source_quotes": {
+  "decision": "A DECLARATION that claimant’s appointment with the defendant was not determined by the letter of Summary Dismissal of March 07, 2011.",
+  "amount_awarded": "The defendant is ordered to pay the claimant the sum of N25,464,655.84k only being the arrears of salaries"
+ }
+}

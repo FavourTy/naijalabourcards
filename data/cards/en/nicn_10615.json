@@ -1,0 +1,29 @@
+{
+ "id": "nicn_10615",
+ "suit_number": "NICN/EN/14/2022",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Udeani Ikechukwu Obed (a worker knocked down by a forklift at work and later laid off)",
+  "defendant": "Nigerian Breweries Plc"
+ },
+ "what_they_asked_for": [
+  "Declare the company's refusal to compensate him for injuries suffered at work unlawful",
+  "Pay N50,000,000 for his injuries",
+  "Pay 20% monthly interest until judgment and 5% after",
+  "Pay any other outstanding entitlements"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held that refusing to compensate him was unlawful and ordered the company to pay him N20,000,000 and N500,000 costs, with 10% simple interest a year after judgment. It refused interest before judgment and his vague claim for other entitlements.",
+ "amount_awarded": "N20M compensation for his injuries; N500T costs (as written in the judgment); 10% post-judgment simple interest a year",
+ "reasons": [
+  "In March 2016 a forklift driven by another staff member knocked him down in the factory. The court found he was laid off because of that injury, without compensation.",
+  "Punishing a worker for an injury caused at work is an unfair labour practice. In fixing the sum, the court considered the nine-year wait, the fall in the naira's value and his emotional trauma.",
+  "His claim for 'any other outstanding entitlement' was speculative and too vague, so it was dismissed."
+ ],
+ "what_it_means": "If you are hurt at work and then laid off instead of being compensated, a court can award you compensation. Name every entitlement you claim clearly, because vague claims get dismissed.",
+ "source_quotes": {
+  "decision": "I therefore find that the claimant was retrenched because of the injury he had in the course of his work with the defendant without being paid compensation for the injury",
+  "amount_awarded": "An order compelling the defendant to pay the claimant the sum of N20M (Twenty Million Naira) for the injuries"
+ }
+}

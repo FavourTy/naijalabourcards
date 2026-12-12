@@ -1,0 +1,29 @@
+{
+ "id": "nicn_10569",
+ "suit_number": "NICN/AD/02/2024",
+ "language": "en",
+ "parties": {
+  "claimant": "Hon. Maxwell Bamisile Ilesanmi (a former hotel general manager who later ran the hotel under a management agreement)",
+  "defendant": "Prosperous Royal Hotel and Resort Ltd and Chief Abiodun Gabriel Isinkaye"
+ },
+ "what_they_asked_for": [
+  "Repay debts, loans, purchases, stock and commissions he said he paid for the hotel, totalling N37,153,944",
+  "Pay his salary arrears",
+  "Pay N25,000,000 damages for breach of his contract",
+  "Pay for damage to his car"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his whole claim. It upheld most of the hotel's counter-claim and ordered him to pay sums due under the management agreement, including N15,974,839.93 plus 5% for each month it stays unpaid, and other debts.",
+ "amount_awarded": null,
+ "reasons": [
+  "He was an employee from June 2019 to December 2021, then ran the hotel as an independent contractor under a Hotel Management Agreement. The court can hear both, since they are labour matters.",
+  "His claims and evidence lacked substance and credibility. For example, he gave no proof of the car repairs he claimed, so damages could not follow.",
+  "The hotel suspended the management agreement in good faith to save the business. He breached the agreement by not paying what was due from January to March 2022."
+ ],
+ "what_it_means": "If you claim money from an employer or business partner, you need receipts and documents for each sum. If you run a business under an agreement, you can be ordered to pay what that agreement says you owe.",
+ "source_quotes": {
+  "decision": "On the whole, the claim of the claimant fails in its entirety and is accordingly dismissed.",
+  "amount_awarded": null
+ }
+}

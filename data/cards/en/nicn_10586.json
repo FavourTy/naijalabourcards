@@ -1,0 +1,28 @@
+{
+ "id": "nicn_10586",
+ "suit_number": "NICN/JOS/19/2024",
+ "language": "en",
+ "parties": {
+  "claimant": "Gobel Joseph Gogwim and 46 others (temporary staff of the Plateau State health insurance agency, suspended after the 2023 change of government)",
+  "defendant": "Plateau State Contributory Health Care Management Agency (PLASCHEMA) and its Director General"
+ },
+ "what_they_asked_for": [
+  "Declare that their suspension and the refusal to take them back were unlawful",
+  "Put them back in their jobs",
+  "Pay their unpaid salaries from February 2023"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held that refusing to take them back, even after the Governor's February 2024 directive, wrongly ended their contracts. It awarded each one month's salary in place of notice, N50,000,000 general damages and N1,000,000 costs. It refused reinstatement and most unpaid-salary claims.",
+ "amount_awarded": "One month's salary in place of notice for each worker; N50,000,000.00 general damages; the 32nd worker's February 2023 salary; N1,000,000.00 costs; 5% interest a month if not paid within 60 days",
+ "reasons": [
+  "Their temporary employment letters of December 2022 required one month's notice. The agency ended their jobs without it, so the termination was wrongful.",
+  "They were on simple master-and-servant contracts, and courts will not force an unwilling employer to take back a worker. So they get damages, not reinstatement.",
+  "Paying both damages and the same lost salaries would compensate the same loss twice, so most outstanding salary claims were refused."
+ ],
+ "what_it_means": "Even temporary staff are owed the notice in their letters. If a new government or management ends your job without it, a court can award damages, but it may not order them to take you back.",
+ "source_quotes": {
+  "decision": "Having terminated the applicants’ employments without the required one-month notice, they are entitled",
+  "amount_awarded": "Accordingly, this court awards the applicants N50,000,000.00 in general damages against the respondents."
+ }
+}

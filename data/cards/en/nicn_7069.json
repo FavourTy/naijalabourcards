@@ -1,0 +1,28 @@
+{
+ "id": "nicn_7069",
+ "suit_number": "NICN/YEN/31/2021",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Akimua Timitimi (a SSANU member suspended before a branch election)",
+  "defendant": "Senior Staff Association of Nigerian Universities (SSANU), Niger Delta University Branch, its electoral committee and other members"
+ },
+ "what_they_asked_for": [
+  "Declare that the union's constitution and electoral guidelines bind everyone",
+  "Set aside his suspension by the electoral committee",
+  "Nullify the branch election of 30th November 2021"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "none",
+ "decision": "The court set aside his suspension as illegal and unconstitutional, but refused to nullify the election. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "Under Article 20 of SSANU's constitution, only a properly set up Disciplinary Committee can discipline a member, not the electoral committee.",
+  "The electoral committee's powers are limited to running the election, so it had no power to suspend him.",
+  "He did not prove that he bought, filled and returned a nomination form, so the court could not annul an election he never entered."
+ ],
+ "what_it_means": "Only the body your union constitution names can discipline you. To challenge an election, show the evidence that you actually took part in it.",
+ "source_quotes": {
+  "decision": "It is my findings that the claims of the claimant succeed in part.",
+  "amount_awarded": null
+ }
+}

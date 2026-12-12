@@ -1,0 +1,27 @@
+{
+ "id": "nicn_4659",
+ "suit_number": "NICN/UY/34/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Joseph John Timothy (a Mobil staff member let go after a fuel theft investigation)",
+  "defendant": "Mobil Producing Nigeria Unlimited"
+ },
+ "what_they_asked_for": [
+  "Declare that ending his employment after the fuel theft investigation was unlawful and denied him a fair hearing",
+  "Other reliefs in the main and in the alternative"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his case for lack of merit. It also dismissed Mobil's counter-claim, which Mobil had abandoned.",
+ "amount_awarded": null,
+ "reasons": [
+  "He was given ample opportunity to defend himself before the committee, which is what fair hearing requires.",
+  "For gross misconduct bordering on crime in a private employment, the employer may dismiss without first prosecuting the worker in court.",
+  "His contract allowed termination with one month's notice or pay in place of it, and his other complaints about the process were not proved."
+ ],
+ "what_it_means": "In a private job, your employer can discipline you for suspected theft without a criminal trial, as long as you get a fair chance to answer. Keep records of what happens at any panel.",
+ "source_quotes": {
+  "decision": "The case is therefore hereby dismissed for lacking in merit.",
+  "amount_awarded": null
+ }
+}

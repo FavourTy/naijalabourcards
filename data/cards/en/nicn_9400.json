@@ -1,0 +1,28 @@
+{
+ "id": "nicn_9400",
+ "suit_number": "NICN/LA/404/2022",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Bosede Mariam Azubike (a hotel worker whose salary stopped in July 2022)",
+  "defendant": "Esporta Suites, Hotels and Resorts Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare the refusal to pay her salary since July 2022 unlawful and discriminatory",
+  "Pay N210,000 for July to September 2022 and N70,000 a month after",
+  "Pay N20,000,000 exemplary damages and interest"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court ordered the hotel to pay her N105,000 (July 2022 salary and half of August) with 15% interest if not paid within 30 days. All her other claims failed. Each side bears its own costs.",
+ "amount_awarded": "N105,000 (N70,000 for July 2022 and N35,000 for half of August 2022); 15% interest if not paid within 30 days",
+ "reasons": [
+  "A worker is only entitled to wages for the period actually worked, and she showed she worked July and half of August 2022.",
+  "An employer can end employment, and a court will not force a worker on an unwilling employer, so she could not claim pay after her work stopped.",
+  "She did not prove discrimination, her damages or a basis for interest before judgment."
+ ],
+ "what_it_means": "You can recover pay for the days you actually worked. But if your job has ended, you usually cannot claim salary for months you did not work.",
+ "source_quotes": {
+  "decision": "The Claimant is entitled to N105,000 (One Hundred and Five Thousand Naira only), as full salary for July 2022 and half salary for August, 2022.",
+  "amount_awarded": null
+ }
+}

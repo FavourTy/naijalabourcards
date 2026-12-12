@@ -1,0 +1,28 @@
+{
+ "id": "nicn_11435",
+ "suit_number": "NICN/ABJ/160/2024",
+ "language": "en",
+ "parties": {
+  "claimant": "Stephnnie Anyaegbu (an NGO worker separated after continuing to work remotely)",
+  "defendant": "FHI 360 Nigeria"
+ },
+ "what_they_asked_for": [
+  "Declare her separation of 27th July 2023 wrongful and in breach of the organisation's policies",
+  "Set it aside and pay all her salaries and benefits since then",
+  "Pay N500,000,000 general damages and N50,000,000 costs"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court held her separation lawful and dismissed her case, ordering her to pay the organisation N300,000 costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "She was told to return to working in the office but kept working remotely, saying she needed to care for her brother after brain surgery.",
+  "The court found she repeatedly disobeyed lawful instructions. Disobedience is one of the worst forms of misconduct, and if she could no longer work in person, the honourable course was to resign.",
+  "The organisation justified its reason for separating her, so her other claims, which depended on the separation being wrongful, also failed."
+ ],
+ "what_it_means": "If your employer lawfully tells you to return to the office, refusing can justify ending your job, even for a sympathetic reason. Ask for leave or accommodation in writing, and follow instructions while it is decided.",
+ "source_quotes": {
+  "decision": "The separation and release of the Claimant from the Defendant’s employment was lawful; and I so hold.",
+  "amount_awarded": null
+ }
+}

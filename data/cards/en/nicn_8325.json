@@ -1,0 +1,27 @@
+{
+ "id": "nicn_8325",
+ "suit_number": "NICN/LKJ/19/2022",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Zainab Yusuf Abraham (a Kogi State Polytechnic staff member whose salary was stopped)",
+  "defendant": "Kogi State Government, the Attorney General of Kogi State, Kogi State Polytechnic, Lokoja and its Governing Council"
+ },
+ "what_they_asked_for": [
+  "Declare illegal and unconstitutional the acts undermining her employment, including stopping her salary and her alleged dismissal",
+  "Other orders under the Fundamental Rights (Enforcement Procedure) Rules"
+ ],
+ "outcome": "case_struck_out",
+ "worker_side": "claimant",
+ "decision": "The court struck out the case without deciding it, because it was wrongly brought as a fundamental rights application when the facts were disputed. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "Her claims that she was never invited before a panel or indicted before her salary was stopped are facts that must be tested by cross-examination.",
+  "Contested facts cannot be resolved on affidavits under the Fundamental Rights Enforcement Procedure; such a case must be started by complaint so evidence can be heard.",
+  "An incompetent originating process cannot give the court jurisdiction."
+ ],
+ "what_it_means": "Choosing the right way to start your case matters. Employment disputes with contested facts should usually be filed as a normal complaint, not a fundamental rights application.",
+ "source_quotes": {
+  "decision": "For the above reasons this matter cannot be adjudicated in this Court having been commenced by the FREP Rules; it is consequently struck out.",
+  "amount_awarded": null
+ }
+}

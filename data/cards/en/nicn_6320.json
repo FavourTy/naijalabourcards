@@ -1,0 +1,29 @@
+{
+ "id": "nicn_6320",
+ "suit_number": "NIC/LA/673/2013",
+ "language": "en",
+ "parties": {
+  "claimant": "Pastor (Mrs) Abimbola Patricia Yakubu (a personal secretary sacked after complaining of sexual harassment by her boss)",
+  "defendant": "Financial Reporting Council of Nigeria and its executive head (2nd defendant)"
+ },
+ "what_they_asked_for": [
+  "Declare that her job is governed by the Financial Reporting Council Act and Public Service Rules, not only her appointment letter",
+  "Set aside the disciplinary proceedings of August 2013 as unfair",
+  "Declare her termination void, reinstate her and pay her salaries",
+  "Award damages against the 2nd defendant for sexual harassment"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court declared her termination void, ordered her reinstated (but not as the 2nd defendant's secretary) and her salaries of N5,431,005.98 paid within 30 days. It ordered the 2nd defendant personally to pay N5,000,000 for sexually harassing her, plus N250,000 costs.",
+ "amount_awarded": "N5,431,005.98 salaries and allowances since September 2013 (15% interest a year if not paid within 30 days); N5,000,000.00 against the 2nd defendant for sexual harassment; N250,000.00 costs",
+ "reasons": [
+  "Her job was protected by the Financial Reporting Council Act 2011 and the Public Service Rules, so it could only be ended by following due process, which was not done.",
+  "The Council itself saw that the 2nd defendant's conduct was unbecoming, advising him to stop visiting female staff at night, but it never reprimanded him.",
+  "His sexual harassment and discrimination created a hostile workplace and violated her dignity, so he must pay damages personally."
+ ],
+ "what_it_means": "A boss who sexually harasses you can be made to pay damages personally. If your job is protected by law, you cannot be sacked for complaining without due process.",
+ "source_quotes": {
+  "decision": "On the whole I find and hold that claimant’s claims succeed",
+  "amount_awarded": "I award the sum of N5,000,000.00 against the 2nd defendant for sexually harassing the claimant"
+ }
+}

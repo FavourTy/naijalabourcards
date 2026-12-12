@@ -1,0 +1,29 @@
+{
+ "id": "nicn_10766",
+ "suit_number": "NICN/CA/50/2023",
+ "language": "en",
+ "parties": {
+  "claimant": "Engr. Solomon Olorunfemi (an instructor promoted to Lecturer II and then Rector at a company training institute)",
+  "defendant": "Lafarge Africa Plc"
+ },
+ "what_they_asked_for": [
+  "Declare that he was employed from 2013 to 2023 and that his appointments as Lecturer II and Rector/Principal Lecturer were valid",
+  "Pay N51,009,750 basic salary and N38,436,801 allowances for those posts",
+  "Issue a new certificate of service showing his correct post",
+  "Pay damages for the wrong certificate"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court confirmed his employment and his promotions, and ordered Lafarge to issue a new certificate of service showing him as Rector/Principal Lecturer. It awarded N500,000 damages and N300,000 costs, but refused his N89 million salary and allowance claim for lack of proof.",
+ "amount_awarded": "N500,000.00 damages for the wrong certificate of service; N300,000.00 costs",
+ "reasons": [
+  "His offers of appointment as Lecturer II and Rector were valid and he accepted them, so he held those posts.",
+  "He retired as Rector, so a certificate of service calling him a mechanical instructor was wrong and caused him embarrassment.",
+  "He did not prove the salary and allowance figures he claimed. He also failed to mention a 'full and final settlement' document he had signed until it came out in cross-examination."
+ ],
+ "what_it_means": "Your employer must record your true last position when you leave. To claim back pay for a higher post, prove the figures, and tell the court about any settlement you signed.",
+ "source_quotes": {
+  "decision": "In view of the foregoing, the claimant has partially succeeded in proving his case.",
+  "amount_awarded": "The claimant is entitled to the sum of N500,000.00 (Five Hundred Thousand Naira) as damages."
+ }
+}

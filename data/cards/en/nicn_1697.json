@@ -1,0 +1,29 @@
+{
+ "id": "nicn_1697",
+ "suit_number": "NICN/LA/371/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Ismaila Ali-Alhassan Hamidu (a worker the company treated as casual from 2004)",
+  "defendant": "Skyblue Services Nigeria Limited (his employer)"
+ },
+ "what_they_asked_for": [
+  "Declare that keeping him as a casual worker for 13 years without a letter of employment was unfair",
+  "Declare that his summary dismissal by letter of 4th May 2015 was done without a fair hearing and is void",
+  "Order the company to pay all his unpaid pension contributions into his retirement savings account",
+  "Pay him damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court found he was not a casual worker and that his dismissal was wrongful because he was not given a fair hearing. He gets one month's salary in place of notice, but no damages, no pension order and no costs.",
+ "amount_awarded": "One month's salary in place of notice (no figure stated)",
+ "reasons": [
+  "He signed a letter of appointment and worked for the company without a break for years, so in law he was not a casual worker.",
+  "The company said it let him defend himself but did not show how or where, so his dismissal had no fair hearing and was wrongful.",
+  "A wrongly dismissed worker only gets what he would have earned in his notice period. His contract gave one month's notice, and he did not prove any other damages. His pension had already been paid in."
+ ],
+ "what_it_means": "If you have worked for an employer without a break for years, you may not be a casual worker in law, even if they call you one. If you are dismissed without a chance to defend yourself, the court may award your pay for the notice period, not your salary for the years after.",
+ "source_quotes": {
+  "decision": "The summary dismissal of the Claimant via a letter dated the 4 th of May, 2015 is devoid of fair hearing, and by that fact only, wrongful.",
+  "amount_awarded": "The Claimant is entitled to one month salary in lieu of the one month notice he is entitled to under the terms of his contract."
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "nicn_6554",
+ "suit_number": "NICN/ABJ/379/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Rakiya Bakari Girei (a civil servant who retired at 60 after 35 years)",
+  "defendant": "Sigma Pension Limited, the National Pension Commission and the Attorney General of the Federation"
+ },
+ "what_they_asked_for": [
+  "Declare that refusing to let her withdraw a 50% lump sum from her N20,236,312.00 Retirement Savings Account violated section 173 of the Constitution",
+  "Declare that refusing it because she is a woman breached section 42 of the Constitution",
+  "Order payment of the 50% lump sum",
+  "Pay damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared that refusing her 50% lump sum, including on the ground that she is a woman, was unconstitutional. It ordered Sigma Pension and PenCom to pay her N10,000,212.00 within 30 days, or with 10% interest a year. Her damages claim failed.",
+ "amount_awarded": "N10,000,212.00 lump sum from her Retirement Savings Account; 10% simple interest a year if not paid within 30 days",
+ "reasons": [
+  "Section 173 of the Constitution protects the pension rights of public servants who retire properly, and she retired at 60 after 35 years of service.",
+  "Refusing her the lump sum because she is female is sex discrimination under section 42(1)(a) of the Constitution.",
+  "She wrote the amount in words as 'Ten Million Two Hundred and Twelve Naira', and courts cannot give more than is asked, so she got N10,000,212 rather than the full N10,118,156."
+ ],
+ "what_it_means": "Pension administrators cannot give women smaller lump sums than men. Write the amounts in your claim carefully, in words and figures, because the court will award what the words say.",
+ "source_quotes": {
+  "decision": "It is declared that the refusal to allow the claimant withdraw 50% lump sum from her Retirement Savings Account (RSA) on gender ground being a female is a derogation and gross infringement of section 42(l)(a) of the 1999 Constitution.",
+  "amount_awarded": "Accordingly, it is ordered that the 1st and 2nd defendants shall jointly and severally pay to the claimant the lump sum"
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "nicn_9725",
+ "suit_number": "NICN/YL/10/2021",
+ "language": "en",
+ "parties": {
+  "claimant": "Musa Ismaila Maigana (a staff member dismissed by the Industrial Training Fund)",
+  "defendant": "Industrial Training Fund and its Governing Council"
+ },
+ "what_they_asked_for": [
+  "Declare his dismissal illegal and void",
+  "Other reliefs for his employment"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court found he failed to prove his case and that the dismissal letter was valid. But in the interest of justice, it converted his dismissal to compulsory retirement or termination, depending on his years of service, from the date of dismissal, so that any benefits due to him are paid.",
+ "amount_awarded": "Any benefits accrued as at the date of dismissal",
+ "reasons": [
+  "The dismissal letter, signed by management for the Director-General, was within its powers, and he did not prove his case.",
+  "Dismissal carries lifelong stigma, can end any future public service career, and usually takes away terminal benefits.",
+  "Under sections 13 to 15 of the National Industrial Court Act, equity prevails, so the court used its powers to soften the dismissal given his years of service."
+ ],
+ "what_it_means": "Even if you lose your case, the court may convert a dismissal into retirement or termination so you keep your benefits. This is a sign of the court's equitable powers.",
+ "source_quotes": {
+  "decision": "I declare that the said Dismissal is converted to Retirement/Termination depending on the number of years he has served the 1 st Defendant, with effect from the date of his dismissal.",
+  "amount_awarded": null
+ }
+}

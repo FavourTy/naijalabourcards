@@ -1,0 +1,8 @@
+# One judgment id per line (the file name without .html), for judgments you
+# checked by eye and want to keep despite a warning (e.g. "looks like a RULING").
+# Duplicates and too-short pages can never be kept this way.
+nicn_8094
+nicn_4501
+nicn_10298
+nicn_8072
+nicn_8421

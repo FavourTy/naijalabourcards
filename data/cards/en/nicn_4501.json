@@ -1,0 +1,27 @@
+{
+ "id": "nicn_4501",
+ "suit_number": "NICN/KN/15/2018",
+ "language": "en",
+ "parties": {
+  "claimant": "Ghali Ammani (a former staff member of Platinum Habib Bank who was asked to resign in 2009)",
+  "defendant": "Keystone Bank Limited (formerly Platinum Habib Bank Plc)"
+ },
+ "what_they_asked_for": [
+  "Declare that his severance package is N 2,667,481:43 and order the bank to pay it",
+  "Pay 10% interest and costs"
+ ],
+ "outcome": "other",
+ "worker_side": "claimant",
+ "decision": "The case was settled out of court. The court adopted the terms as a consent judgment: the bank denied owing him but agreed to make an ex-gratia payment of N 496,317:52 in full and final settlement.",
+ "amount_awarded": "N 496,317:52 ex-gratia payment in full and final settlement (agreed by the parties)",
+ "reasons": [
+  "While the case was pending, both sides agreed to settle out of court and filed signed terms of settlement.",
+  "The bank did not admit liability. It agreed to pay on compassionate grounds.",
+  "The court adopted the agreed terms as its judgment, so it did not decide who was right."
+ ],
+ "what_it_means": "Many labour cases end in settlement. A consent judgment binds both sides, but 'full and final settlement' means you cannot claim the rest later, so weigh the offer carefully.",
+ "source_quotes": {
+  "decision": "The terms of settlement filed on the 4 th day of March, 2020 is hereby adopted as the Consent Judgment of the court.",
+  "amount_awarded": "agree to make an ex-gratia payment the sum of N 496,317:52"
+ }
+}

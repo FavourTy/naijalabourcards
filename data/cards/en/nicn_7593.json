@@ -1,0 +1,28 @@
+{
+ "id": "nicn_7593",
+ "suit_number": "NICN/LA/139/2014",
+ "language": "en",
+ "parties": {
+  "claimant": "Adesanya Adeyemi Joachim (a union executive whose employment was terminated)",
+  "defendant": "Union Registrars Limited"
+ },
+ "what_they_asked_for": [
+  "Declare his termination of 20th February 2014 void because it persecuted him for his union (ASSBIFI) activities",
+  "Declare it an unfair labour practice to terminate a union executive for union activities",
+  "Reinstate him without loss of seniority or salary"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court declared that he was terminated because of his union activities, which was unlawful, unconstitutional and an unfair labour practice, and ordered him reinstated without loss of seniority, salary or position. No costs were awarded.",
+ "amount_awarded": "Reinstatement without loss of seniority, salaries, position and other emoluments",
+ "reasons": [
+  "Terminating a worker for union activities breaches ILO Conventions 87 and 98 on freedom of association.",
+  "It also breaches section 40 of the Constitution, the Trade Disputes Act and section 9(6)(b)(ii) of the Labour Act.",
+  "Reinstatement is the right remedy for such an unfair labour practice, however long the worker has been away."
+ ],
+ "what_it_means": "You cannot lawfully be sacked for union activities. If you are, the court can put you back in your job with all your seniority and pay.",
+ "source_quotes": {
+  "decision": "The defendant is hereby ordered to reinstate forthwith the claimant to his post in the defendant forthwith without any loss as to seniority, salaries, position and other emoluments.",
+  "amount_awarded": null
+ }
+}

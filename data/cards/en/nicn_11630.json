@@ -1,0 +1,28 @@
+{
+ "id": "nicn_11630",
+ "suit_number": "NICN/LA/525/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Captain Keghtor Jesse Jika (an airline pilot who resigned over unpaid salaries)",
+  "defendant": "Med-View Airline Plc"
+ },
+ "what_they_asked_for": [
+  "Declare that he is owed N28, 167, 133. 1K in outstanding salaries, emoluments, unremitted tax and pension",
+  "Pay that sum",
+  "Pay general damages"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his case for lack of proof, even though the airline never appeared or defended the case. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "He resigned from 1st July 2019 because his salaries were not paid. But he did not show the court how he arrived at the sums he claimed.",
+  "For pension, the employer pays the Pension Fund Administrator, not the worker. He also did not show that the airline had 15 or more employees, or that pension was actually deducted from his pay.",
+  "The burden of proving both entitlement and the amount is on the worker, and a court cannot grant what is not pleaded and backed by evidence."
+ ],
+ "what_it_means": "Even if your employer does not show up in court, you can still lose if you do not prove your figures. Bring payslips, bank statements and a clear calculation of what you are owed.",
+ "source_quotes": {
+  "decision": "On the whole, I see no merit in the claimant’s case.",
+  "amount_awarded": null
+ }
+}

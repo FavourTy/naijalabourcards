@@ -1,0 +1,31 @@
+{
+ "id": "nicn_9684",
+ "suit_number": "NICN/AK/26/2022",
+ "language": "en",
+ "parties": {
+  "claimant": "Prof. Jendele Adebayo Hungbo (offered an academic job by letter dated 6th October 2020)",
+  "defendant": "The Governing Council, Federal University, Oye-Ekiti and Federal University, Oye-Ekiti"
+ },
+ "what_they_asked_for": [
+  "Declare that the university broke his contract by not carrying out the terms of his appointment letter of 6th October 2020",
+  "Declare that he is entitled to his salary on grade level CONUASS 07/1 from 4th February 2021, the day he says he resumed work",
+  "Declare that he is entitled to a salary increase due on 1st October 2021",
+  "Order the university to let him start work as agreed",
+  "Pay him basic salary of N4,591,149.00 and other pay of N482,071 from 4th February 2021",
+  "Pay him N1m for his lawyer's fees"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed the whole case. It found that he did not prove he ever had a binding job contract with the university.",
+ "amount_awarded": null,
+ "reasons": [
+  "His appointment letter said he must sign and return a copy (over a N50.00 stamp) to the Registrar within six weeks, saying when he could start. He gave no proof that he did this. The letter also said that if the university did not hear from him in time, it would assume he was not interested and fill the post.",
+  "The arrival form he relied on was filled only by him. It was not signed by the head of department, and he had no acknowledgment copy or certified copy from the university. So it did not prove that he resumed work.",
+  "Turning up in February 2021, after the deadline, was only a new offer from him (a counter offer). He did not show that the university accepted it. So there was no contract that the university could have broken."
+ ],
+ "what_it_means": "When you get a job offer letter, follow its acceptance steps exactly and on time, and keep proof, such as a stamped acknowledgment copy. If you cannot prove you accepted the offer properly, the court may find that you never had a job to claim salary for.",
+ "source_quotes": {
+  "decision": "The claimant’s case is accordingly hereby dismissed for want of merit.",
+  "amount_awarded": null
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "nicn_11224",
+ "suit_number": "NICN/CA/12/2026",
+ "language": "en",
+ "parties": {
+  "claimant": "Union of Tipper & Quarry Employers of Nigeria (a registered employers' union)",
+  "defendant": "Stephen Asungha Esor, Desmond Oyongha Nsor and Bassey Ndifon Inyang, for the Ikom Sand/Gravel Dredging & Tipper Union"
+ },
+ "what_they_asked_for": [
+  "Declare that it is the lawful union for quarry, sand/gravel dredging and tipper operators, including in Ikom",
+  "Declare that the Ikom group is not a registered union and cannot impose levies or give orders to its members",
+  "Stop the Ikom group from interfering with it or its members",
+  "Pay damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "none",
+ "decision": "The court granted the declarations and permanent orders stopping the Ikom group from interfering with the registered union or acting as a union. It refused damages because a police investigation was still open, and awarded N500,000 costs.",
+ "amount_awarded": "N500,000.00 costs",
+ "reasons": [
+  "The registered union, under the Trade Unions Act and its own constitution, is the body allowed to organise and represent operators in this trade, including in Ikom.",
+  "The Ikom group is not a registered trade union and has no legal authority to regulate, impose levies on or direct the union's members.",
+  "Damages were refused because the police had not finished investigating the complaint of harassment and intimidation."
+ ],
+ "what_it_means": "Only a registered trade union has legal authority to organise and represent people in its trade. A group that is not registered cannot collect levies or give orders to members of the lawful union.",
+ "source_quotes": {
+  "decision": "A declaration is hereby granted that the body known as IKOM SAND/GRAVEL DREDGING & TIPPOER UNION, MPCS’ under which the defendants operate, is not a registered trade union",
+  "amount_awarded": "The defendants are hereby ordered to pay to the claimant the sum of N500,000.00 (Five Hundred Thousand Naira)."
+ }
+}

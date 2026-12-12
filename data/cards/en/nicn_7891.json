@@ -1,0 +1,29 @@
+{
+ "id": "nicn_7891",
+ "suit_number": "NICN/LA/261/2013",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Linda Jokanola (an IT staff member suspended after refusing a maternity DNA test on her children)",
+  "defendant": "Nigeria LNG Limited"
+ },
+ "what_they_asked_for": [
+  "Declare her suspension on half pay for refusing to consent to a DNA test illegal and an unfair labour practice",
+  "Declare her termination on a 'trumped-up' allegation of falsifying records wrongful",
+  "Pay N2,845,207.92 for maternity leave denied her",
+  "Pay N200,000,000 general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared her termination on a trumped-up allegation of falsifying records wrongful and awarded her N10,000,000 damages for victimisation, harassment and wrongful termination. On NLNG's counter-claim, she was ordered to repay N904,166.60 on her car loan. Her other claims failed.",
+ "amount_awarded": "N 10,000,000.00 general damages for victimisation, harassment and wrongful termination",
+ "reasons": [
+  "NLNG suspended her after she refused a maternity DNA test on her children, then terminated her for allegedly falsifying records.",
+  "The court found the falsification allegation trumped up, so the termination was wrongful and amounted to victimisation and harassment.",
+  "Her car loan was still a debt she owed, but NLNG could not charge 21% interest before judgment because the loan agreement did not provide for it."
+ ],
+ "what_it_means": "An employer cannot victimise you with false accusations to push you out. If it does, a court can award substantial damages, though staff loans must still be repaid.",
+ "source_quotes": {
+  "decision": "IT IS DECLARED the termination of the Claimant’s employment on a trumped up allegation of falsification of record is wrongful .",
+  "amount_awarded": "The Defendant is hereby ordered to pay the Claimant the sum of N 10,000,000.00 (Ten Million Naira only)"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "nicn_9477",
+ "suit_number": "NICN/LA/33/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Tunde Adjoto (a general manager who resigned with notice)",
+  "defendant": "Around 'D' Clock Security Coy Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare the company's termination letter of 20th December 2016, sent after his resignation, void, and pay his salaries",
+  "Order the company to complete the sale of a Nissan Micra car to him",
+  "Pay his salaries, leave allowance and unlawful deductions"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared the termination letter void and ordered the company to pay N794,050 (his salary for the notice period to 28th February 2017 and unlawful deductions) and N300,000 damages, and to complete the car sale once he pays the N300,000 balance. The company's counter-claim was dismissed.",
+ "amount_awarded": "N 794,050.00 salary for the notice period and unlawful deductions; N 300,000.00 general damages",
+ "reasons": [
+  "He resigned with notice, so he was entitled to his salary until the notice period ended on 28th February 2017. The company could not cut it short with a termination letter.",
+  "Deductions from his salary and allowances without lawful basis had to be refunded.",
+  "The car had been sold to him, so the company must complete the transfer, but he must pay the outstanding balance."
+ ],
+ "what_it_means": "If you resign and serve your notice, your employer must pay you through the notice period. It cannot 'terminate' you early to avoid paying.",
+ "source_quotes": {
+  "decision": "IT IS DECLARED that the purported termination of the Claimant by the Defendant vide its Defendant’s letter dated 20.12.2016 is null and void",
+  "amount_awarded": "An order commanding the Defendant to pay the Claimant sum of N 794,050.00"
+ }
+}

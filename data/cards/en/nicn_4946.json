@@ -1,0 +1,28 @@
+{
+ "id": "nicn_4946",
+ "suit_number": "NICN/PHC/41/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Attorney-General, Rivers State (for the state government as employer)",
+  "defendant": "State leaders of the Nigerian Labour Congress, the Trade Union Congress and the Joint Public Service Negotiating Council in Rivers State"
+ },
+ "what_they_asked_for": [
+  "Declare that the unions cannot start or threaten an indefinite strike from 23rd March 2020 without first following the Trade Disputes Act procedure",
+  "Stop the unions from blocking access to the State Secretariat and other public buildings",
+  "Grant a perpetual injunction against any strike in Rivers State"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "defendant",
+ "decision": "The court declared that the unions could not strike without first following the Trade Disputes Act procedure, but refused a perpetual injunction against all future strikes. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "Sections 4, 6 and 18 of the Trade Disputes Act set out procedures for settling disputes, which must be followed before a strike.",
+  "The planned strike was suspended on 25th March 2020, and there was no proof the unions blocked access to public buildings.",
+  "Workers have a legal right to strike if they follow the procedure, so the court could not take that right away forever."
+ ],
+ "what_it_means": "Workers and unions have a right to strike, but they must first follow the dispute-settlement steps in the Trade Disputes Act. A court will not ban strikes permanently.",
+ "source_quotes": {
+  "decision": "In the light of the foregoing, issue two is largely resolved in favour of the claimant",
+  "amount_awarded": null
+ }
+}

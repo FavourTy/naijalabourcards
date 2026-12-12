@@ -1,0 +1,31 @@
+{
+ "id": "nicn_5724",
+ "suit_number": "NICN/KN/05/2016",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Ikenna Chukwuemeka Nwokocha (a former staff member who resigned on 31st January 2014)",
+  "defendant": "United Bank for Africa Plc"
+ },
+ "what_they_asked_for": [
+  "Declare that after resigning he had no duty to recover a loan the bank gave to a customer",
+  "Declare that the bank cannot discipline him after he left the job",
+  "Declare that holding back his terminal benefits of ₦4,240,070.32 since 31st January 2014 is unlawful",
+  "Declare that the bank's block (lien) on his benefits in his account, letting him withdraw only part, is unlawful",
+  "Declare that the bank harmed his good name by dishonouring his cheques when his account had enough money",
+  "Order the bank to release his benefits, with interest, and pay him general damages"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court ruled that the bank could not make him recover a customer's loan or discipline him after he resigned, and that blocking his benefits was unlawful. It ordered the bank to release ₦3,600,000 with 10% interest from 31st January 2014, and to pay ₦1,000,000 damages for harming his reputation, within 30 days.",
+ "amount_awarded": "₦3,600,000 terminal entitlements (₦4,240,070.32 less ₦600,000 already withdrawn); interest at 10% on ₦3,600,000 from 31st January 2014 until paid; ₦1,000,000 general damages for defamation; no award of costs",
+ "reasons": [
+  "When he resigned on 31st January 2014, his job contract ended. So the bank could no longer discipline him or hold back his benefits to force him to recover a customer's loan.",
+  "The bank has a whole department for recovering debts. Forcing him to do this extra work for it was forced labour, which Section 73 of the Labour Act forbids.",
+  "The bank dishonoured his cheques, marked DAR (Drawer's attention required), even though his account had enough money. This damaged his good name (defamation)."
+ ],
+ "what_it_means": "Once you resign, your employer cannot discipline you or hold back your benefits to force you to chase a customer's debt. If your bank-employer blocks your money without a legal reason, the court can order it released with interest.",
+ "source_quotes": {
+  "decision": "In the premises of the above, I find and do hold that the claims of the Claimant succeed in the following heads:",
+  "amount_awarded": "f) It is hereby ordered that the Defendant forthwith deliver up and release the Claimant’s terminal entitlements due to him in the sum of â‚¦3,600,000 (Three Million, Six Hundred Thousand Naira) less the withdrawal of the sum of â‚¦600,000 from the total sum of â‚¦4,240,070.32 (Four Million, Two Hundred and Forty Thousand and Seventy Naira, Thirty Two Kobo)."
+ }
+}

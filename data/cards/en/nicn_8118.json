@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8118",
+ "suit_number": "NICN/YEN/148/2015",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Francisca O. Richard (a bank staff member shot during an armed robbery on a bank vehicle)",
+  "defendant": "First Bank of Nigeria Plc"
+ },
+ "what_they_asked_for": [
+  "Pay N45,120,000 for her gunshot injuries and trauma caused by the bank's negligence",
+  "Declare that the bank's actions forced her to resign, a constructive dismissal",
+  "Pay N13,019,271.9 lost earnings and N10,000,000 general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held the bank negligent and liable for her injuries, and that she was constructively dismissed. It ordered the bank to pay N11,000,000 for negligence, N2,000,000 for constructive dismissal and N500,000 costs, N13,500,000 in all, within 30 days or with 10% interest. It refused her lost-earnings claim.",
+ "amount_awarded": "N11,000,000.00 general damages for negligence; N2,000,000.00 general damages for constructive dismissal; N500,000.00 costs; total N13,500,000.00; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "An employer owes its staff a duty of care. The bank sent her in a vehicle that was attacked by armed robbers, and she suffered gunshot injuries.",
+  "The bank's 'she chose to go' defence failed, and the court found it negligent in its duty of care.",
+  "Her resignation was forced, so it was constructive dismissal. But her job was not protected by statute, so she could not claim four years of lost earnings."
+ ],
+ "what_it_means": "Your employer must take reasonable care for your safety when it sends you out on duty. If you are hurt through its negligence, or forced to resign, you can claim damages.",
+ "source_quotes": {
+  "decision": "I hold that the claimant succeeded in proving a case of constructive dismissal against the defendant in this case.",
+  "amount_awarded": "I hereby direct the defendant to pay to the claimant, the sum of N11,000,000.00 as general damages for the defendant’s negligence"
+ }
+}

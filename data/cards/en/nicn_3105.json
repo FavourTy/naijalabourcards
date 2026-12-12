@@ -1,0 +1,29 @@
+{
+ "id": "nicn_3105",
+ "suit_number": "NICN/PHC/105/2014",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Omunna Ekem (a worker who lost his left arm in a machine accident at work)",
+  "defendant": "National Salt Company of Nigeria Plc"
+ },
+ "what_they_asked_for": [
+  "Pay N500,000,000 damages for the loss of his left arm, which was amputated after the accident",
+  "Pay N50,000,000 for his pain and suffering and N50,000,000 for loss of future earnings",
+  "Move him to a risk-free department on proper pay",
+  "Stop the company from sacking him without first agreeing on how he will be provided for"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court found the company negligent for the accident and awarded him N13,000,000 damages and N200,000 costs, to be paid within 30 days or with 10% interest a year. It refused to order a transfer or to stop the company from sacking him.",
+ "amount_awarded": "N13, 000, 000.00 general damages for his injury; N200, 000.00 costs; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "A co-worker switched on the machine while his hand was still inside it. The company had not taken enough steps to keep him safe at work, so it was negligent and responsible.",
+  "His three money claims were all for general damages, so the court gave one sum for his disabling injury instead of three.",
+  "The transfer was refused because the company had already moved him to safe duty and made his job permanent. The order against sacking was refused because he showed no threat to his job."
+ ],
+ "what_it_means": "If you are injured at work because your employer did not keep the workplace safe, you can claim damages, even if a co-worker caused the accident. Courts award one fair sum, often far less than what was asked for.",
+ "source_quotes": {
+  "decision": "In the final result, the Claimant’s case succeeds in part.",
+  "amount_awarded": "General damages of the sum of Thirteen Million Naira only (N13, 000, 000.00) is awarded to the Claimant against the Defendant for the injury sustained by the Claimant due to the negligence of the Defendant."
+ }
+}

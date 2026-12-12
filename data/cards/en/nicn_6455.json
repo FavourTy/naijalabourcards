@@ -1,0 +1,28 @@
+{
+ "id": "nicn_6455",
+ "suit_number": "NICN/UY/12/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Rev. Edet J. Umoette (a General Manager/CEO with nearly 30 years' service, retired by the board)",
+  "defendant": "Peacock Paints Limited"
+ },
+ "what_they_asked_for": [
+  "Pay N29,250,765.58 terminal benefits for 29 years and 10 months of service",
+  "Stop the company from taking back the Toyota vehicle given to him as CEO",
+  "Pay N120,000 in place of one month's notice for ending his consultancy"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court ordered the company to pay him N26,322,544.15 in terminal benefits and N120,000 in place of notice for his consultancy, within 30 days. On the company's counter-claim, it ordered him to return the Toyota vehicle.",
+ "amount_awarded": "N26,322,544.15 terminal benefits; N120,000.00 one month's salary in place of notice for the consultancy",
+ "reasons": [
+  "Article 25 of the Staff Conditions of Service gives 10 weeks' salary for each year of service, at N48,003.63 a week.",
+  "A staff audit found he should have retired about six years before he was retired, so benefits for those 6.1 years (N2,928,221.43) were taken off his claim.",
+  "He had no right to keep the official vehicle, so it must go back to the company."
+ ],
+ "what_it_means": "Your terminal benefits are calculated with the formula in your conditions of service. If you stayed past your retirement date, those extra years may not count.",
+ "source_quotes": {
+  "decision": "On the whole both the main claim and counter-claim succeeds in parts",
+  "amount_awarded": "The Defendant shall pay the Claimant the sum of N26,322,544.15"
+ }
+}

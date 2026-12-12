@@ -1,0 +1,28 @@
+{
+ "id": "nicn_11529",
+ "suit_number": "NICN/ABJ/132/2025",
+ "language": "en",
+ "parties": {
+  "claimant": "Eneberi Sunday A. (a permanent staff member sacked with an allegation of fraud and extortion)",
+  "defendant": "Abuja Electricity Distribution Company Plc (AEDC)"
+ },
+ "what_they_asked_for": [
+  "Declare his termination, made without following the Employees Handbook and Conditions of Service, illegal and void",
+  "Declare unlawful the stopping of his salary since March 2025 and other actions taken against him",
+  "Pay his salaries, damages and interest at 20% a month"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held his termination wrongful and an unfair labour practice. It ordered AEDC to pay N183,784.55 (one month's salary in place of notice), N2,205,414.60 compensation (12 months' salary) and N500,000 costs, within 30 days or with 10% interest a year. It refused the 20% monthly interest.",
+ "amount_awarded": "N183,784.55 one month's salary in place of notice; N2,205,414.60 compensation (12 months' salary); N500,000.00 costs plus N50,000.00 earlier costs; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "The termination breached paragraph 4.9 of AEDC's own Conditions of Service (2021 edition).",
+  "The termination letter accused him of fraud and extortion without any proof, which the court treated as an unfair labour practice deserving compensation.",
+  "Interest of 20% a month (240% a year) had no contractual or legal basis and was extortionate, so only 10% a year after judgment was allowed."
+ ],
+ "what_it_means": "Your employer must follow its own conditions of service when ending your job. Accusing you of fraud in a termination letter without proof can earn you extra compensation.",
+ "source_quotes": {
+  "decision": "On the whole, and for the reasons given in this judgment, the Claimant's case succeeds in part.",
+  "amount_awarded": "The Defendant is hereby ordered to pay to the Claimant the sum of N2,205,414.60"
+ }
+}

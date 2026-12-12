@@ -1,0 +1,27 @@
+{
+ "id": "nicn_3368",
+ "suit_number": "NICN/OS/02/2014",
+ "language": "en",
+ "parties": {
+  "claimant": "D.O Olasoji (a Clerical Officer who was suspended in 1996 and dismissed in 1997)",
+  "defendant": "Obafemi Awolowo University Teaching Hospitals Complex Management Board"
+ },
+ "what_they_asked_for": [
+  "Declare that his dismissal by letter of 27th January 1997 was null and void because it broke the 1990 Act that sets up the hospital and his right to be heard",
+  "Declare that his suspension by letter of 7th November 1996 was null and void because it went against that Act"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court cancelled his suspension and dismissal letters and ordered the hospital to give him back his job as Clerical Officer, with all salaries and entitlements since the dismissal, without hurting his chances of promotion. It also ordered a refund of money withheld during his suspension and N100,000.00 costs, all within 30 days.",
+ "amount_awarded": "=N=100,000.00 cost of proceedings; plus all his salaries and entitlements due since the dismissal and a refund of sums withheld during the suspension (no figure stated)",
+ "reasons": [
+  "His job was protected by law: the University Teaching Hospitals (Reconstitution of Boards, etc) Act, 1990, which set up the hospital and has rules on disciplining staff.",
+  "The hospital did not follow the steps laid down in that Act before dismissing him.",
+  "Because of this, the suspension and dismissal letters had no proper basis and could not stand. Where a job is protected by law, the court can order the worker to be brought back with all unpaid salaries and allowances."
+ ],
+ "what_it_means": "If your job is protected by the law that set up your employer, such as a government hospital, the employer must follow that law's steps before suspending or dismissing you. If it does not, the court can give you back your job and your unpaid pay, even many years later.",
+ "source_quotes": {
+  "decision": "The Defendant is here ordered to reinstate the Claimant to his post and office as Clerical Officer in its service with all his salaries and entitlement due since the unlawful dismissal and without prejudice to his promotion prospects.",
+  "amount_awarded": "The Defendant shall pay the cost of this proceedings assessed at =N=100,000.00 only to the Claimant."
+ }
+}

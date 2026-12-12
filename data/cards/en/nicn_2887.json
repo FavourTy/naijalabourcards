@@ -1,0 +1,29 @@
+{
+ "id": "nicn_2887",
+ "suit_number": "NICN/AK/33/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Iretiolu Wemimo Dada (appointed a Chief Magistrate, suspended while on maternity leave)",
+  "defendant": "Ondo State Judicial Service Commission and the Chief Judge of Ondo State"
+ },
+ "what_they_asked_for": [
+  "Declare that her appointment as Chief Magistrate Grade II by letter of 5th November 2013 is valid",
+  "Declare that her suspension by letter of 14th September 2017, while she was on maternity leave, is unlawful",
+  "Declare that suspending her during maternity leave broke her rights to dignity and freedom from discrimination",
+  "Set aside the suspension and stop the Commission from interfering with her job and pay"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed her whole case. It held that her appointment as Chief Magistrate was void from the start and her suspension was lawful, and ordered her to refund the salaries she received from November 2013 to September 2017.",
+ "amount_awarded": null,
+ "reasons": [
+  "The court found her appointment had not followed the Judicial Service Commission's rules for appointing judicial officers, so it was void from the start.",
+  "She did not get approval for her maternity leave 12 weeks before her delivery date, as the Ondo State civil service rules require, so her suspension was not unlawful.",
+  "She was invited to an interview by the Commission but did not attend, so she could not complain that her rights were breached. The Commission's own claim against her succeeded."
+ ],
+ "what_it_means": "A public job must be given through the proper appointment process. If it was not, the court may cancel it and even order salaries refunded. If your service rules say leave must be approved in advance, follow them, or a suspension may be upheld.",
+ "source_quotes": {
+  "decision": "That the suspension of the claimant by the defendant is not unlawful.",
+  "amount_awarded": null
+ }
+}

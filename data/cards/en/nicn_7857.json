@@ -1,0 +1,29 @@
+{
+ "id": "nicn_7857",
+ "suit_number": "NICN/LA/635/2015",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Ngozi S. Ahanotu (a federal civil servant buying a government flat)",
+  "defendant": "The Attorney General of the Federation, the Minister of Lands, Housing and Urban Development, the Head of Civil Service, the Secretary to the Government of the Federation and Oluwatosin Omobolaji Olabenjo"
+ },
+ "what_they_asked_for": [
+  "Stop the government from selling, taking over or ejecting her from Block 17, Flat 15, Red Bricks, Games Village, Surulere",
+  "Declare that the Presidential Implementation Committee breached its contract to sell her the flat",
+  "Order specific performance and accept the N1,750,640 balance",
+  "Pay N5m general damages"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed her whole case.",
+ "amount_awarded": null,
+ "reasons": [
+  "A person who asks a court to enforce a contract must show she performed her own side first.",
+  "She broke the terms of the sale contract for the flat, so she could not get specific performance.",
+  "Since no breach by the government was proved, there were no grounds for damages or costs."
+ ],
+ "what_it_means": "If you are buying a government house as a civil servant, meet every payment deadline in the offer. If you default, you may lose the right to insist on the sale.",
+ "source_quotes": {
+  "decision": "In the final analysis , the Claimant’s action fails in its entirety and it is dismissed.",
+  "amount_awarded": null
+ }
+}

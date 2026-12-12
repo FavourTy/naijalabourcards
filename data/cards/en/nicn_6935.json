@@ -1,0 +1,29 @@
+{
+ "id": "nicn_6935",
+ "suit_number": "NICN/ABJ/255/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Okechukwu Carol (a teacher whose salaries were stopped)",
+  "defendant": "Famaks British School"
+ },
+ "what_they_asked_for": [
+  "Declare the way she was disengaged wrongful and in breach of her employment agreement",
+  "Pay N 1,397,632.2 salary arrears",
+  "Pay N20,000,000 for hardship and trauma and N10,000,000 exemplary damages",
+  "Pay N3,000,000 costs and 10% interest"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared her disengagement wrongful and ordered the school to pay N 1,397,632.2 salary arrears, N500,000 for hardship and N100,000 costs within 30 days, or with 10% interest a year. It refused exemplary damages and her legal fees claim.",
+ "amount_awarded": "N 1,397,632.2 salary arrears; N 500,000 general damages for hardship and trauma; N 100,000 costs; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "Her evidence proved even more arrears (N1,678,981.3) than she claimed, so she was entitled to the full sum claimed. The difference was treated as abandoned.",
+  "Her evidence of hardship from her unpaid salaries was not disputed, so general damages followed from the school's wrong.",
+  "She gave no satisfactory evidence for exemplary damages or for her N3m legal costs."
+ ],
+ "what_it_means": "If your employer stops your pay and you can prove the arrears, a court will order them paid, often with damages for the hardship. Claim the full amount you can prove.",
+ "source_quotes": {
+  "decision": "It is hereby declared that the Defendant’s manner of disengagement of the Claimant’s employment is wrongful",
+  "amount_awarded": "An Order is made directing the Defendant to pay to the Claimant the sum of N 1,397,632.2"
+ }
+}

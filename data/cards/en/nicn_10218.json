@@ -1,0 +1,30 @@
+{
+ "id": "nicn_10218",
+ "suit_number": "NICN/YEN/38/2022",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Okitah Ganagana Tuapre (a Bayelsa State civil servant who was suspended and dismissed, then later posted back to work)",
+  "defendant": "Bayelsa State Government, the Attorney General of Bayelsa State, the International Institute of Tourism and Hospitality, Yenagoa, and the Head of Service, Bayelsa State Civil Service"
+ },
+ "what_they_asked_for": [
+  "Declare his 2017 dismissal and 2016 suspension unlawful for lack of due process",
+  "Declare the removal of his name from the payroll unlawful and pay what he is owed",
+  "Pay his working leave allowance",
+  "Promote him to Grade Levels 13 and 14 and pay N6,391,288.66 promotion arrears",
+  "Pay general damages"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his whole case for lack of proof and made no order on costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "After the dismissal letter, the state gave him a last pay certificate and posted him to another ministry, and he is still working for the state. So the question of his dismissal was no longer a live issue.",
+  "His leave allowance is already built into his salary under the Consolidated Salary Structure, and no rule shows a separate 'working leave allowance'.",
+  "Promotion is a privilege, not a right. He did not show that he passed any promotion exercise and was then denied promotion."
+ ],
+ "what_it_means": "If you are already back at work, a court may not rule on an old dismissal. And a court will not force your employer to promote you unless you show you qualified and were unfairly passed over.",
+ "source_quotes": {
+  "decision": "The claimant’s case fails and same is hereby dismissed for want of proof.",
+  "amount_awarded": null
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "nicn_10259",
+ "suit_number": "NICN/JOS/29/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Alhamdu H.S Yakubu (a federal government worker appointed in April 2013 under the Federal Public Service Rules, suspended without pay in February 2018)",
+  "defendant": "Government of the Federation of Nigeria, Attorney General of the Federation, the Minister of the Federal Ministry of Science and Technology, Federal Civil Service Commission, and Nigerian Institute of Leather and Science Technology"
+ },
+ "what_they_asked_for": [
+  "Declare that his suspension without pay, with no end date, was unlawful because he was not given proper notice or a fair hearing",
+  "Bring him back to his job with full benefits",
+  "Pay his salaries and entitlements from March 2018, his unremitted pension deductions, his unpaid work expenses and his promotion arrears",
+  "Pay his cost of bringing the case"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court set aside his indefinite suspension without pay as wrongful and ordered the defendants to bring him back to work with full benefits within 14 days. It also ordered them to pay his unpaid salaries, pension deductions, expenses, promotion arrears and costs within 30 days.",
+ "amount_awarded": "N5,818,901.90 (salaries and entitlements from 1st March 2018 to July 2020); N 732,772.71 (unremitted pension deductions); N 6,622,540.00 (liability claims for costs and expenses he paid for the 5th defendant); N 470,151.32 (balance of promotion arrears); N1,000,000.00 cost of action; 5% interest per month if not paid within 30 days",
+ "reasons": [
+  "His job is governed by law (the Federal Public Service Rules), not just a private agreement. So any punishment against him had to follow those Rules strictly.",
+  "The Rules say a worker must get a written statement of what he is accused of and a real chance to answer before he is punished. The invitation in his suspension letter of 27th February 2018 was not proper, so he could not attend the meeting as scheduled.",
+  "Under the Conditions of Service and the Federal Public Service Rules (2008 Edition), suspending a senior staff member for more than two months, or indefinitely without pay, is wrong. The defendants also did not properly challenge his evidence in court."
+ ],
+ "what_it_means": "If you are a government worker covered by the Public Service Rules, your employer must tell you in writing what you are accused of and let you answer before punishing you. A suspension without pay that has no end date can be set aside by the court, and you can get your job and unpaid money back.",
+ "source_quotes": {
+  "decision": "A DECLARATION that the indefinite suspension without pay of a Senior Staff of the claimant’s caliber for any period above two (2) months is by the provisions of the relevant Conditions of Service and the Federal Public Service Rules (2008 Edition), improper, wrongful, unconstitutional, null, void and hereby set aside.",
+  "amount_awarded": "AN ORDER Mandating the defendants to pay the claimant the total sum of N5,818,901.90 representing all salaries, entitlements and emoluments due to him from the time of the purported suspension with effect from 1st March 2018 up to July 2020."
+ }
+}

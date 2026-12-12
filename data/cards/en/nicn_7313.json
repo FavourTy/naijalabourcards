@@ -1,0 +1,29 @@
+{
+ "id": "nicn_7313",
+ "suit_number": "NICN/LA/49/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Miss Linda Onumajuru (a staff member whose salaries were often unpaid)",
+  "defendant": "Ekocorp Plc and Dr Damilola S. Olalusi"
+ },
+ "what_they_asked_for": [
+  "Declare her termination wrongful and unfair",
+  "Declare that she was discriminated against and victimised because of her gender and health",
+  "Declare unlawful the failure to pay her salaries monthly, pay terminal benefits and remit pension and tax",
+  "Pay her unpaid salaries, notice pay and leave allowance, and N100 million in damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court found she had a fair hearing and that discrimination and victimisation were not proved. But it held that not paying her salaries when due was unlawful and awarded N2,000,000 damages. Each side bears its own costs.",
+ "amount_awarded": "N2 Million damages for the company's failure to pay her salaries",
+ "reasons": [
+  "Being paid for work done is an implied term of every employment contract, and both sides agreed she was owed salaries when she left.",
+  "She was given a fair hearing before her disengagement, and her own word alone did not prove sexual harassment, discrimination or victimisation.",
+  "She had no evidence from her pension administrator of any shortfall, and no document entitling her to terminal benefits. The 'terminal benefits' the company paid were just her owed salaries."
+ ],
+ "what_it_means": "Your employer must pay your salary when due, and failing to do so can earn you damages. Claims of discrimination or unpaid pension need evidence beyond your own word.",
+ "source_quotes": {
+  "decision": "I award the sum of N2 Million as damages to the Claimant against the Defendants for the injury suffered by the Claimant by the 1 st Defendant’s failure to pay salaries",
+  "amount_awarded": "I award the sum of N2 Million as damages to the Claimant"
+ }
+}

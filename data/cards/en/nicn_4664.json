@@ -1,0 +1,27 @@
+{
+ "id": "nicn_4664",
+ "suit_number": "NICN/AK/67/2018",
+ "language": "en",
+ "parties": {
+  "claimant": "Non-Academic Staff Union of Educational and Associated Institutions (NASU)",
+  "defendant": "Nigeria Union of Public Service Reportorial, Secretarial, Data Processors and Allied Workers (NUPSRAW), Ondo State Teaching Service Commission and the Attorney General of Ondo State"
+ },
+ "what_they_asked_for": [
+  "Declare that NASU is the proper union for Secretarial Assistants in Ondo State public schools",
+  "Order that their check-off (union) dues be paid to NASU"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "none",
+ "decision": "The court held that the Secretarial Assistants belong to NUPSRAW by law and dismissed NASU's case. The Teaching Service Commission did nothing wrong in paying their dues to NUPSRAW.",
+ "amount_awarded": null,
+ "reasons": [
+  "Item 27 of the Third Schedule to the Trade Unions Act excludes professional and administrative staff, such as secretaries, from NASU.",
+  "Item 20 places secretaries and typists within NUPSRAW, so they belong there by law.",
+  "None of the Secretarial Assistants came to court to say they wanted NASU, and a union cannot claim workers outside its legal scope."
+ ],
+ "what_it_means": "Which union represents you is set by the Trade Unions Act according to your job type. Your check-off dues go to the union the law assigns to your cadre.",
+ "source_quotes": {
+  "decision": "On the whole, the case of the claimant fails in its entirety and same is hereby dismissed for want of merit.",
+  "amount_awarded": null
+ }
+}

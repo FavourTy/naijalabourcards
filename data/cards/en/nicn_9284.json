@@ -1,0 +1,28 @@
+{
+ "id": "nicn_9284",
+ "suit_number": "NICN/LA/124/2018",
+ "language": "en",
+ "parties": {
+  "claimant": "Caleb Oloruntele (a church traffic usher prosecuted on the church's complaint)",
+  "defendant": "Registered Trustees of Mountain of Fire & Miracle Ministries"
+ },
+ "what_they_asked_for": [
+  "Declare that he remains an employee until properly terminated",
+  "Pay salary arrears, allowances, promotion benefits and damages from 2008 to 2016",
+  "Pay his salary until his employment is properly ended"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared that he remained the church's employee from his 2008 arrest until judgment, and ordered it to pay N1,350,000 salary backlog, N7,500 (one month's salary in place of notice) and N200,000 costs within 30 days, or with 10% interest a year. His allowance and exemplary damages claims failed.",
+ "amount_awarded": "N1,350,000 salary backlog from January 2008 to judgment; N7500 one month's salary in place of notice; N200,000 costs; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "In January 2008 he was arrested and prosecuted for robbery on the church's complaint, but his employment was never properly ended, so he remained an employee.",
+  "His evidence of his salary was unchallenged, so he is owed his salary backlog.",
+  "He showed no evidence of entitlement to transport, housing or leave allowances, or of conduct outrageous enough for exemplary damages."
+ ],
+ "what_it_means": "Being arrested or prosecuted does not automatically end your job. Until your employer properly terminates it, you may still be owed your salary.",
+ "source_quotes": {
+  "decision": "The claimant remained an employee of the defendant throughout the period of arrest until date of judgement.",
+  "amount_awarded": "The defendant shall accordingly pay to the claimant within 30 days of this judgement the sum of N1,350,000"
+ }
+}

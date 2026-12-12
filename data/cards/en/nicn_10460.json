@@ -1,0 +1,28 @@
+{
+ "id": "nicn_10460",
+ "suit_number": "NICN/KD/11/2021",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Yinka Yusuf (a former employee of a pharmaceutical company)",
+  "defendant": "Kudyunus Bislar Nigeria Limited"
+ },
+ "what_they_asked_for": [
+  "Declare that the company broke his contract by not paying into a pension account for him",
+  "Pay N141,750 and N243,000 as the pension contributions that should have been made",
+  "Declare that ending his job without notice or a month's pay was a breach of contract"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "None of his claims was granted. Instead, the court upheld the company's counter-claim and ordered him to pay it N171,980 for unaccounted goods, with each side bearing its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "The Pension Reform Act 2014 only makes the scheme compulsory for private companies with 15 or more employees. The company proved it had seven, and he brought no evidence that it had more.",
+  "Things written in pleadings are not evidence. He had to prove his claims with witnesses or documents, and he did not.",
+  "He filed no defence to the company's counter-claim, so its evidence stood unchallenged, and his own bank statement linked him to the company's records of the missing goods."
+ ],
+ "what_it_means": "Compulsory pension contributions apply to private employers with 15 or more staff, so check the size of your employer before suing. Always answer a counter-claim, or the employer's evidence may be accepted against you.",
+ "source_quotes": {
+  "decision": "Reliefs 2, 4, 5, 6, 7, 8 and 9 of the claims fail.",
+  "amount_awarded": null
+ }
+}

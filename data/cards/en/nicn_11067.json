@@ -1,0 +1,27 @@
+{
+ "id": "nicn_11067",
+ "suit_number": "NICN/CA/43/2025",
+ "language": "en",
+ "parties": {
+  "claimant": "The Incorporated Trustees of UNICAL Chapel of Redemption (the employer)",
+  "defendant": "Rev. Joseph Litiamliwenbe Ushie (the chaplain) and Prof. Esien David-Oku (chapel chairman)"
+ },
+ "what_they_asked_for": [
+  "Declare that the chaplain's employment and tenure ends on 31st January 2026",
+  "Declare that his tenure cannot be renewed without following the chapel's constitution and conditions of service"
+ ],
+ "outcome": "case_struck_out",
+ "worker_side": "defendant",
+ "decision": "The court said the chapel's two questions would be answered in its favour, but struck the case out because the trustees had not properly authorised it, so the court had no jurisdiction. Each side bears its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "The chapel's constitution requires the council and the congregation to approve a renewal, so a renewal approved by only one of them is no renewal.",
+  "But the case was found not to have been authorised by the trustees, who must approve a suit filed in their name.",
+  "Without proper authorisation, the court lacked jurisdiction and had to strike the case out."
+ ],
+ "what_it_means": "When an organisation sues over a worker's job, the suit must be properly authorised, or it can be thrown out. If your contract needs two bodies to approve a renewal, both must approve.",
+ "source_quotes": {
+  "decision": "However, having found this suit not to have been authorized by the trustees it is hereby struck out for lack of jurisdiction",
+  "amount_awarded": null
+ }
+}

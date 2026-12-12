@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8430",
+ "suit_number": "NICN/LA/137/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Drillog Petro-Dynamics Limited (the employer)",
+  "defendant": "Obi Ralph Ekezie (its former Managing Director)"
+ },
+ "what_they_asked_for": [
+  "Order the former MD to return four company vehicles (three Toyota Tundras and a Lexus LX570)",
+  "Or pay N 93,553,481.8 as their value",
+  "Pay N 85,000.00 a day in special damages and N170 million general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "defendant",
+ "decision": "The court ordered the former MD to return the four vehicles immediately and pay N4,000,000 general damages and N500,000 costs within 60 days, or with 20% interest a year. The daily special damages claim was refused.",
+ "amount_awarded": null,
+ "reasons": [
+  "He received a salary, housing allowance and other benefits to manage the company, so he was an employee.",
+  "Owning shares or sitting on the board gave him no right to keep company property after leaving as MD.",
+  "The company's policy required departing staff to return company property, so keeping the vehicles was wrongful, but the company did not prove its N85,000 daily loss."
+ ],
+ "what_it_means": "When you leave a job, you must return company property such as official cars, even as a senior manager or shareholder. Keeping it can cost you damages.",
+ "source_quotes": {
+  "decision": "Based on all the above, I find that the Claimant is entitled to the reliefs it seeks in this suit.",
+  "amount_awarded": null
+ }
+}

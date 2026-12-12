@@ -1,0 +1,29 @@
+{
+ "id": "nicn_8133",
+ "suit_number": "NICN/KN/13/2016",
+ "language": "en",
+ "parties": {
+  "claimant": "Muktari Sani Ibrahim (a former bank staff member, 2002 to 2010)",
+  "defendant": "Union Bank of Nigeria Plc"
+ },
+ "what_they_asked_for": [
+  "Pay N 260,000:00 for four years of unused annual leave (2006 to 2009)",
+  "Pay N 8,210,000:00 gratuity",
+  "Reopen his account with N 560,718,93 or pay it to him",
+  "Pay interest and general damages"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court refused his claims. On the bank's counter-claim, after setting his N830,954.50 gratuity against the N2,040,468.19 loan he admitted owing, it held he still owes N1,209,513.69. His account balance goes to the bank, and the account will reopen once he pays.",
+ "amount_awarded": null,
+ "reasons": [
+  "He did not prove he was entitled to more than the N830,954.50 gratuity the bank calculated.",
+  "He admitted owing the bank N2,040,468.19 in loans, so his gratuity was set off against that debt.",
+  "The bank did not prove how it arrived at its much higher figure of over N9.9 million with interest, so that part of its counter-claim failed."
+ ],
+ "what_it_means": "Your gratuity can be used to offset staff loans you owe your employer. Know exactly what you owe and how your gratuity is calculated before you sue.",
+ "source_quotes": {
+  "decision": "On the whole the Claims of the Claimant do not succeed.",
+  "amount_awarded": null
+ }
+}

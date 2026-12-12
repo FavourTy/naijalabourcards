@@ -1,0 +1,29 @@
+{
+ "id": "nicn_7889",
+ "suit_number": "NICN/LA/91/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Bolatito Charles Shokunbi (former Head of the Business Development Unit, who resigned on 14.11.2018)",
+  "defendant": "Grey Media Limited"
+ },
+ "what_they_asked_for": [
+  "Declare that the company broke the Labour Act by cutting N 682,488.69 from his salary and allowances",
+  "Pay him N 958,540.83 in total: N 682,488.69 cut from his pay from April to November 2018, and N 276,052.14 pension money taken from his pay but never paid into his pension account",
+  "Pay interest of 21% a year on that money from 14.11.2018 until it is fully paid",
+  "Pay his cost of bringing the case"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court agreed that the pay cuts for April to July 2018 were illegal and ordered the company to pay him N 347,785.99, interest at 10% a year from the judgment date, and N 300,000.00 costs. His other claims failed and were dismissed.",
+ "amount_awarded": "N 347,785.99 (N 336,830.61 salary cut from April to July 2018 plus N 10,955.38 pension shortfall for April 2018); interest at 10% on the judgment sums from the date of judgment until fully paid; N 300,000.00 as cost of action",
+ "reasons": [
+  "Section 5(1) of the Labour Act does not allow an employer to make an agreement with workers to cut their wages for fines. So the pay cuts made before he agreed to a lower pay (April to July 2018) were illegal.",
+  "He later agreed in writing (a letter given to the court) to take lower pay instead of being dismissed. A written document speaks for itself, and spoken evidence cannot go against it. So he could not complain about the cuts after that agreement (August to October 2018), and he was only entitled to half pay for the two weeks he worked before his resignation took effect.",
+  "Under the court's rules, interest on money a court awards runs from the day of judgment, not from an earlier date. So the court gave 10% interest from the judgment date instead of the 21% from 2018 he asked for."
+ ],
+ "what_it_means": "Your employer cannot cut your pay on its own, and you can go to court to get that money back. But if you agree in writing to a pay cut, for example to avoid being sacked, the court may hold you to that agreement.",
+ "source_quotes": {
+  "decision": "On the whole, the issue for determination is resolved in favour of the Claimant such that save as will be presently set out below, all other claims of the Claimant fails and are dismissed.",
+  "amount_awarded": "THE DEFENDANT IS HEREBY ORDERED to pay the Claimant the sum of N 347,785.99 (Three Hundred and Forty Seven Thousand, Seven Hundred and Eighty Five Naira, Ninety-nine Kobo) the sum of N 336,830.61 being the Claimant’s salaries and allowances deducted from the month of April 2018 to July 2018 and the sum of N 10,955.38 being the shortfall or balance of the Claimant’s pension for the month of April 2018 ."
+ }
+}

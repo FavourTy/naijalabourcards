@@ -1,0 +1,28 @@
+{
+ "id": "nicn_9828",
+ "suit_number": "NICN/AK/09/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Emmanuel Kayode Adebisi (a Kwara State University staff member whose appointment was terminated)",
+  "defendant": "Kwara State University and its Registrar & Secretary to the Council"
+ },
+ "what_they_asked_for": [
+  "Declare that his job has statutory protection and could not be ended without due process",
+  "Declare his termination void and set it aside",
+  "Pay all his entitlements from his suspension in October 2018 until retirement"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court resolved all issues against him and dismissed his case.",
+ "amount_awarded": null,
+ "reasons": [
+  "Having a job with statutory protection does not give a worker the right to misconduct himself without consequences.",
+  "A person who seeks equity must come with clean hands, and the court found no basis to help him.",
+  "He was placed on half salary during his suspension and never pleaded that it was unpaid, so his claim for full entitlements had no foundation."
+ ],
+ "what_it_means": "Even a statutorily protected public job will not shield you from discipline for real misconduct. Use the internal appeal routes in your conditions of service before going to court.",
+ "source_quotes": {
+  "decision": "Consequently, the case ought to be dismissed and it is so dismissed for want of merit.",
+  "amount_awarded": null
+ }
+}

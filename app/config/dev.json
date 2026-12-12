@@ -1,0 +1,7 @@
+{
+  "FLAVOR": "dev",
+  "ENABLE_LOGGING": "true",
+  "MODEL_URL": "",
+  "EXPLAINER_PREVIEW": "false",
+  "EXPLAINER_ON_DEVICE": "true"
+}

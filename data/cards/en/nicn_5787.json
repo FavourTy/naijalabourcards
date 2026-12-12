@@ -1,0 +1,28 @@
+{
+ "id": "nicn_5787",
+ "suit_number": "NICN/UY/19/2017",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Imoh Asuquo Emeh (a bank manager who says he resigned before he was dismissed)",
+  "defendant": "Heritage Bank Plc"
+ },
+ "what_they_asked_for": [
+  "Declare his backdated dismissal letter void and his resignation of 20th November 2013 valid",
+  "Pay N28,145,273.53 terminal benefits under the collective agreement",
+  "Pay N500,000,000 damages for libel and for losing a non-executive director role"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court held that the bank proved his dismissal and dismissed all his claims. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "He was accused of diverting a N350 million group loan to the University of Uyo NASU. He received a query, replied, and was then dismissed under conditions of service allowing dismissal without notice for gross misconduct.",
+  "He did nothing to contradict the dismissal evidence, and answering a query before a decision is taken satisfies fair hearing.",
+  "Since the dismissal was not wrongful, the bank was not liable, so there could be no terminal benefits or damages."
+ ],
+ "what_it_means": "Resigning after you have been queried does not always protect you. If your employer proves misconduct and gave you a chance to answer, a dismissal can stand and you can lose your benefits.",
+ "source_quotes": {
+  "decision": "In all and for the reasons advanced, the Claimant’s suit is lacking in merit and is hereby dismissed with no order as to cost.",
+  "amount_awarded": null
+ }
+}

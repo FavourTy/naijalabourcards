@@ -1,0 +1,29 @@
+{
+ "id": "nicn_10566",
+ "suit_number": "NICN/IL/04/2022",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr Agaptus Nwozo (a lecturer who resigned and was then dismissed)",
+  "defendant": "Landmark University"
+ },
+ "what_they_asked_for": [
+  "Declare his dismissal of 1st March 2022 unjustified, null and void, and order the university to withdraw the letter",
+  "Pay his gratuity and other exit benefits for over nine years of service",
+  "Pay the shortfall in the university's contributions to his pension account",
+  "Pay for the publication of his academic work"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared the dismissal letter unjustified and void, ordered the university to withdraw it, and ordered it to pay N1,421,909.91 pension shortfall and N100,000 costs. His gratuity and publication claims failed.",
+ "amount_awarded": "N1,421,909.91 shortfall in the employer's pension contributions to his Retirement Savings Account; N100,000.00 costs",
+ "reasons": [
+  "He resigned in November 2021, but the university refused the resignation and later dismissed him. The court found no justification for that dismissal letter.",
+  "He did not give three months' notice or pay three months' salary in place of notice, so he did not leave properly. Under the staff handbook he lost his gratuity.",
+  "The university did not properly deny the pension shortfall, so it was taken as admitted. He showed no rule obliging it to pay for his publications."
+ ],
+ "what_it_means": "When you resign, follow the notice rules in your handbook, or you may lose your gratuity. Your employer still cannot dismiss you without good reason and must pay in full what it owes into your pension.",
+ "source_quotes": {
+  "decision": "On the whole, the claim of the claimant succeeds in part",
+  "amount_awarded": "An Order directing the defendant to pay to the claimant the sum of N1,421,909.91"
+ }
+}

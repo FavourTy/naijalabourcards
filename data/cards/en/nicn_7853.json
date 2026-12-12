@@ -1,0 +1,28 @@
+{
+ "id": "nicn_7853",
+ "suit_number": "NICN/AWK/11/2014",
+ "language": "en",
+ "parties": {
+  "claimant": "Eke Joseph (a worker injured in the eye on a company site)",
+  "defendant": "Sinopec Changjiang Engineering Service Ltd and Mr Collins Amadi"
+ },
+ "what_they_asked_for": [
+  "Declare the company's failure to insure him against accidents unlawful",
+  "Declare its failure to give first aid, adequate medical facilities and eye treatment gross negligence",
+  "Declare its failure to give him tax particulars unlawful, and stop it running an uncertified clinic"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court found the company had not run its medical facilities professionally, but refused his other declarations, including the insurance, tax and clinic claims. No money was awarded and no costs were ordered.",
+ "amount_awarded": null,
+ "reasons": [
+  "The company's Workmen's Compensation Insurance was only a draft, and there was no evidence any worker ever benefited from it. His claim was framed as a declaration and failed on the evidence before the court.",
+  "The company's account of its medical care was hearsay, and the court found its medical facilities were not run professionally.",
+  "The burden of proving unpaid tax or an unlawful clinic was on him, and he did not discharge it."
+ ],
+ "what_it_means": "Employers should insure workers against injury and give proper first aid. To win, bring evidence such as medical records and the insurance documents, not just your own account.",
+ "source_quotes": {
+  "decision": "As it is, I am persuaded that paragraph 37 of the statement of defence is hearsay evidence and that the defendants have not run their medical facilities professionally well",
+  "amount_awarded": null
+ }
+}

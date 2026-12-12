@@ -1,0 +1,27 @@
+{
+ "id": "nicn_4640",
+ "suit_number": "NICN/JOS/30/2018",
+ "language": "en",
+ "parties": {
+  "claimant": "Christopher Oshiokhameh (a retired hotel worker)",
+  "defendant": "Hill Station Hotel Ltd"
+ },
+ "what_they_asked_for": [
+  "Pay N8,580,560 as the unpaid balance of his severance and retirement entitlements",
+  "Pay 20% interest a year after judgment"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court found he did not prove his N8.58m claim, but ordered the hotel to pay N1,085,409.22, the balance it had admitted, plus N50,000 costs within 30 days, or with 10% interest a year.",
+ "amount_awarded": "N1,085,409.22 balance of terminal benefits and salary arrears; N50,000.00 costs; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "He did not plead or prove his salary at retirement, when he was last paid, or which part of the staff handbook gave him each allowance he claimed.",
+  "He did not break down how much of the N8.58m was for each item, such as transport, medical, leave and housing.",
+  "The hotel admitted he was owed N1,149,503.25 and had already paid N64,094.03, so the admitted balance was awarded."
+ ],
+ "what_it_means": "When you claim retirement benefits, break the total into each item and point to the handbook clause for it. If your employer admits owing part of it, you can at least get that part.",
+ "source_quotes": {
+  "decision": "From the foregoing it very clear and obvious that the claimant failed woefully in proving his claim in this case and I so hold.",
+  "amount_awarded": "The defendant shall pay the claimant the sum of N1,085,409.22 being the balance of his terminal benefits and arrears of his salaries."
+ }
+}

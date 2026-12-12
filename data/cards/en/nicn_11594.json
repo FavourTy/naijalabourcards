@@ -1,0 +1,28 @@
+{
+ "id": "nicn_11594",
+ "suit_number": "NICN/ABJ/33/2026",
+ "language": "en",
+ "parties": {
+  "claimant": "Bulus Daniel and Monday Agin (for themselves and 453 other disengaged temporary staff of the Central Bank of Nigeria)",
+  "defendant": "Central Bank of Nigeria and the Governor of the Central Bank of Nigeria"
+ },
+ "what_they_asked_for": [
+  "Declare that keeping them as temporary staff for several years was an unfair labour practice that breached the Labour Act, the Constitution and international labour standards",
+  "Declare that ending their jobs without notice, hearing or terminal benefits was unlawful",
+  "Pay compensation and other reliefs"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed the case because it was statute-barred (filed too late) and also because the workers did not prove their claims. Each side bears its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "Under the Public Officers Protection Act, a case against a public officer such as the Central Bank must be filed within three months of the act complained of, and this case was caught by that limit.",
+  "On the merits, the workers did not prove that the Central Bank breached their terms of employment or acted against ILO Recommendation No. 198 or section 254C(1)(f) of the Constitution.",
+  "Because every question was answered against them, none of the ten reliefs could succeed."
+ ],
+ "what_it_means": "If a government body such as the Central Bank ends your job, you usually have only three months to sue. Act quickly and gather evidence that your 'temporary' status was unfair.",
+ "source_quotes": {
+  "decision": "To conclude my decision in this suit, it is obvious that this suit is bound for dismissal on two fronts, which is being statute barred and also lacking in merit.",
+  "amount_awarded": null
+ }
+}

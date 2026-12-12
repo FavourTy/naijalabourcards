@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8497",
+ "suit_number": "NICN/AWK/09/2023",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr Emeka Christian Ezeudu (a lecturer whose salaries were withheld)",
+  "defendant": "Paul University, Awka, and its Governing Council Chairman, Board of Trustees Chairman and Vice-Chancellor"
+ },
+ "what_they_asked_for": [
+  "Pay his withheld salaries for months in 2019 and 2020 at ?113,105.01 a month",
+  "Pay his allowances and honoraria",
+  "Pay general damages and litigation costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court ordered the university to pay his withheld salaries (?942, 541. 75), his allowances of ?10,000 a month from June 2011 to April 2020 (?1,070,000.00) and N500,000 general damages within 30 days, or with 10% interest a year. His litigation costs claim failed.",
+ "amount_awarded": "?942, 541. 75 withheld salaries; ?1,070,000.00 allowances and honoraria; N500,000.00 general damages (as written in the judgment); 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "Under section 15 of the Labour Act and the university's own conditions of service, he was entitled to be paid for the months he worked.",
+  "The university did not defend the case, and he proved the salaries and the allowance due to him.",
+  "He did not show how he arrived at his litigation costs, and passing your lawyer's fees to the other side is against public policy."
+ ],
+ "what_it_means": "A private university must pay its staff for the work they do. Withheld salaries and promised allowances can be recovered in court, with damages.",
+ "source_quotes": {
+  "decision": "On the whole, the claimant's case succeeds only in part",
+  "amount_awarded": "general damages of ?500,000.00 (Five Hundred Thousand Naira) is accordingly granted in favour of the claimant"
+ }
+}

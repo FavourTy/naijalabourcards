@@ -1,0 +1,28 @@
+{
+ "id": "nicn_7514",
+ "suit_number": "NICN/EN/03/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Ogechukwu H. Ogbaka (a bank manager kept on indefinite suspension)",
+  "defendant": "Ohha Microfinance Bank Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare that since the investigation ended and the culprit was charged to court, her suspension must be lifted and her salary of N177,023 a month paid from April 2018",
+  "Declare she is owed salary until her job is properly ended",
+  "Declare her purported dismissal void and that she is free to resign without losing arrears"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court granted all her reliefs. It ordered the bank to issue her a termination letter for 'services no longer required' within 14 days and pay N531,069 (three months' salary in place of notice), with her arrears and 20% interest a year. The bank's counter-claim was dismissed.",
+ "amount_awarded": "All reliefs as claimed, including salary arrears at N177,023 a month from April 2018; N531,069 three months' salary in place of notice; 20% simple interest a year on the judgment sums",
+ "reasons": [
+  "Her suspension was only 'pending the conclusion of the investigation'. Once the investigation ended and the real culprit was charged to court, it had to be lifted and her pay restored.",
+  "Notice is essential to a valid termination, so salary in place of notice is a debt the employer owes, and three months is reasonable for a bank manager.",
+  "The bank's counter-claim depended on her losing, so it failed when she won."
+ ],
+ "what_it_means": "A suspension 'pending investigation' must end when the investigation ends. If someone else is found responsible, your employer must restore your pay or properly end your job with notice pay.",
+ "source_quotes": {
+  "decision": "I grant all the reliefs claimed in the ASF in full without exception",
+  "amount_awarded": "I grant N531,069 [Five Hundred and Thirty-One Thousand, Sixty-Nine Naira] as three-month salaries in lieu of notice to the claimant"
+ }
+}

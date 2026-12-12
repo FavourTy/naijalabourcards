@@ -1,0 +1,28 @@
+{
+ "id": "nicn_1711",
+ "suit_number": "NICN/KN/34/2016",
+ "language": "en",
+ "parties": {
+  "claimant": "Jessica Akaa (a bank staff member suspended without pay since January 2013)",
+  "defendant": "Sterling Bank Plc"
+ },
+ "what_they_asked_for": [
+  "Declare that her suspension by letter of 9th January 2013 broke the bank's staff handbook and is void",
+  "Declare that suspending her without pay, without letting her defend herself, was unlawful",
+  "Order the bank to pay her salary arrears from January 2013"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared her suspension without pay from 16th January 2013 wrongful and void, and treated it as ending her job from the judgment date, 19th April 2018. The bank must pay all her salary arrears for that period and N100,000 costs within 30 days, or pay 10% interest. Some of her other requests were refused.",
+ "amount_awarded": "All her salary arrears from 16th January 2013 to 19th April 2018 (no total stated); N100, 000.00 costs; 10% interest if not paid within 30 days",
+ "reasons": [
+  "The bank called no evidence of its own and rested on her case, so her evidence was not challenged.",
+  "No document showed the bank had any right to suspend her, with or without pay, so the suspension broke its own staff handbook.",
+  "Keeping her suspended for over five years showed the bank meant to end her job. So the court treated the job as ended on the judgment date, with her pay owed up to then."
+ ],
+ "what_it_means": "An employer cannot keep you on suspension without pay forever. If your staff handbook doesn't allow it, the court can order your unpaid salary for the whole time you were suspended.",
+ "source_quotes": {
+  "decision": "A DECLARATION that the indefinite suspension of the claimant without pay from 16 th January, 2013 to date is wrongful, null and void, same being in contravention of the defendant’s staff Handbook.",
+  "amount_awarded": "AN ORDER that the defendant shall pay to the claimant all her salary arrears from 16 th January, 2013 to 19 th April, 2018."
+ }
+}

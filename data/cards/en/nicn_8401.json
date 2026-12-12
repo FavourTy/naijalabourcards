@@ -1,0 +1,27 @@
+{
+ "id": "nicn_8401",
+ "suit_number": "NICN/YEN/382/2016",
+ "language": "en",
+ "parties": {
+  "claimant": "Oriekaose Uduh (suing through his lawful attorney, Harry Enoch)",
+  "defendant": "Baker Hughes Incorporated and Baker Hughes Company Limited"
+ },
+ "what_they_asked_for": [
+  "Declare the termination of his employment wrongful",
+  "Other reliefs for his employment"
+ ],
+ "outcome": "case_struck_out",
+ "worker_side": "claimant",
+ "decision": "The court struck out the case without deciding it, because the only witness was his attorney, whose evidence was hearsay. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "An employment claim is personal, so the worker himself must give the evidence.",
+  "His attorney, the only witness, could only repeat what he had been told, which is hearsay and inadmissible.",
+  "The Court of Appeal decided this in Anifowose v Wema Bank Plc, which binds this court, so without his own testimony there was no competent evidence."
+ ],
+ "what_it_means": "In an employment case, you usually have to testify yourself. A relative or attorney cannot give evidence in your place about your own job.",
+ "source_quotes": {
+  "decision": "issues two and three are accordingly discountenanced while this suit is hereby struck out.",
+  "amount_awarded": null
+ }
+}

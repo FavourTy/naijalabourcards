@@ -1,0 +1,28 @@
+{
+ "id": "nicn_11518",
+ "suit_number": "NICN/IL/05/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Fidelis Fadugbagbe and other former staff of the Kwara State Internal Revenue Service",
+  "defendant": "Executive Governor of Kwara State, the Speaker and Clerk of the Kwara State House of Assembly, Kwara State Internal Revenue Service, its Executive Chairman and its Board"
+ },
+ "what_they_asked_for": [
+  "Declare their queries, dismissal and its confirmation of 15th September 2020 unlawful and against fair hearing",
+  "Declare that failing to consider their appeals was unlawful",
+  "Pay their earned salaries, allowances and arrears, and other orders"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court held the ending of their employment lawful and dismissed their case, ordering them to pay the defendants N300,000 costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "Their employment was terminated with one month's salary in place of notice, as their contract allowed, and they admitted receiving it.",
+  "The pay arrived three days late, which was wrong, but by accepting it without protest they could not later claim the termination was wrongful.",
+  "They brought no payslips or bank statements to prove the salaries and allowances they claimed, which must be strictly proved."
+ ],
+ "what_it_means": "If you accept your notice pay without protest, it is hard to later claim your sacking was wrongful. If you disagree, object in writing at the time, and keep payslips to prove any arrears.",
+ "source_quotes": {
+  "decision": "I hold that the termination of the Claimants employment was lawful.",
+  "amount_awarded": null
+ }
+}

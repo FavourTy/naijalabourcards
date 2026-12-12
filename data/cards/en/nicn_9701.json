@@ -1,0 +1,27 @@
+{
+ "id": "nicn_9701",
+ "suit_number": "NICN/BAU/12/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Yakubu A. Garba (a Bauchi State retiree whose pension was cut)",
+  "defendant": "Bauchi State Pension Board, the Attorney General of Bauchi State and the Bauchi State Government"
+ },
+ "what_they_asked_for": [
+  "Declare unlawful the deduction of ? 5,422,857.28 from his monthly pension between May 2014 and July 2019",
+  "Refund the deductions and stop further cuts to his pension"
+ ],
+ "outcome": "claimant_won",
+ "worker_side": "claimant",
+ "decision": "The court declared the deductions unlawful and ordered a refund of N5,422,857.28 plus any later deductions, stopped any further deductions, and awarded N300,000 costs, with 10% interest if not paid within 30 days. The state's counter-claim for 'overpayments' was dismissed.",
+ "amount_awarded": "N5, 422,857.28 refund of pension deductions; any further deductions from September 2019 to judgment; N300,000 costs; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "He retired in 2013 after 35 years, and his pension was cut from ? 230,851.14 to ? 143,385.00 a month without lawful basis.",
+  "The board's witness admitted he did not compute the pension and that the circulars relied on were issued after the claimant retired, so they could not apply to him.",
+  "The board brought no evidence of how the alleged overpayments were calculated, so its counter-claim failed."
+ ],
+ "what_it_means": "Your pension cannot be cut using rules or circulars made after you retired. If deductions are made without lawful basis, you can get them refunded.",
+ "source_quotes": {
+  "decision": "It is hereby declared that the deductions made from the Claimant's pension between May 2014 and July 2019 were unlawful.",
+  "amount_awarded": "The Defendants are hereby ordered to refund the sum of N5, 422,857.28 to the Claimant"
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "nicn_9945",
+ "suit_number": "NICN/LA/348/2021",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Obiora Victor Emeka (a new employee whose job offer was withdrawn after an HIV test)",
+  "defendant": "Jaya Confectioneries Ltd and Q. Med Diagnostic Services Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare that forcing him to take an HIV test to resume work breached the Constitution and the HIV and AIDS (Anti-Discrimination) Act 2014",
+  "Declare that withdrawing his job offer because of his HIV status was unlawful discrimination",
+  "Declare that the lab's sharing of his test result breached his privacy",
+  "Pay damages and costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared the mandatory HIV test, the ending of his job because of his HIV status, and the lab's disclosure of his result all unlawful. It ordered the employer to pay N2,400,239.88 and the lab N500,000 in damages, plus N500,000 costs, with 10% interest a year.",
+ "amount_awarded": "N 2,400,239.88 general damages against the employer; N 500,000 general damages against the diagnostic lab; N 500,000 costs; 10% interest a year",
+ "reasons": [
+  "Requiring an HIV test as a condition for resuming work breaches section 9(1) and (4) of the HIV and AIDS (Anti-Discrimination) Act 2014.",
+  "Ending his employment because of his HIV status breaches section 14(5) of the Act.",
+  "The lab sharing his result with the employer and another person breached his right to privacy under section 37 of the Constitution and section 13(1) of the Act."
+ ],
+ "what_it_means": "It is unlawful for an employer to make you take an HIV test to get or keep a job, or to sack you because of your HIV status. Labs that leak your results can also be made to pay.",
+ "source_quotes": {
+  "decision": "It is declared that the termination of the Claimant's employment contract due to his HIV status violates Section 14[5] of the HIV and AIDS [Anti-Discrimination] Act, 2014, and is therefore unlawful.",
+  "amount_awarded": "The 1st Defendant shall pay the Claimant N 2,400,239.88"
+ }
+}

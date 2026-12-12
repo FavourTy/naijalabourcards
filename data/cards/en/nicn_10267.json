@@ -1,0 +1,29 @@
+{
+ "id": "nicn_10267",
+ "suit_number": "NICN/ABJ/336/2024",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr Femi Zacchaeus Ogunlade (a former staff member promoted to Assistant Director, with the letter only issued after he left)",
+  "defendant": "Corporate Affairs Commission and the Registrar General, Corporate Affairs Commission"
+ },
+ "what_they_asked_for": [
+  "Pay N5,771,081.54 promotion arrears of salary for 1st January to 19th December 2022",
+  "Pay N13,797,440.16 gratuity arrears based on his promotion to Assistant Director",
+  "Pay N550,000 pension arrears to his pension administrator",
+  "Pay N50,000,000 general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court did not accept his exact figures, but ordered the Commission and the court's Chief Registrar to work out and pay his promotion, gratuity and pension arrears for 2022. It awarded N7,000,000 general damages and N300,000 costs.",
+ "amount_awarded": "?7, 000, 000.00 general damages; ?300, 000.00 costs (as written in the judgment); promotion, gratuity and pension arrears for 1st January to 19th December 2022 to be worked out from the Commission's manuals",
+ "reasons": [
+  "He was promoted to Assistant Director with effect from 1st January 2022, before he left, so he is owed the arrears for that period.",
+  "His exact sums were special damages, which must be proved with documents. He never tendered the salary scale, so the court ordered the figures to be worked out instead.",
+  "The way the Commission handled his case left much to be desired, so the court awarded general damages at its discretion."
+ ],
+ "what_it_means": "If you are promoted for a period before you leave, you can claim the extra pay for it. But bring the salary scale or other documents to prove the exact amounts you claim.",
+ "source_quotes": {
+  "decision": "these reliefs are hereby refused only as to the sum and alternatively an order is hereby granted for the Defendants and the Chief Registrar of this court",
+  "amount_awarded": "In view of this I hereby award the sum of ?7, 000, 000.00 in favour of the Claimant as general damages."
+ }
+}

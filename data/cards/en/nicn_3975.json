@@ -1,0 +1,28 @@
+{
+ "id": "nicn_3975",
+ "suit_number": "NICN/UY/01/2018",
+ "language": "en",
+ "parties": {
+  "claimant": "Joseph Edem (a police Assistant Superintendent dismissed for alleged secret cult membership)",
+  "defendant": "Police Service Commission, the Inspector General of Police and the Commissioner of Police, Akwa Ibom State"
+ },
+ "what_they_asked_for": [
+  "Declare his dismissal of 15th September 2015 and the rejection of his appeal void",
+  "Declare that he is still in the Nigeria Police Force",
+  "Restore him as an ASP with all entitlements and promotions"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his case even though the police never defended it, holding that his wrongful dismissal claim was not proved. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "He was given a fair hearing: he received a query, gave a full reply and appeared before the Force Disciplinary Committee.",
+  "An employer can dismiss for gross misconduct bordering on crime, such as secret cult membership, without first waiting for a criminal trial.",
+  "He did not show that his dismissal under Public Service Rule 030302 was inappropriate, so even the minimum proof required was not met."
+ ],
+ "what_it_means": "An employer can dismiss you for misconduct that looks criminal without a court conviction, as long as you get a query and a chance to defend yourself. You must still prove your case even if the employer does not show up.",
+ "source_quotes": {
+  "decision": "The case of the Claimant is hereby dismissed for lacking in merit with no order as to cost.",
+  "amount_awarded": null
+ }
+}

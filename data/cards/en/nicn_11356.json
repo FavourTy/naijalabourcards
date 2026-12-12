@@ -1,0 +1,29 @@
+{
+ "id": "nicn_11356",
+ "suit_number": "NICN/BEN/16/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Ehikuele Monday Isidahomen (a staff member dismissed for alleged database fraud)",
+  "defendant": "Benin Electricity Distribution Company (BEDC)"
+ },
+ "what_they_asked_for": [
+  "Declare his dismissal for gross misconduct, without a fair hearing, unjust and illegal",
+  "Declare that he is owed all unpaid salaries, allowances and benefits before the dismissal",
+  "Order the company to withdraw the dismissal letter of 16th December 2014",
+  "Pay general damages and N300,000 costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held his dismissal wrongful and unjust. It awarded N235,675.04 (one month's salary in place of notice), N2,828,100.48 (one year's salary) as damages and N100,000 costs, to be paid within 60 days or with 10% interest a year. It refused his N300,000 costs claim.",
+ "amount_awarded": "N 235,675.04K one month's salary in place of notice; N 2,828,100.48K general damages (one year's gross salary); N 100,000.00k costs; his outstanding salaries and benefits before the dismissal; 10% interest a year if not paid within 60 days",
+ "reasons": [
+  "The police cleared him of the fraud complaint because the company brought no evidence. When he returned, he was suspended without pay and then dismissed.",
+  "He was never queried, and the panel's findings were never shown to him, so he was denied a fair hearing.",
+  "The denial of a fair hearing and six months' suspension without pay called for compensation, which the court fixed at one year's gross salary."
+ ],
+ "what_it_means": "Before dismissing you for misconduct, your employer must tell you the accusation and let you answer it. If it does not, a court can award you damages on top of your notice pay.",
+ "source_quotes": {
+  "decision": "The dismissal of the claimant for gross misconduct is unjust, unconscionable, wrongful and against the norms of fair and equitable labour practices.",
+  "amount_awarded": "A sum of N 2,828,100.48K representing one(1) year gross salary is awarded as general damages"
+ }
+}

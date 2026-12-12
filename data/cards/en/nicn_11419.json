@@ -1,0 +1,30 @@
+{
+ "id": "nicn_11419",
+ "suit_number": "NICN/GMB/005/2025",
+ "language": "en",
+ "parties": {
+  "claimant": "Nigeria Social Insurance Trust Fund Management Board (NSITF), the government body that manages the Employees' Compensation Fund",
+  "defendant": "Pen Resource Academy (a school that employs staff)"
+ },
+ "what_they_asked_for": [
+  "Declare that the school is an employer and must pay at least 1% of its monthly payroll into the Employees' Compensation Fund",
+  "Declare that the school must keep and give NSITF full and correct payroll records from July 2011",
+  "Declare that NSITF officers can enter the school and inspect its payroll and account records",
+  "Make the school pay N1,116,390.13 in unpaid contributions, plus a 40% penalty and 10% interest",
+  "Make the school pay N2,000,000.00 costs of the case"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "none",
+ "decision": "The court declared that the school is an employer. It must pay at least 1% of its monthly payroll to the compensation fund, keep proper payroll records and let NSITF inspect them. The money claims will be decided later.",
+ "amount_awarded": "N100,000.00 costs to NSITF for the failed preliminary objection",
+ "reasons": [
+  "The school admitted that it runs a school and has staff on its payroll, and it even offered to pay in instalments. So it is an employer under Section 73 of the Employees' Compensation Act, 2010. The law says it shall pay at least 1% of its monthly payroll and give payroll details, so it has no choice.",
+  "The school's objection (its early challenge to the case) mostly failed. On the dispute over dates, the court preferred NSITF's demand letter dated 22nd November 2023 to the school's unproven claim of a decision dated 18th July 2025, because whoever claims something must prove it.",
+  "The exact amount owed, the 40% penalty and the 10% interest need full evidence. So the court separated those money claims to be tried later through pleadings (written statements from each side)."
+ ],
+ "what_it_means": "Every employer, including a private school, must pay at least 1% of its monthly payroll into the Employees' Compensation Fund and give NSITF its payroll records. NSITF can enter the workplace to check these records.",
+ "source_quotes": {
+  "decision": "IT IS DECLARED that the Defendant, Pen Resource Academy, is an “employer” within the meaning of Section 73 of the Employees’ Compensation Act, 2010, and is obligated, pursuant to Section 33(1) of the Act, to make a minimum monthly contribution of 1% of its total monthly payroll into the Employees’ Compensation Fund managed by the Claimant.",
+  "amount_awarded": "Cost of N100,000.00 only is awarded in favour of the Claimant/Respondent against the Defendant/Applicant in respect of the Preliminary Objection, the same having substantially failed."
+ }
+}

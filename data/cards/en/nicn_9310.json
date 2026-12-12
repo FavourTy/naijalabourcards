@@ -1,0 +1,28 @@
+{
+ "id": "nicn_9310",
+ "suit_number": "NICN/LA/606/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Uzoamaka Gloria Ezeani (a senior manager forced to retire after over 10 years)",
+  "defendant": "Fidelity Bank Plc"
+ },
+ "what_they_asked_for": [
+  "Declare that she was forced to retire in May 2018 and is entitled to end-of-service benefits under the bank's policy manual",
+  "Declare that her mortgage loan must stay at the 3.5% staff interest rate",
+  "Pay N48, 495, 757. 43 terminal benefits"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court awarded her six months' salary as general damages for her forced resignation. On the bank's counter-claim, it ordered her to repay N21,984,050 on her mortgage loan. Both within 60 days, or with 10% interest a year. Each side bears its own costs.",
+ "amount_awarded": "Six months' salary as general damages for forced resignation; 10% interest a year if not paid within 60 days",
+ "reasons": [
+  "The court found she was forced out and awarded damages for it.",
+  "Her mortgage agreement said the rate was 'currently 3.5% per annum subject to changes as may be determined by Fidelity', so the bank could change it after she left.",
+  "She admitted taking the loan to buy property and still owing it, so the bank proved its counter-claim."
+ ],
+ "what_it_means": "Staff loan rates often rise when you leave, if your loan agreement allows it. Read the interest clause before you sign, because courts enforce what you agreed.",
+ "source_quotes": {
+  "decision": "The defendant is ordered to pay the claimant general damages of 6 months’ salary for the forced resignation.",
+  "amount_awarded": null
+ }
+}

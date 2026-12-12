@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8407",
+ "suit_number": "NICN/IB/66/2021",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Salau Adam Ayankola (a local government staff member compulsorily retired over irregular service records)",
+  "defendant": "Local Government Service Commission, Oyo State, the Governor of Oyo State and the Attorney General of Oyo State"
+ },
+ "what_they_asked_for": [
+  "Declare his compulsory retirement of 30th June 2021 for 'irregularities in service records' wrongful and void",
+  "Reinstate him with arrears of salary, promotions and bonuses",
+  "Pay N20,000,000 general damages and 10% interest"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court held that his disengagement followed due process and dismissed his case. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "He appeared with his documents before both the screening committee and the implementation committee, and neither cleared him.",
+  "He could not convincingly explain discrepancies in his age and date of birth in his records.",
+  "He was given a fair hearing, and his arguments about procedure were technicalities that could not overcome the substantial facts."
+ ],
+ "what_it_means": "Keep your service records consistent, especially your age and date of birth. Unexplained discrepancies found in a staff verification exercise can lead to lawful compulsory retirement.",
+ "source_quotes": {
+  "decision": "Finally, for the avoidance of doubt and for all the reasons as contained in this Judgment, the case of the Claimant is dismissed in its entirety.",
+  "amount_awarded": null
+ }
+}

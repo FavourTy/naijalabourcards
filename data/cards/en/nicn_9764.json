@@ -1,0 +1,29 @@
+{
+ "id": "nicn_9764",
+ "suit_number": "NICN/PHC/62/2023",
+ "language": "en",
+ "parties": {
+  "claimant": "Joseph Uchechukwu Metu (a factory worker who permanently lost the use of his right fingers)",
+  "defendant": "Genesis Foods Nigeria Limited"
+ },
+ "what_they_asked_for": [
+  "Declare that he is entitled to compensation for his accident at work on 21st October 2021",
+  "Pay N270,000 salary arrears and N30,000 a month until judgment",
+  "Pay N500,000,000 compensation for permanently losing the use of his fingers",
+  "Pay 10% post-judgment interest"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court awarded him N11,010,000 compensation under the Employee's Compensation Act, payable within 60 days or with 10% interest a year. His salary claims were not granted.",
+ "amount_awarded": "N11,010,000.00 compensation under the Employee's Compensation Act; 10% interest a year if not paid within 60 days",
+ "reasons": [
+  "He was 20 when injured, so under the Employee's Compensation Act he is compensated for 35 years, up to the retirement age of 55.",
+  "The Act's formula gives 90% of his N30,000 monthly salary: N27,000 a month, N324,000 a year, N11,340,000 over 35 years.",
+  "The N330,000 the company already paid him after the accident was deducted, giving N11,010,000."
+ ],
+ "what_it_means": "If a workplace accident permanently disables you, the Employee's Compensation Act sets a formula based on your salary and age. You do not have to rely on the court guessing an amount.",
+ "source_quotes": {
+  "decision": "Accordingly, this court holds that the claimant is entitled to total compensation of N11,010,000.00",
+  "amount_awarded": "Accordingly, this court holds that the claimant is entitled to total compensation of N11,010,000.00 to be paid by the defendant"
+ }
+}

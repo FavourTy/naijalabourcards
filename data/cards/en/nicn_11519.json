@@ -1,0 +1,33 @@
+{
+ "id": "nicn_11519",
+ "suit_number": "NICN/ABJ/268/2025",
+ "language": "en",
+ "parties": {
+  "claimant": "Usman Salisu (Senior Legislative Aide to Senator Garba Musa Maidoki)",
+  "defendant": "National Assembly Service Commission and Senator Garba Musa Maidoki"
+ },
+ "what_they_asked_for": [
+  "Declare that the Senator's letter ending his job was unlawful because only the Commission has the power to do that",
+  "Declare that he was not given a chance to answer the misconduct claims against him before he was removed",
+  "Declare that ending his job without notice or salary in place of notice was unlawful",
+  "Declare that he is still entitled to his salary and allowances until the Senator's term ends in 2027",
+  "Order the Commission not to accept any replacement or act on the Senator's letter of 27th August 2025",
+  "Order the Commission to keep paying his salary and allowances until 2027",
+  "Pay him N20,000,000.00 in general damages (money for the harm done to him)",
+  "Pay 21% monthly interest on the judgment sum"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed the whole case because he failed to prove it. He was ordered to pay N250,000.00 costs to the National Assembly Service Commission.",
+ "amount_awarded": "N250,000.00 costs awarded to the 1st Defendant (National Assembly Service Commission), not to the worker",
+ "reasons": [
+  "His appointment letter said he served at the Senator's pleasure, and the Commission could end his job on the Senator's recommendation. The Senator only recommended to the Commission that he be removed. He did not take over the Commission's power to hire and fire.",
+  "Discipline is the Commission's job, not the Senator's. So the Senator did not have to give him a hearing. The court also noted that he went to court only about 12 days after the Senator's letter of 27th August 2025.",
+  "Because his main claims failed, his other claims for salary until 2027, N20,000,000.00 damages and interest also failed."
+ ],
+ "what_it_means": "If you work as an aide to a lawmaker on a short-term appointment, the lawmaker can recommend your removal, and your real employer, the Commission, handles discipline. Read your appointment letter carefully before suing, because losing can mean you pay the other side's costs.",
+ "source_quotes": {
+  "decision": "The Claimant’s case is dismissed.",
+  "amount_awarded": "Costs awarded the 1 st Defendant in the sum of N250,000.00."
+ }
+}

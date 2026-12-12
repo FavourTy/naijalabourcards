@@ -1,0 +1,28 @@
+{
+ "id": "nicn_6291",
+ "suit_number": "NICN/OW/62/2014",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Christian Amuchie (a worker who resigned after eight years)",
+  "defendant": "Rhas Nigeria Limited"
+ },
+ "what_they_asked_for": [
+  "Declare that he is entitled to his resignation benefits after eight years of service",
+  "Pay N1,500,000 in resignation benefits",
+  "Pay N5,000,000 general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared that he is entitled to his resignation benefits and ordered the company to pay N519,042.41, the amount it admitted owing, within 30 days. His N1.5m figure and damages claims failed.",
+ "amount_awarded": "N519,042.41 resignation benefits; 10% interest a month if not paid within 30 days",
+ "reasons": [
+  "The company admitted owing him resignation benefits, so he was clearly entitled to them.",
+  "He gave no evidence of how his N1.5 million figure was arrived at.",
+  "Rather than leave him with nothing, the court used section 14 of the National Industrial Court Act to award the N519,042.41 the company itself computed."
+ ],
+ "what_it_means": "If you resign, you can still claim benefits you earned. Bring a clear calculation, because if you cannot prove your own figure, you may only get what your employer admits.",
+ "source_quotes": {
+  "decision": "Accordingly, it is declared that the Claimant is entitled to be paid his resignation benefits",
+  "amount_awarded": "an order is made directing the defendant to pay to the Claimant, the sum of N519,042.41"
+ }
+}

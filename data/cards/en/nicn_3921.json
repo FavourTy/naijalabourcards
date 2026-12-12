@@ -1,0 +1,27 @@
+{
+ "id": "nicn_3921",
+ "suit_number": "NICN/MN/02/2019",
+ "language": "en",
+ "parties": {
+  "claimant": "Halima Adamu (a lecturer)",
+  "defendant": "Ibrahim Badamasi Babangida University, its Registrar and its Governing Council"
+ },
+ "what_they_asked_for": [
+  "Declare her postdated letter of termination illegal, unconstitutional and void",
+  "Declare her a substantive staff member of the university"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed her case because her pleadings and evidence did not show any wrong by the university. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "Her statement only blamed one Dr Gugudi for wanting to deal with her after she refused his sexual advances, and made no allegation of wrongdoing against the university itself.",
+  "The dismissal letter she pleaded was dropped from her sworn statement, and her reply had no witness statement, so there was no evidence she was dismissed or denied a fair hearing.",
+  "A lawyer's arguments in the final address cannot replace pleadings and evidence, so no cause of action was shown."
+ ],
+ "what_it_means": "Your court papers and sworn statement must clearly say what your employer did wrong and include the key documents. Facts raised only by your lawyer at the end will not count.",
+ "source_quotes": {
+  "decision": "On the whole the claimant’s case is lacking in merit and same is hereby dismissed.",
+  "amount_awarded": null
+ }
+}

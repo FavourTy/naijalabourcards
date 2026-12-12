@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8072",
+ "suit_number": "NICN/KN/20/2018",
+ "language": "en",
+ "parties": {
+  "claimant": "Chidiebere Otegwu (a staff member owed salaries and unremitted deductions)",
+  "defendant": "DAAR Communications Plc"
+ },
+ "what_they_asked_for": [
+  "Declare the failure to pay his salary arrears and remit his pension since 2016 unlawful",
+  "Pay N306,270.89 salary arrears, N437,602.57 unremitted pension, N78,148.62 NHIS and N13,024.85 NHF",
+  "Pay N800,000 severance benefits, damages and legal fees"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court granted almost all his claims, ordering DAAR to pay his salary arrears, unremitted pension, NHIS and NHF, N800,000 severance, N500,000 damages and N100,000 costs within 30 days. Only his legal fees claim was refused.",
+ "amount_awarded": "N306,270.89 salary arrears; N437,602.57 unremitted pension; N78,148.62 unremitted NHIS; N13,024.85 unremitted NHF; N800,000 severance benefit; N500,000 general damages; N100,000 costs",
+ "reasons": [
+  "The company never appeared or offered any evidence, so his evidence stood unchallenged.",
+  "Where only one side gives evidence, minimal proof is enough, and he proved his case substantially.",
+  "He did not prove his legal fees, so that claim was refused."
+ ],
+ "what_it_means": "Money deducted from your pay for pension, NHIS or NHF must be remitted. If it is not, you can recover it in court, especially if your employer does not defend the case.",
+ "source_quotes": {
+  "decision": "It is hereby declared that the persistent refusal or failure to pay the claimant his salary in arrears as well as other entitlements and or benefits including the claimants accumulated unremitted Pensions since 2016 without reason is unfair, illegal and unlawful.",
+  "amount_awarded": "The Defendant is to pay special damages in the sum of N800,000 (eight hundred thousand only) being the claimant’s severance benefit."
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "nicn_6408",
+ "suit_number": "NICN/KD/12/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Michael Ajagbe (a production engineer who resigned)",
+  "defendant": "KD Waters and Drinks Limited"
+ },
+ "what_they_asked_for": [
+  "Pay N2,763,800 terminal benefits",
+  "Pay N1,000,000 general damages for breach of contract",
+  "Pay 10% interest and costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court ordered the company to pay N400,800 (ten months' salary arrears at N30,000 and his leave allowance), with 10% interest from judgment. His terminal benefits claim failed. Each side bears its own costs.",
+ "amount_awarded": "N300,000.00 ten months' salary arrears; N100,800.00 leave allowance for seven years; total N400,800.00; 10% interest from judgment",
+ "reasons": [
+  "The company's conditions of service do not provide terminal benefits, only a souvenir for meritorious service, so he could not show a basis for his N2.76m figure.",
+  "The company admitted owing him salary arrears: he had been paid 6 of 16 months owed.",
+  "Having accepted six months at N30,000, he could not claim his salary was really N44,000."
+ ],
+ "what_it_means": "You can only claim terminal benefits if your contract or handbook provides for them. But unpaid salary and leave allowance are still owed after you resign.",
+ "source_quotes": {
+  "decision": "In the final analysis, I hold that the Claimant’s action succeeds in substantial part.",
+  "amount_awarded": "directing the Defendant to pay to the Claimant forthwith the sum Four Hundred Thousand, Eight Hundred Naira ( N 400,800.00) only"
+ }
+}

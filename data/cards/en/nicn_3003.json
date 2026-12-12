@@ -1,0 +1,28 @@
+{
+ "id": "nicn_3003",
+ "suit_number": "NICN/IB/54/2016",
+ "language": "en",
+ "parties": {
+  "claimant": "Mohammed Zubair (a Senior Manager who left the bank)",
+  "defendant": "Keystone Bank Limited"
+ },
+ "what_they_asked_for": [
+  "Declare that refusing him the end-of-service benefits paid to staff in earlier retrenchments was unfair",
+  "Declare that refusing those benefits broke his contract of employment",
+  "Declare that he is owed redundancy compensation of N8,716,672.57, being 75% of a Senior Manager's yearly salary"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held that he was forced to resign, which wrongly ended his job, although it was not a redundancy. The bank must pay him N7,023,627.62 compensation, N8,175,808.31 gratuity and N100,000 costs within 60 days, or pay 10% interest a year.",
+ "amount_awarded": "N7,023,627.62 compensation for the wrongful end of his job; N8,175,808.31K gratuity; N100,000.00 costs; 10% interest a year if not paid within 60 days",
+ "reasons": [
+  "The bank took over his employment from the old Bank PHB, so his service counts from 15th February 2006.",
+  "He was never declared redundant, so redundancy benefits did not apply. But his resignation was forced, which counts as wrongly ending his job, so he gets six months' gross salary as compensation.",
+  "His terms of employment give a gratuity of one month's full pay for each completed year, and he had nine completed years."
+ ],
+ "what_it_means": "If you are pushed to resign, the court can treat it as your employer wrongly ending your job. If your employer was taken over by another company, your earlier years of service may still count towards your gratuity.",
+ "source_quotes": {
+  "decision": "I declare and hold that the resignation of the claimant from his employment with the defendant was involuntary and forced; hence, it amounts to wrongful determination of his employment.",
+  "amount_awarded": "I hereby order the defendant to pay the claimant the sum of N7,023,627.62 as compensation for the wrongful determination of his employment."
+ }
+}

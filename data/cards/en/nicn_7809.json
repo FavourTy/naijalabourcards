@@ -1,0 +1,28 @@
+{
+ "id": "nicn_7809",
+ "suit_number": "NICN/KN/03/2015",
+ "language": "en",
+ "parties": {
+  "claimant": "Mrs Joy Ezekiel (a cleaner and welfare attendant terminated over alleged theft)",
+  "defendant": "DAG Industries Nigeria Ltd, Vina Jha and Chiedoziem Nwaneri"
+ },
+ "what_they_asked_for": [
+  "Declare that she was employed since 2012 and wrongfully terminated on 30th November 2018 without notice, notice pay or severance benefits",
+  "Pay her November 2018 salary of N28,000 and severance benefits",
+  "Pay damages for defamation, because the termination letter accused her of theft"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed her whole case. Each side bears its own costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "Her bank statement showed she had already been paid her N28,000 November salary, and she gave no evidence of any right to notice pay or severance.",
+  "For defamation, she had to show who read the letter and how it lowered her reputation in their eyes, and she called no such witness.",
+  "In a private job, an employer can terminate over suspected theft without first prosecuting the worker, and the company's witnesses consistently explained the reason."
+ ],
+ "what_it_means": "A termination letter that accuses you of theft is not automatically defamation. You must show it was shared with others and harmed your reputation, and prove any severance with documents.",
+ "source_quotes": {
+  "decision": "On the whole the case of the Claimant fails.",
+  "amount_awarded": null
+ }
+}

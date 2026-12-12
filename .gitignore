@@ -1,0 +1,25 @@
+.DS_Store
+.env
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.vscode/
+
+# Judgment texts stay local until the National Industrial Court grants permission to redistribute them
+data/raw_html/
+data/text/
+data/sections/
+data/train/
+data/rejected/
+data/review_test13.md
+
+# Model files are published on Hugging Face, not in git
+models/
+*.litertlm
+*.safetensors
+*.zip
+
+# Local-only scripts
+scripts/make_cards.py

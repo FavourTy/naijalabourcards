@@ -1,0 +1,28 @@
+{
+ "id": "nicn_10763",
+ "suit_number": "NICN/CA/12/2024",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Ubong Hilary Silas and Mr Item Isongenwongo Donald (two former bakery workers)",
+  "defendant": "Hi-Quality Bakery Ltd"
+ },
+ "what_they_asked_for": [
+  "Pay N240,000 and N320,000, the pension deductions they say were not remitted for two years",
+  "Pay the terminal benefit of 20% of their salary under the staff handbook (N1,080,000 and N2,520,000)",
+  "Pay N10,000,000 general damages and N2,000,000 costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court ordered the bakery to pay their terminal benefits under the staff handbook, N1,058,400 to the first worker and N2,520,000 to the second, plus N500,000 costs, within 30 days or with 10% interest a year. Their pension and damages claims failed.",
+ "amount_awarded": "N1,058,400.00 terminal benefit to the 1st worker; N2,520,000.00 terminal benefit to the 2nd worker; N500,000.00 costs; 10% simple interest a year if not paid within 30 days",
+ "reasons": [
+  "Clause 6.5 of the bakery's staff handbook gives a terminal benefit of 20% of salary for the years served: 9 years for the first worker and 14 for the second.",
+  "They did not prove the bakery failed to remit their pension deductions, and even if they had, the money would go into their retirement savings accounts, not to them directly.",
+  "Since they already got their terminal benefits, also giving general damages would compensate them twice."
+ ],
+ "what_it_means": "If your staff handbook promises a terminal benefit, you can claim it when you leave. For unremitted pension, you must prove it, and the court will order the money paid into your pension account.",
+ "source_quotes": {
+  "decision": "The 1 st claimant has proved entitlement to terminal benefit of 20% of his salary for the 9 years of service rendered to the defendant",
+  "amount_awarded": "The defendant is hereby ordered to pay to the 1 st claimant the sum of N1,058,400.00"
+ }
+}

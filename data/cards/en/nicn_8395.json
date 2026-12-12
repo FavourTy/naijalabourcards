@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8395",
+ "suit_number": "NICN/PHC/101/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Okolo Obioha Tony (an outsourced worker told to wait for redeployment without pay)",
+  "defendant": "Global Manpower Limited and Globacom Nigeria Limited"
+ },
+ "what_they_asked_for": [
+  "Declare that Globacom was not his employer and could not issue him a memo",
+  "Declare that Global Manpower breached his contract by not giving him work or paying him from October 2015 to July 2018",
+  "Pay his salaries, leave allowance, interest and legal fees"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held his employment was wrongfully ended and ordered the defendants to pay N1,809,300 (two years' salary at N75,387.50 a month) as damages plus N50,000 costs within 30 days, or with 10% interest a year. His other money claims were refused.",
+ "amount_awarded": "N1,809,300.00 damages (two years' salary); N50,000.00 costs; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "Under the Labour Act, an employer must provide work, or pay wages, to a worker it keeps waiting. He was told to wait for redeployment but was neither recalled nor paid.",
+  "His job was not protected by statute, so he could not get reinstatement or salaries for the whole period, only damages, which the court set at two years' salary.",
+  "His other claims, pre-judgment interest and legal fees were not proved; invoices alone do not show his lawyer was paid."
+ ],
+ "what_it_means": "An employer, including an outsourcing agency, cannot send you home to 'wait for redeployment' indefinitely without pay. You can claim damages for wrongful termination.",
+ "source_quotes": {
+  "decision": "The lone issue is resolved in favour of the Claimant, and the case succeeds in part.",
+  "amount_awarded": "The Defendants are hereby ordered to pay the Claimant equivalent of two years’ salary totaling the sum of N1,809,300.00"
+ }
+}

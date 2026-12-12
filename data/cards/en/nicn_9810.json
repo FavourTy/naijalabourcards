@@ -1,0 +1,27 @@
+{
+ "id": "nicn_9810",
+ "suit_number": "NICN/JOS/17/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Shamsuddeen Musa Maleka (son of a retired Chief Superintendent of Police, continuing his late father's case)",
+  "defendant": "Police Service Commission"
+ },
+ "what_they_asked_for": [
+  "Order the Commission to issue his late father's retirement approval, so his pension and gratuity can be paid",
+  "Pay N20,000,000 damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court ordered the Police Service Commission to issue his father's retirement approval within 14 days and pay N5,000,000 damages within 30 days (or with 10% interest a year) plus N500,000 costs.",
+ "amount_awarded": "N5,000,000.00 damages; N500,000.00 costs; 10% interest a year if not paid within 30 days",
+ "reasons": [
+  "His father served 35 years, rising from constable to Chief Superintendent, and gave retirement notice in 2005, but the Commission never issued the approval needed to pay his pension.",
+  "Failing to issue the approval was a breach of duty that caused the family hardship for many years, and the evidence was unchallenged.",
+  "The N20 million claimed was not proved, so the court fixed damages at N5 million, stressing that statutory bodies must act promptly for retirees."
+ ],
+ "what_it_means": "Government bodies must process retirement approvals so retirees get their pensions. If a retiree dies waiting, the family can continue the case and recover damages.",
+ "source_quotes": {
+  "decision": "The respondent, Police Service Commission, shall issue the retirement approval for Musa I. Maleka within 14 days from the date of this judgment.",
+  "amount_awarded": "The respondent shall pay the applicant N5,000,000.00 in damages"
+ }
+}

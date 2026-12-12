@@ -1,0 +1,28 @@
+{
+ "id": "nicn_9416",
+ "suit_number": "NICN/CA/12/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Naku David Modi (a construction foreman injured at work)",
+  "defendant": "CCECC Nigeria Limited"
+ },
+ "what_they_asked_for": [
+  "Pay N40,000,000 compensation for the injury he suffered at work",
+  "Pay N5,000,000 general damages and N3,000,000 special damages",
+  "Pay N3,000,000 costs"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held he was injured in the course of his work because of the company's breach of its duty of care, and awarded N5,000,000 compensation and N500,000 costs within 30 days, or with 10% interest a year. His special damages claim failed.",
+ "amount_awarded": "N5,000,000.00 compensation for injury at work; N500,000.00 costs; 10% simple interest a year if not paid within 30 days",
+ "reasons": [
+  "He fell and was injured while passing a welding cable to a co-worker, which was part of his work, so the injury arose out of and in the course of his employment.",
+  "The company did not provide sufficient working tools, breaching the duty of care it owed him.",
+  "He did not prove how much he spent on treatment or would need, so special damages failed, and compensation was set at the court's discretion."
+ ],
+ "what_it_means": "If you are injured while doing your job because your employer did not provide proper tools or safety, you can get compensation. Keep hospital bills to claim your medical costs too.",
+ "source_quotes": {
+  "decision": "I also hold the view without any hesitation that the claimant has proved his claim justifying payment of compensation for the injury sustained.",
+  "amount_awarded": "I hereby award N5,000,000.00 (Five Million Naira) as compensation for the injury sustained by the clamant"
+ }
+}

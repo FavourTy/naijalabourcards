@@ -1,0 +1,29 @@
+{
+ "id": "nicn_3941",
+ "suit_number": "NICN/IB/110/2014",
+ "language": "en",
+ "parties": {
+  "claimant": "Alabi David Uanzekin (a bank staff member dismissed for alleged gross misconduct)",
+  "defendant": "United Bank for Africa Plc"
+ },
+ "what_they_asked_for": [
+  "Declare his dismissal of 13th February 2013 unlawful and void",
+  "Put him back in his job and pay his benefits",
+  "Or convert the dismissal to termination and pay his N147,000 monthly salary until judgment",
+  "Pay N10,000,000 general damages"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court set aside his dismissal as wrongful and treated it as a termination from 13th February 2013. It ordered his terminal benefits paid, less what he owes the bank, plus N100,000 costs within 30 days. It refused reinstatement and damages.",
+ "amount_awarded": "Terminal benefits under his terms of employment, less his debts to the bank; N100,000.00 costs; to be paid within 30 days",
+ "reasons": [
+  "He was given a fair hearing, but the bank did not prove the gross misconduct it used to justify dismissing him.",
+  "Dismissal takes away all entitlements, so it must rest on solid evidence, and international labour standards expect a valid reason.",
+  "His job was private, not protected by statute, so he could not be reinstated. Paying his benefits already compensated him, so no damages were added."
+ ],
+ "what_it_means": "Even after a fair hearing, your employer must prove the misconduct it dismisses you for. If it cannot, the dismissal can be turned into a termination so you keep your benefits.",
+ "source_quotes": {
+  "decision": "I hold that the dismissal of the claimant by the defendant is wrongful as the alleged gross misconduct upon which the dismissal was based is not justified.",
+  "amount_awarded": null
+ }
+}

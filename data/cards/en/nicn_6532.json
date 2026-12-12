@@ -1,0 +1,29 @@
+{
+ "id": "nicn_6532",
+ "suit_number": "NICN/ABJ/324/2018",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Ugwu Chukwuemeka (Managing Director/CEO of a microfinance bank whose salary was cut)",
+  "defendant": "Dorben Microfinance Bank Ltd"
+ },
+ "what_they_asked_for": [
+  "Declare that the bank's one-sided cut of his N280,000 monthly salary, and placing him on half salary, breached his contract",
+  "Declare that withdrawing his official car was unlawful",
+  "Pay his salaries and N100,000,000 general damages",
+  "Declare that the bank frustrated repayment of his N1,500,000 staff loan"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court held that the bank could not cut his salary on its own, that his salary remains N280,000 a month, and that putting him on half salary was unlawful. It refused his claims about the official car, damages and his loan, and held he must keep repaying the loan balance from his salary.",
+ "amount_awarded": null,
+ "reasons": [
+  "Under ILO standards, the Labour Act and international best practice, which this court must apply, an employer cannot reduce a worker's salary without agreement.",
+  "His written terms of employment did not give him an official car, so withdrawing it was not a breach.",
+  "Reduced pay did not frustrate his loan agreement, so he must still repay the balance, and he could only be paid for the period he actually worked."
+ ],
+ "what_it_means": "Your employer cannot cut your agreed salary without your consent. But benefits not written into your contract, like an official car, can be withdrawn, and staff loans must still be repaid.",
+ "source_quotes": {
+  "decision": "I also find and hold that the unilateral reduction of claimant’s salary by the defendant is in breach of the claimant’s contract and thus wrongful.",
+  "amount_awarded": null
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "nicn_8857",
+ "suit_number": "NICN/OW/36/2015",
+ "language": "en",
+ "parties": {
+  "claimant": "Mr Vincent Ikedinachi Emmanuel (a bus driver whose assigned bus was taken from him)",
+  "defendant": "Associated Bus Company Plc and others"
+ },
+ "what_they_asked_for": [
+  "Declare that his employment still subsists",
+  "Declare that taking back the bus assigned to him was unlawful, and order it returned",
+  "Declare that he is still entitled to his N1,500 daily trip allowance"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court declared that his employment still subsists, but refused his claims about the bus and his trip allowances. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "His contract was never ended, so he is still an employee.",
+  "His conditions of service let the company decide what work to assign, so it had no duty to give him a particular bus.",
+  "Trip allowance is paid only per trip actually made, and he made none after the bus was taken, though he kept receiving his monthly salary."
+ ],
+ "what_it_means": "Allowances paid 'per trip' or 'per task' are only owed for work actually done. Your employer can usually decide what work to assign you, as long as it keeps paying your salary.",
+ "source_quotes": {
+  "decision": "A declaration is made to the effect that the contract of employment between the Claimant and the 1st Defendant still subsists.",
+  "amount_awarded": null
+ }
+}

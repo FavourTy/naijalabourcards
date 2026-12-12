@@ -1,0 +1,317 @@
+[
+ {
+  "id": "nicn_10259",
+  "suit_number": "NICN/JOS/29/2019",
+  "language": "en",
+  "parties": {
+   "claimant": "Alhamdu H.S Yakubu (a federal government worker appointed in April 2013 under the Federal Public Service Rules, suspended without pay in February 2018)",
+   "defendant": "Government of the Federation of Nigeria, Attorney General of the Federation, the Minister of the Federal Ministry of Science and Technology, Federal Civil Service Commission, and Nigerian Institute of Leather and Science Technology"
+  },
+  "what_they_asked_for": [
+   "Declare that his suspension without pay, with no end date, was unlawful because he was not given proper notice or a fair hearing",
+   "Bring him back to his job with full benefits",
+   "Pay his salaries and entitlements from March 2018, his unremitted pension deductions, his unpaid work expenses and his promotion arrears",
+   "Pay his cost of bringing the case"
+  ],
+  "outcome": "claimant_won",
+  "decision": "The court set aside his indefinite suspension without pay as wrongful and ordered the defendants to bring him back to work with full benefits within 14 days. It also ordered them to pay his unpaid salaries, pension deductions, expenses, promotion arrears and costs within 30 days.",
+  "amount_awarded": "N5,818,901.90 (salaries and entitlements from 1st March 2018 to July 2020); N 732,772.71 (unremitted pension deductions); N 6,622,540.00 (liability claims for costs and expenses he paid for the 5th defendant); N 470,151.32 (balance of promotion arrears); N1,000,000.00 cost of action; 5% interest per month if not paid within 30 days",
+  "reasons": [
+   "His job is governed by law (the Federal Public Service Rules), not just a private agreement. So any punishment against him had to follow those Rules strictly.",
+   "The Rules say a worker must get a written statement of what he is accused of and a real chance to answer before he is punished. The invitation in his suspension letter of 27th February 2018 was not proper, so he could not attend the meeting as scheduled.",
+   "Under the Conditions of Service and the Federal Public Service Rules (2008 Edition), suspending a senior staff member for more than two months, or indefinitely without pay, is wrong. The defendants also did not properly challenge his evidence in court."
+  ],
+  "what_it_means": "If you are a government worker covered by the Public Service Rules, your employer must tell you in writing what you are accused of and let you answer before punishing you. A suspension without pay that has no end date can be set aside by the court, and you can get your job and unpaid money back.",
+  "source_quotes": {
+   "decision": "A DECLARATION that the indefinite suspension without pay of a Senior Staff of the claimant’s caliber for any period above two (2) months is by the provisions of the relevant Conditions of Service and the Federal Public Service Rules (2008 Edition), improper, wrongful, unconstitutional, null, void and hereby set aside.",
+   "amount_awarded": "AN ORDER Mandating the defendants to pay the claimant the total sum of N5,818,901.90 representing all salaries, entitlements and emoluments due to him from the time of the purported suspension with effect from 1st March 2018 up to July 2020."
+  },
+  "worker_side": "claimant",
+  "checked_by_person": true,
+  "source_url": "https://nicnadr.gov.ng/judgement/judgement.php?id=10259"
+ },
+ {
+  "id": "nicn_10568",
+  "suit_number": "NICN/IL/03/2023",
+  "language": "en",
+  "parties": {
+   "claimant": "Landmark University (the employer that sponsored the professor's Ph.D)",
+   "defendant": "Prof Adedoyin Isola Lawal (a former staff member whose Ph.D the university sponsored, now working at Bowen University); he also filed a counter-claim (his own claims against the university)"
+  },
+  "what_they_asked_for": [
+   "The university asked the court to make the professor pay back N6,277,877.48, the balance it spent on his Ph.D under a Sponsorship Agreement guaranteed by Prof J.O.S Adeniyi",
+   "The university asked for N5,000,000.00 damages for breaking the Sponsorship Agreement",
+   "The university asked for its cost of the case",
+   "In his counter-claim, the professor asked, among other things, that the university release his Ph.D certificate, withdraw its lawyer's letter about him to Bowen University, and pay N1,228,770.66 unpaid pension money into his pension account"
+  ],
+  "outcome": "claimant_lost",
+  "decision": "The court rejected all the university's claims and declared that its claim for N6,277,877.48 is spent (no longer alive). The professor's counter-claim partly succeeded: the university must release his Ph.D certificate within 7 days, withdraw its letter to Bowen University, pay N1,228,770.66 into his pension account, and pay him N200,000.00 costs.",
+  "amount_awarded": "N1,228,770.66 pension shortfall to be paid into the professor's pension account (10% interest per annum if not paid within 14 days); N 200,000.00 costs to the professor",
+  "reasons": [
+   "The professor gave detailed facts, backed by his pay slips, showing the university did not pay all his pension money. The university only said his claims were false and did not deny the details, so the law treats that as admitting them.",
+   "The professor wanted damages because the university published that he was among the top 10 most productive economists in Nigeria. The court said this did not harm him; it boosted his name, so there was no basis for damages.",
+   null
+  ],
+  "what_it_means": "If your employer sues you over a training or sponsorship bond, you can also make your own claims against it, such as unpaid pension money or a certificate it is holding back. If an employer does not clearly deny detailed facts backed by your pay slips, the court may treat those facts as accepted.",
+  "source_quotes": {
+   "decision": "The claimant’s reliefs in the Amended Complaint fail.",
+   "amount_awarded": "The claimant is to pay all judgment sums within 14 days of this judgment or the sum of N1,228,770.66 shall attract 10%interest per annum"
+  },
+  "worker_side": "defendant",
+  "checked_by_person": true,
+  "source_url": "https://nicnadr.gov.ng/judgement/judgement.php?id=10568"
+ },
+ {
+  "id": "nicn_11419",
+  "suit_number": "NICN/GMB/005/2025",
+  "language": "en",
+  "parties": {
+   "claimant": "Nigeria Social Insurance Trust Fund Management Board (NSITF), the government body that manages the Employees' Compensation Fund",
+   "defendant": "Pen Resource Academy (a school that employs staff)"
+  },
+  "what_they_asked_for": [
+   "Declare that the school is an employer and must pay at least 1% of its monthly payroll into the Employees' Compensation Fund",
+   "Declare that the school must keep and give NSITF full and correct payroll records from July 2011",
+   "Declare that NSITF officers can enter the school and inspect its payroll and account records",
+   "Make the school pay N1,116,390.13 in unpaid contributions, plus a 40% penalty and 10% interest",
+   "Make the school pay N2,000,000.00 costs of the case"
+  ],
+  "outcome": "claimant_partly_won",
+  "decision": "The court declared that the school is an employer. It must pay at least 1% of its monthly payroll to the compensation fund, keep proper payroll records and let NSITF inspect them. The money claims will be decided later.",
+  "amount_awarded": "N100,000.00 costs to NSITF for the failed preliminary objection",
+  "reasons": [
+   "The school admitted that it runs a school and has staff on its payroll, and it even offered to pay in instalments. So it is an employer under Section 73 of the Employees' Compensation Act, 2010. The law says it shall pay at least 1% of its monthly payroll and give payroll details, so it has no choice.",
+   "The school's objection (its early challenge to the case) mostly failed. On the dispute over dates, the court preferred NSITF's demand letter dated 22nd November 2023 to the school's unproven claim of a decision dated 18th July 2025, because whoever claims something must prove it.",
+   "The exact amount owed, the 40% penalty and the 10% interest need full evidence. So the court separated those money claims to be tried later through pleadings (written statements from each side)."
+  ],
+  "what_it_means": "Every employer, including a private school, must pay at least 1% of its monthly payroll into the Employees' Compensation Fund and give NSITF its payroll records. NSITF can enter the workplace to check these records.",
+  "source_quotes": {
+   "decision": "IT IS DECLARED that the Defendant, Pen Resource Academy, is an “employer” within the meaning of Section 73 of the Employees’ Compensation Act, 2010, and is obligated, pursuant to Section 33(1) of the Act, to make a minimum monthly contribution of 1% of its total monthly payroll into the Employees’ Compensation Fund managed by the Claimant.",
+   "amount_awarded": "Cost of N100,000.00 only is awarded in favour of the Claimant/Respondent against the Defendant/Applicant in respect of the Preliminary Objection, the same having substantially failed."
+  },
+  "worker_side": "none",
+  "checked_by_person": true,
+  "source_url": "https://nicnadr.gov.ng/judgement/judgement.php?id=11419"
+ },
+ {
+  "id": "nicn_11519",
+  "suit_number": "NICN/ABJ/268/2025",
+  "language": "en",
+  "parties": {
+   "claimant": "Usman Salisu (Senior Legislative Aide to Senator Garba Musa Maidoki)",
+   "defendant": "National Assembly Service Commission and Senator Garba Musa Maidoki"
+  },
+  "what_they_asked_for": [
+   "Declare that the Senator's letter ending his job was unlawful because only the Commission has the power to do that",
+   "Declare that he was not given a chance to answer the misconduct claims against him before he was removed",
+   "Declare that ending his job without notice or salary in place of notice was unlawful",
+   "Declare that he is still entitled to his salary and allowances until the Senator's term ends in 2027",
+   "Order the Commission not to accept any replacement or act on the Senator's letter of 27th August 2025",
+   "Order the Commission to keep paying his salary and allowances until 2027",
+   "Pay him N20,000,000.00 in general damages (money for the harm done to him)",
+   "Pay 21% monthly interest on the judgment sum"
+  ],
+  "outcome": "claimant_lost",
+  "decision": "The court dismissed the whole case because he failed to prove it. He was ordered to pay N250,000.00 costs to the National Assembly Service Commission.",
+  "amount_awarded": "N250,000.00 costs awarded to the 1st Defendant (National Assembly Service Commission), not to the worker",
+  "reasons": [
+   "His appointment letter said he served at the Senator's pleasure, and the Commission could end his job on the Senator's recommendation. The Senator only recommended to the Commission that he be removed. He did not take over the Commission's power to hire and fire.",
+   "Discipline is the Commission's job, not the Senator's. So the Senator did not have to give him a hearing. The court also noted that he went to court only about 12 days after the Senator's letter of 27th August 2025.",
+   "Because his main claims failed, his other claims for salary until 2027, N20,000,000.00 damages and interest also failed."
+  ],
+  "what_it_means": "If you work as an aide to a lawmaker on a short-term appointment, the lawmaker can recommend your removal, and your real employer, the Commission, handles discipline. Read your appointment letter carefully before suing, because losing can mean you pay the other side's costs.",
+  "source_quotes": {
+   "decision": "The Claimant’s case is dismissed.",
+   "amount_awarded": "Costs awarded the 1 st Defendant in the sum of N250,000.00."
+  },
+  "worker_side": "claimant",
+  "checked_by_person": true,
+  "source_url": "https://nicnadr.gov.ng/judgement/judgement.php?id=11519"
+ },
+ {
+  "id": "nicn_3244",
+  "suit_number": "NICN/AB/10/2015",
+  "language": "en",
+  "parties": {
+   "claimant": "Dr. Nosadeba E. Amiengheme (a doctor who worked at the hospital and was at one point its head and Managing Director)",
+   "defendant": "Monsignor Sylvester E. U. Osigweh (owner of Jesus is Love and Power Hospital)"
+  },
+  "what_they_asked_for": [
+   "Pay him N4,610,000.00 for unpaid leave allowance and salaries in place of leave from 2008 to 2015",
+   "Pay him general damages (money to make up for the harm done to him)",
+   "Pay his cost of bringing the case"
+  ],
+  "outcome": "claimant_lost",
+  "decision": "The court dismissed the whole case because the doctor did not bring enough evidence to prove what he was owed. He got no money, no damages and no costs.",
+  "amount_awarded": null,
+  "reasons": [
+   "The hospital owner's letter did not agree that he owed the doctor N4,610,000.00. It only said the doctor should give up his leave pay or pay the hospital N3,900,000.00, because the owner blamed him for the cost of his own operation.",
+   "The doctor did not show the court the agreed terms of his job: his salary, his leave allowance, or how it should be worked out. The pay slips he gave did not show the pay increase he claimed, and they were not in his name.",
+   "A worker must win with his own evidence, not because the employer's defence is weak, and the court will not guess the missing facts. Because his main claim failed, his claims for damages and costs also failed."
+  ],
+  "what_it_means": "If you sue for unpaid salary or leave allowance, you must show written proof of what your employer agreed to pay you, such as your appointment letter and pay slips in your own name. Without it, the court may throw out your case even if the employer owes you.",
+  "source_quotes": {
+   "decision": "This suit is accordingly dismissed for lack of evidence .",
+   "amount_awarded": null
+  },
+  "worker_side": "claimant",
+  "checked_by_person": true,
+  "source_url": "https://nicnadr.gov.ng/judgement/judgement.php?id=3244"
+ },
+ {
+  "id": "nicn_3368",
+  "suit_number": "NICN/OS/02/2014",
+  "language": "en",
+  "parties": {
+   "claimant": "D.O Olasoji (a Clerical Officer who was suspended in 1996 and dismissed in 1997)",
+   "defendant": "Obafemi Awolowo University Teaching Hospitals Complex Management Board"
+  },
+  "what_they_asked_for": [
+   "Declare that his dismissal by letter of 27th January 1997 was null and void because it broke the 1990 Act that sets up the hospital and his right to be heard",
+   "Declare that his suspension by letter of 7th November 1996 was null and void because it went against that Act"
+  ],
+  "outcome": "claimant_won",
+  "decision": "The court cancelled his suspension and dismissal letters and ordered the hospital to give him back his job as Clerical Officer, with all salaries and entitlements since the dismissal, without hurting his chances of promotion. It also ordered a refund of money withheld during his suspension and N100,000.00 costs, all within 30 days.",
+  "amount_awarded": "=N=100,000.00 cost of proceedings; plus all his salaries and entitlements due since the dismissal and a refund of sums withheld during the suspension (no figure stated)",
+  "reasons": [
+   "His job was protected by law: the University Teaching Hospitals (Reconstitution of Boards, etc) Act, 1990, which set up the hospital and has rules on disciplining staff.",
+   "The hospital did not follow the steps laid down in that Act before dismissing him.",
+   "Because of this, the suspension and dismissal letters had no proper basis and could not stand. Where a job is protected by law, the court can order the worker to be brought back with all unpaid salaries and allowances."
+  ],
+  "what_it_means": "If your job is protected by the law that set up your employer, such as a government hospital, the employer must follow that law's steps before suspending or dismissing you. If it does not, the court can give you back your job and your unpaid pay, even many years later.",
+  "source_quotes": {
+   "decision": "The Defendant is here ordered to reinstate the Claimant to his post and office as Clerical Officer in its service with all his salaries and entitlement due since the unlawful dismissal and without prejudice to his promotion prospects.",
+   "amount_awarded": "The Defendant shall pay the cost of this proceedings assessed at =N=100,000.00 only to the Claimant."
+  },
+  "worker_side": "claimant",
+  "checked_by_person": true,
+  "source_url": "https://nicnadr.gov.ng/judgement/judgement.php?id=3368"
+ },
+ {
+  "id": "nicn_4544",
+  "suit_number": "NICN/UY/41/2019",
+  "language": "en",
+  "parties": {
+   "claimant": "Mr. Onichakwe Charles Chimezie (a staff member of Federal Polytechnic Ukana)",
+   "defendant": "Federal Polytechnic Ukana, its Rector (Dr. Sunday Uduak Ukekpe), its Registrar (Dr. Okon J. Ekanem) and the Chairman of its Governing Council (Prof. S. I. Udabah)"
+  },
+  "what_they_asked_for": [
+   "Declare that the letter of 3rd June 2019 removing him from his job is invalid and of no effect",
+   "Order the Polytechnic to pay him all his entitlements as an employee",
+   "Pay him N10 Million for the hardship the letter caused him"
+  ],
+  "outcome": "claimant_partly_won",
+  "decision": "The court cancelled the letter of 3rd June 2019 and ordered the Polytechnic to take him back and pay him all his entitlements as an employee, within 30 days. It refused his claim for N10 Million.",
+  "amount_awarded": null,
+  "reasons": [
+   "The Polytechnic's staff conditions of service say a worker's job cannot be ended unless he is told the reasons in writing and given a fair chance to speak before the Disciplinary Committee. This was not done, so the letter could not end his job.",
+   "The letter was dated 3rd June 2019 and took effect the same day. It said nothing about three months' notice, three months' salary in place of notice, or any of his entitlements.",
+   "Because the letter was cancelled, he was always still an employee and must be taken back. A worker cannot get both his job back and damages; when taken back, he is paid all his unpaid salary instead. So the N10 Million was refused."
+  ],
+  "what_it_means": "If your employer's conditions of service say you must be told the charges in writing and heard before your job is ended, the employer must follow those steps. If it does not, the court can give you back your job and your unpaid pay, but you cannot also get extra damages on top.",
+  "source_quotes": {
+   "decision": "The Defendants are ordered and directed to reinstate the Claimant and to pay the Claimant all his entitlements due to him as an employee of the 1 st Defendant.",
+   "amount_awarded": null
+  },
+  "worker_side": "claimant",
+  "checked_by_person": true,
+  "source_url": "https://nicnadr.gov.ng/judgement/judgement.php?id=4544"
+ },
+ {
+  "id": "nicn_5724",
+  "suit_number": "NICN/KN/05/2016",
+  "language": "en",
+  "parties": {
+   "claimant": "Mr Ikenna Chukwuemeka Nwokocha (a former staff member who resigned on 31st January 2014)",
+   "defendant": "United Bank for Africa Plc"
+  },
+  "what_they_asked_for": [
+   "Declare that after resigning he had no duty to recover a loan the bank gave to a customer",
+   "Declare that the bank cannot discipline him after he left the job",
+   "Declare that holding back his terminal benefits of ₦4,240,070.32 since 31st January 2014 is unlawful",
+   "Declare that the bank's block (lien) on his benefits in his account, letting him withdraw only part, is unlawful",
+   "Declare that the bank harmed his good name by dishonouring his cheques when his account had enough money",
+   "Order the bank to release his benefits, with interest, and pay him general damages"
+  ],
+  "outcome": "claimant_won",
+  "decision": "The court ruled that the bank could not make him recover a customer's loan or discipline him after he resigned, and that blocking his benefits was unlawful. It ordered the bank to release ₦3,600,000 with 10% interest from 31st January 2014, and to pay ₦1,000,000 damages for harming his reputation, within 30 days.",
+  "amount_awarded": "₦3,600,000 terminal entitlements (₦4,240,070.32 less ₦600,000 already withdrawn); interest at 10% on ₦3,600,000 from 31st January 2014 until paid; ₦1,000,000 general damages for defamation; no award of costs",
+  "reasons": [
+   "When he resigned on 31st January 2014, his job contract ended. So the bank could no longer discipline him or hold back his benefits to force him to recover a customer's loan.",
+   "The bank has a whole department for recovering debts. Forcing him to do this extra work for it was forced labour, which Section 73 of the Labour Act forbids.",
+   "The bank dishonoured his cheques, marked DAR (Drawer's attention required), even though his account had enough money. This damaged his good name (defamation)."
+  ],
+  "what_it_means": "Once you resign, your employer cannot discipline you or hold back your benefits to force you to chase a customer's debt. If your bank-employer blocks your money without a legal reason, the court can order it released with interest.",
+  "source_quotes": {
+   "decision": "In the premises of the above, I find and do hold that the claims of the Claimant succeed in the following heads:",
+   "amount_awarded": "f) It is hereby ordered that the Defendant forthwith deliver up and release the Claimant’s terminal entitlements due to him in the sum of ₦3,600,000 (Three Million, Six Hundred Thousand Naira) less the withdrawal of the sum of ₦600,000 from the total sum of ₦4,240,070.32 (Four Million, Two Hundred and Forty Thousand and Seventy Naira, Thirty Two Kobo)."
+  },
+  "worker_side": "claimant",
+  "checked_by_person": true,
+  "source_url": "https://nicnadr.gov.ng/judgement/judgement.php?id=5724"
+ },
+ {
+  "id": "nicn_7889",
+  "suit_number": "NICN/LA/91/2019",
+  "language": "en",
+  "parties": {
+   "claimant": "Bolatito Charles Shokunbi (former Head of the Business Development Unit, who resigned on 14.11.2018)",
+   "defendant": "Grey Media Limited"
+  },
+  "what_they_asked_for": [
+   "Declare that the company broke the Labour Act by cutting N 682,488.69 from his salary and allowances",
+   "Pay him N 958,540.83 in total: N 682,488.69 cut from his pay from April to November 2018, and N 276,052.14 pension money taken from his pay but never paid into his pension account",
+   "Pay interest of 21% a year on that money from 14.11.2018 until it is fully paid",
+   "Pay his cost of bringing the case"
+  ],
+  "outcome": "claimant_partly_won",
+  "decision": "The court agreed that the pay cuts for April to July 2018 were illegal and ordered the company to pay him N 347,785.99, interest at 10% a year from the judgment date, and N 300,000.00 costs. His other claims failed and were dismissed.",
+  "amount_awarded": "N 347,785.99 (N 336,830.61 salary cut from April to July 2018 plus N 10,955.38 pension shortfall for April 2018); interest at 10% on the judgment sums from the date of judgment until fully paid; N 300,000.00 as cost of action",
+  "reasons": [
+   "Section 5(1) of the Labour Act does not allow an employer to make an agreement with workers to cut their wages for fines. So the pay cuts made before he agreed to a lower pay (April to July 2018) were illegal.",
+   "He later agreed in writing (a letter given to the court) to take lower pay instead of being dismissed. A written document speaks for itself, and spoken evidence cannot go against it. So he could not complain about the cuts after that agreement (August to October 2018), and he was only entitled to half pay for the two weeks he worked before his resignation took effect.",
+   "Under the court's rules, interest on money a court awards runs from the day of judgment, not from an earlier date. So the court gave 10% interest from the judgment date instead of the 21% from 2018 he asked for."
+  ],
+  "what_it_means": "Your employer cannot cut your pay on its own, and you can go to court to get that money back. But if you agree in writing to a pay cut, for example to avoid being sacked, the court may hold you to that agreement.",
+  "source_quotes": {
+   "decision": "On the whole, the issue for determination is resolved in favour of the Claimant such that save as will be presently set out below, all other claims of the Claimant fails and are dismissed.",
+   "amount_awarded": "THE DEFENDANT IS HEREBY ORDERED to pay the Claimant the sum of N 347,785.99 (Three Hundred and Forty Seven Thousand, Seven Hundred and Eighty Five Naira, Ninety-nine Kobo) the sum of N 336,830.61 being the Claimant’s salaries and allowances deducted from the month of April 2018 to July 2018 and the sum of N 10,955.38 being the shortfall or balance of the Claimant’s pension for the month of April 2018 ."
+  },
+  "worker_side": "claimant",
+  "checked_by_person": true,
+  "source_url": "https://nicnadr.gov.ng/judgement/judgement.php?id=7889"
+ },
+ {
+  "id": "nicn_9684",
+  "suit_number": "NICN/AK/26/2022",
+  "language": "en",
+  "parties": {
+   "claimant": "Prof. Jendele Adebayo Hungbo (offered an academic job by letter dated 6th October 2020)",
+   "defendant": "The Governing Council, Federal University, Oye-Ekiti and Federal University, Oye-Ekiti"
+  },
+  "what_they_asked_for": [
+   "Declare that the university broke his contract by not carrying out the terms of his appointment letter of 6th October 2020",
+   "Declare that he is entitled to his salary on grade level CONUASS 07/1 from 4th February 2021, the day he says he resumed work",
+   "Declare that he is entitled to a salary increase due on 1st October 2021",
+   "Order the university to let him start work as agreed",
+   "Pay him basic salary of N4,591,149.00 and other pay of N482,071 from 4th February 2021",
+   "Pay him N1m for his lawyer's fees"
+  ],
+  "outcome": "claimant_lost",
+  "decision": "The court dismissed the whole case. It found that he did not prove he ever had a binding job contract with the university.",
+  "amount_awarded": null,
+  "reasons": [
+   "His appointment letter said he must sign and return a copy (over a N50.00 stamp) to the Registrar within six weeks, saying when he could start. He gave no proof that he did this. The letter also said that if the university did not hear from him in time, it would assume he was not interested and fill the post.",
+   "The arrival form he relied on was filled only by him. It was not signed by the head of department, and he had no acknowledgment copy or certified copy from the university. So it did not prove that he resumed work.",
+   "Turning up in February 2021, after the deadline, was only a new offer from him (a counter offer). He did not show that the university accepted it. So there was no contract that the university could have broken."
+  ],
+  "what_it_means": "When you get a job offer letter, follow its acceptance steps exactly and on time, and keep proof, such as a stamped acknowledgment copy. If you cannot prove you accepted the offer properly, the court may find that you never had a job to claim salary for.",
+  "source_quotes": {
+   "decision": "The claimant’s case is accordingly hereby dismissed for want of merit.",
+   "amount_awarded": null
+  },
+  "worker_side": "claimant",
+  "checked_by_person": true,
+  "source_url": "https://nicnadr.gov.ng/judgement/judgement.php?id=9684"
+ }
+]

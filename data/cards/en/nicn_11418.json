@@ -1,0 +1,28 @@
+{
+ "id": "nicn_11418",
+ "suit_number": "NICN/BAU/07/2024",
+ "language": "en",
+ "parties": {
+  "claimant": "Maymunat A. Abubakar (a teaching hospital worker whose salary was stopped when she was retired)",
+  "defendant": "Abubakar Tafawa Balewa University Teaching Hospital, Bauchi"
+ },
+ "what_they_asked_for": [
+  "Declare that her employment is still running and that her retirement and the stopping of her salary are void",
+  "Put her back in her job and pay her salaries from August 2022",
+  "Pay N10,000,000 general damages"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court held her retirement lawful and refused her claims. It also dismissed the hospital's counter-claim to recover N27,900,129.23 in salaries paid after she should have retired. No costs were awarded.",
+ "amount_awarded": null,
+ "reasons": [
+  "Under the Public Service Rules, she retires at 35 years of pensionable service or age 60, whichever comes first. She reached 35 years in 2017, and she did not show she qualified for retirement at 65.",
+  "The hospital's late retirement letter of December 2023 only confirmed a retirement that had already happened by law on 14th October 2017.",
+  "The hospital did not show how it calculated the N27.9m it wanted back, so its counter-claim also failed."
+ ],
+ "what_it_means": "In the public service you retire at 35 years of service or age 60, whichever comes first, even if your employer is slow to tell you. Check your own dates and do not rely on salaries continuing.",
+ "source_quotes": {
+  "decision": "The Court determines that the Defendant acted within its legal authority",
+  "amount_awarded": null
+ }
+}

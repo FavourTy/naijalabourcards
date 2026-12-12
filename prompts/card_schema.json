@@ -1,0 +1,26 @@
+{
+ "id": "the judgment id, same as the file name, e.g. nicn_9108",
+ "suit_number": "e.g. NICN/EN/49/2023",
+ "language": "en",
+ "parties": {
+  "claimant": "who brought the case, e.g. Mr Basil Offoh (a former staff member)",
+  "defendant": "who was sued, e.g. Institute of Management and Technology, Enugu"
+ },
+ "what_they_asked_for": [
+  "short plain sentence for each main claim, e.g. Pay his unpaid salary from 2019"
+ ],
+ "outcome": "ONE of: claimant_won | claimant_partly_won | claimant_lost | case_struck_out | objection_upheld | other",
+ "worker_side": "ONE of: claimant | defendant | none. Which party is the worker (an employee or former employee): claimant if the worker brought the case, defendant if an employer or other body sued the worker, none if no single worker is a party (e.g. NSITF v a company, union v employer)",
+ "decision": "one or two plain sentences saying what the court decided",
+ "amount_awarded": "exact figure as written in the judgment, e.g. N1,000,000 damages, or null if none",
+ "reasons": [
+  "reason 1 in plain words",
+  "reason 2 in plain words",
+  "reason 3 in plain words"
+ ],
+ "what_it_means": "one or two sentences on what this means for a worker in a similar situation",
+ "source_quotes": {
+  "decision": "the exact sentence from the judgment that states the decision",
+  "amount_awarded": "the exact sentence that states the amount, or null"
+ }
+}

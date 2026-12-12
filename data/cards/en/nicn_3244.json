@@ -1,0 +1,28 @@
+{
+ "id": "nicn_3244",
+ "suit_number": "NICN/AB/10/2015",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr. Nosadeba E. Amiengheme (a doctor who worked at the hospital and was at one point its head and Managing Director)",
+  "defendant": "Monsignor Sylvester E. U. Osigweh (owner of Jesus is Love and Power Hospital)"
+ },
+ "what_they_asked_for": [
+  "Pay him N4,610,000.00 for unpaid leave allowance and salaries in place of leave from 2008 to 2015",
+  "Pay him general damages (money to make up for the harm done to him)",
+  "Pay his cost of bringing the case"
+ ],
+ "outcome": "claimant_lost",
+ "worker_side": "claimant",
+ "decision": "The court dismissed the whole case because the doctor did not bring enough evidence to prove what he was owed. He got no money, no damages and no costs.",
+ "amount_awarded": null,
+ "reasons": [
+  "The hospital owner's letter did not agree that he owed the doctor N4,610,000.00. It only said the doctor should give up his leave pay or pay the hospital N3,900,000.00, because the owner blamed him for the cost of his own operation.",
+  "The doctor did not show the court the agreed terms of his job: his salary, his leave allowance, or how it should be worked out. The pay slips he gave did not show the pay increase he claimed, and they were not in his name.",
+  "A worker must win with his own evidence, not because the employer's defence is weak, and the court will not guess the missing facts. Because his main claim failed, his claims for damages and costs also failed."
+ ],
+ "what_it_means": "If you sue for unpaid salary or leave allowance, you must show written proof of what your employer agreed to pay you, such as your appointment letter and pay slips in your own name. Without it, the court may throw out your case even if the employer owes you.",
+ "source_quotes": {
+  "decision": "This suit is accordingly dismissed for lack of evidence .",
+  "amount_awarded": null
+ }
+}

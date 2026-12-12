@@ -1,0 +1,29 @@
+{
+ "id": "nicn_7807",
+ "suit_number": "NICN/KN/20/2020",
+ "language": "en",
+ "parties": {
+  "claimant": "Dr Sesan Azeez Akinwumi (a university lecturer whose employment was terminated)",
+  "defendant": "Skyline University Nigeria and its Governing Council"
+ },
+ "what_they_asked_for": [
+  "Declare his termination illegal and discriminatory",
+  "Declare it discriminatory to pay other lecturers of the same rank more",
+  "Pay salary he says was short-paid by N200,000 a month for 22 months",
+  "Pay his June 2020 salary, terminal benefits and unremitted pension, totalling N791,600"
+ ],
+ "outcome": "claimant_partly_won",
+ "worker_side": "claimant",
+ "decision": "The court dismissed his termination and pay-discrimination claims and refused his N791,600 claim. It only ordered that any uncollected benefits due under the university's policy be paid within a month, and it upheld the university's counter-claim that the termination followed his contract. Each side bears its own costs.",
+ "amount_awarded": "Any uncollected or unpaid benefits due under the university's policy, to be paid within a month",
+ "reasons": [
+  "He was employed in 2018 at N300,000 a month. Another lecturer hired later on N500,000 may have had different terms, which were not before the court.",
+  "In a private employment, an employer can end the contract for any reason or none, as long as it follows the contract's terms, and the university did.",
+  "He did not give evidence proving his pension or other money claims."
+ ],
+ "what_it_means": "Being paid less than a colleague of the same rank is not automatically unlawful, because their terms may differ. To prove pay discrimination, you need evidence of the other person's contract.",
+ "source_quotes": {
+  "decision": "Here, in this case I do not find that the Defendants have failed to comply with the terms and conditions of the contract of employment in exhibit A, A1, and F.",
+  "amount_awarded": null
+ }
+}
